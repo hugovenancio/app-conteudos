@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T17:58:52Z",
+  "updatedAt": "2026-12-18T18:13:36Z",
   "hideBundled": [],
   "items": [
     {
@@ -2052,10 +2052,10 @@
       "id": "estrela-belem",
       "kind": "kids",
       "tier": "free",
-      "version": 1,
+      "version": 2,
       "featured": true,
       "files": {
-        "pt": "kids/estrela-belem/pt-v1.json"
+        "pt": "kids/estrela-belem/pt-v2.json"
       },
       "title": {
         "pt": "Uma Estrela sobre Belém"
