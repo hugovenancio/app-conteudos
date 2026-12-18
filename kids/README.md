@@ -1,15 +1,18 @@
 # Espaço Kids
 
 Daqui a app vai buscar histórias e desenhos novos para o Espaço Kids, sem
-precisar de uma versão nova nas lojas. Há três tipos:
+precisar de uma versão nova nas lojas. Há quatro tipos:
 
 - **BD** (banda desenhada): páginas para folhear.
 - **História em áudio**: um MP3 com uma imagem de fundo.
 - **Desenho «Pinta a Bíblia»**: uma grelha para pintar por números.
+- **Vídeo do YouTube**: um vídeo que toca dentro da app (ver «Vídeos do
+  YouTube», mais abaixo).
 
 As BD e as histórias em áudio entram nas filas «Banda Desenhada» e
 «Histórias em Áudio»; os desenhos entram na fila «Pinta a Bíblia». Com
-`featured: true`, uma BD ou história também aparece no destaque do topo.
+`featured: true`, uma BD ou história também aparece no destaque do topo
+(ou escolhe-se o destaque à mão: ver «Destaque do Kids»).
 
 Quando a criança abre uma história pela primeira vez, a app descarrega
 tudo (páginas, áudio, imagens) e guarda-o no telemóvel: daí para a frente
@@ -52,7 +55,7 @@ em `extra`:
 
 | Campo de `extra` | Para que serve |
 |---|---|
-| `medium` | **Obrigatório.** `comic` (BD), `audio` (história em áudio) ou `painting` (desenho). |
+| `medium` | **Obrigatório.** `comic` (BD), `audio` (história em áudio), `painting` (desenho) ou `video` (vídeo do YouTube). |
 | `category` | Fila onde aparece: `comics` («Banda Desenhada») ou `biblical-characters` («Histórias em Áudio»). Se faltar, as BD vão para `comics` e o áudio para `biblical-characters`. Os desenhos ignoram-no. |
 | `ageBand` | Idades, ex.: `"6-10 anos"` (a app traduz para inglês e espanhol) ou `{ "pt": "6-10 anos", "en": "Ages 6-10", "es": "6-10 años" }`. |
 | `durationMinutes` | Minutos de leitura ou de audição, mostrados no cartão. |
@@ -204,6 +207,111 @@ A capa de um desenho é a ilustração original (a que se vê no cartão e no
 ecrã de escolha de nível). O progresso de cada criança fica ligado à
 grelha: uma grelha nova (`grelha-v2.json`) começa do zero.
 
+## Vídeos do YouTube
+
+Um vídeo é só uma entrada na lista: não há ficheiros para descarregar nem
+descritor. A app mostra-o na fila «Vídeos», logo a seguir ao destaque, e
+toca-o dentro da app, no leitor do YouTube: sem vídeos sugeridos de
+outros canais no fim, e sem botões que abram a app ou o site do YouTube
+(a criança não sai do Kids). Precisa de internet; sem ligação, o ecrã do
+vídeo diz «Sem ligação à internet».
+
+Só funciona a partir da versão da app que vier depois da 1.7.9. A 1.7.9
+e as anteriores ignoram estas entradas (por não terem `files`), por isso
+podem ir para a lista sem estragar nada a ninguém.
+
+Campos próprios (em `extra`):
+
+| Campo de `extra` | Para que serve |
+|---|---|
+| `medium` | `"video"`. |
+| `youtube` | **Obrigatório.** O vídeo de cada língua: `{ "pt": "…", "en": "…", "es": "…" }`. Aceita o link (`https://youtu.be/…`, `https://www.youtube.com/watch?v=…`, `/shorts/…`, `/embed/…`) ou só o id (os 11 caracteres). Só aparece nas línguas que tiverem vídeo. Um texto sozinho (`"youtube": "https://youtu.be/…"`) conta só para português. |
+| `duration` | A duração como no YouTube, ex.: `"5:12"` (ou `"1:02:03"`). Aparece no canto do cartão. |
+| `durationMinutes` | Minutos para «Vídeo · 5 min». Se faltar, a app calcula-os a partir de `duration`. |
+| `ageBand` | Idades, como nas histórias (ex.: `"4-8 anos"`), no ecrã do vídeo. |
+
+E os campos de sempre:
+
+- `cover` é **obrigatória**: uma imagem do repositório, horizontal 16:9,
+  WebP **1280×720 px** (~150 KB). Sem capa o vídeo não aparece. A app
+  nunca usa as miniaturas do YouTube: a capa fica fixa e é escolhida por
+  nós. O cartão mostra-a inteira, com o ▶ ao centro: nada importante
+  debaixo do ▶ nem no canto de baixo à direita (duração).
+- `title` é o título e `description` a frase que aparece por baixo do
+  vídeo.
+- `files` não se usa.
+- `newUntil` mostra a etiqueta «NOVO» no cartão até essa data.
+- `featured` e `order` decidem a ordem na fila (os `featured` primeiro;
+  um vídeo `featured` também entra no destaque do topo, se não houver
+  `kidsDestaque`).
+- `tier: "plus"` fecha o vídeo para quem não é assinante (com a barreira
+  para adultos); `hidden`, `publishAt` e `unpublishAt` funcionam como nos
+  outros conteúdos.
+
+```json
+{
+  "id": "daniel-video",
+  "kind": "kids",
+  "tier": "free",
+  "version": 1,
+  "order": 1,
+  "newUntil": "2027-02-01T00:00:00Z",
+  "title": { "pt": "Daniel na cova dos leões",
+             "es": "Daniel en el foso de los leones" },
+  "description": { "pt": "Daniel orava a Deus três vezes por dia, mesmo quando o rei o proibiu. Deus fechou a boca dos leões!",
+                   "es": "Daniel oraba a Dios tres veces al día, aunque el rey lo prohibió. ¡Dios cerró la boca de los leones!" },
+  "cover": "kids/daniel-video/capa.webp",
+  "extra": {
+    "medium": "video",
+    "youtube": { "pt": "https://youtu.be/XXXXXXXXXXX",
+                 "es": "https://www.youtube.com/watch?v=YYYYYYYYYYY" },
+    "duration": "5:12",
+    "ageBand": "4-8 anos"
+  }
+}
+```
+
+A pasta do vídeo só tem a capa:
+
+```
+kids/
+  daniel-video/
+    capa.webp          1280×720, 16:9
+```
+
+Publicidade: a app não acrescenta anúncios, mas quem decide se o vídeo
+tem anúncios é o canal que o publicou no YouTube. Para o Kids, convém
+escolher vídeos de canais sem anúncios (ou do nosso próprio canal), e
+que permitam ser incorporados noutras apps — se o canal não deixar, o
+ecrã do vídeo diz «História não disponível».
+
+## Destaque do Kids
+
+O destaque do topo do Kids (o banner grande) pode ser escolhido à mão
+com `kidsDestaque`, no **topo** do `manifest.json` (ao lado de `items`,
+não dentro de uma entrada): os ids, pela ordem em que devem aparecer.
+Podem ser de qualquer história, BD ou vídeo, da lista ou das que vêm na
+app (`daniel-comic`, `david-goliath`, `jonas-comic`, `david-comic`). Os
+vídeos aparecem com a etiqueta «▶ Vídeo».
+
+```json
+{
+  "schema": 1,
+  "kidsDestaque": ["daniel-video", "estrela-belem", "david-goliath"],
+  "items": [ … ]
+}
+```
+
+- Ficam exatamente estes, por esta ordem.
+- Os que não existem na língua da app (ex.: um vídeo sem vídeo em
+  espanhol), escondidos (`hidden`), fora de datas, retirados com
+  `hideBundled` ou sem capa saltam-se.
+- Se nenhum servir — ou se `kidsDestaque` não existir —, fica a regra de
+  sempre: as entradas da lista com `featured: true` (por `order`) e
+  depois as da app em destaque (Daniel, David e Golias, Jonas).
+- Os desenhos «Pinta a Bíblia» não entram no destaque.
+- A 1.7.9 e anteriores ignoram `kidsDestaque` e usam a regra de sempre.
+
 ## Tamanhos recomendados
 
 | Ficheiro | Formato e tamanho |
@@ -214,6 +322,7 @@ grelha: uma grelha nova (`grelha-v2.json`) começa do zero.
 | Fundo do áudio | WebP vertical: **1080×2340 px** (~300 KB). Ocupa o ecrã todo e é cortado para preencher, por isso o essencial fica ao centro. |
 | Áudio | MP3 **mono, 96 kbps, 44,1 kHz** (5 minutos ≈ 3,5 MB). O de David e Golias está em estéreo a 256 kbps (8 MB): para voz, mono a 96 kbps soa igual. |
 | Capa do desenho para pintar | WebP vertical 2:3: **640×960 px** (~50–90 KB). |
+| Capa de um vídeo | WebP horizontal 16:9: **1280×720 px** (~150 KB). Na fila «Vídeos» aparece inteira; no destaque do topo corta um pouco dos lados. |
 | Ilustração para o conversor | PNG com pelo menos 1024 px de largura, contornos nítidos e cores planas (sem degradês nem texturas). |
 
 Ficheiros mais pequenos descarregam mais depressa e ocupam menos espaço
