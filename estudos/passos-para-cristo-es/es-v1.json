@@ -1,0 +1,266 @@
+{
+ "id": "passos-para-cristo-es",
+ "title": "El camino a Cristo",
+ "subtitle": "Elena G. de White",
+ "description": "El clásico que abrió el camino de la fe a millones. Trece capítulos breves que acompañan al alma desde el descubrimiento del amor de Dios hasta la alegría de vivir en Cristo.",
+ "author": "Ellen G. White",
+ "publisher": "Adaptación condensada en español a partir del original en inglés (1892), de dominio público.",
+ "coverGradient": [
+  "#E0BA7A",
+  "#C9A05C",
+  "#7A5A14"
+ ],
+ "accent": "#7A5A14",
+ "onAccent": "#FFFFFF",
+ "duration": 13,
+ "categories": [
+  "graca",
+  "egw"
+ ],
+ "featured": true,
+ "badge": "popular",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "El amor de Dios hacia el hombre",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev1",
+     "title": "La naturaleza nos habla del amor de Dios",
+     "body": "La naturaleza y la revelación dan testimonio del amor de Dios. Nuestro Padre celestial es la fuente de toda vida, sabiduría y alegría. Mira las maravillas de la creación: el sol que sale cada mañana, los árboles, las flores, los frutos, las aves. Todo nos habla de un Dios que ama. Hasta los campos cubiertos de verde y las estrellas que de noche llenan el cielo lo proclaman.\n\nEs verdad que el pecado desfiguró la obra original. Entre las espinas, las plagas, las lágrimas y la muerte, se ve que el mal ha entrado. Y sin embargo, lo que queda de la obra original sigue siendo un testigo del amor del Creador, que aun después de la caída sostuvo la tierra.\n\nPero la prueba suprema del amor de Dios no está en la naturaleza. Está en la cruz.\n\n> «Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.» (Jn 3:16)\n\nEl Padre no envió a Cristo para ganarnos su amor. Lo envió **porque** ya nos amaba. La cruz revela un amor que siempre estuvo ahí, desde antes de la creación del mundo. *«Con amor eterno te he amado»* (Jer 31:3).\n\nCristo, el Hijo eterno, se hizo hombre para salvarnos. No porque hubiera que convencer al Padre de amarnos, sino porque el Padre, por amor, se dio por entero.\n\nDios no se rindió con nosotros cuando Adán cayó. No se rinde con nosotros hoy. Y es imposible comprender este amor sin que el corazón se quebrante de gratitud.\n\nQue tu primer paso hacia Cristo sea, sencillamente, este: creer que Dios te ama. No porque lo merecieras. No porque seas bueno. Sino porque él **es** amor.\n\n*«En esto consiste el amor: no que nosotros hayamos amado á Dios, sino que él nos amó á nosotros, y ha enviado á su Hijo en propiciación por nuestros pecados.»* (1 Jn 4:10)."
+    },
+    {
+     "kind": "reflection",
+     "id": "r1",
+     "title": "Reflexiona",
+     "prompt": "Si hoy dejaras que Dios te amara sin necesidad de merecerlo, ¿qué cambiaría en ti?"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "La necesidad que el pecador tiene de Cristo",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev2",
+     "title": "El abismo que solo el amor puede cruzar",
+     "body": "Dios creó al hombre a su imagen: puro, noble, feliz, en perfecta armonía con el Creador. Pero por la desobediencia esa imagen quedó manchada. El pecado entró en el mundo y separó al hombre de Dios. Toda la naturaleza humana está bajo esa ruptura: los pensamientos, las emociones, la voluntad.\n\nEl hombre no puede salvarse a sí mismo. Podemos querer ser buenos. Podemos luchar contra el pecado. Pero no logramos, por nuestro propio esfuerzo, arrancar la raíz del mal. *«Y por todos murió, para que los que viven, ya no vivan para sí, mas para aquel que murió y resucitó por ellos.»* (2 Co 5:15). Solo Cristo puede restaurar lo que se perdió.\n\nEl error fatal es pensar que una reforma exterior resuelve el problema interior. Podemos corregir hábitos, cambiar de ropa, hablar con amabilidad, y seguir separados de Dios en el corazón. Jesús le dijo a Nicodemo, un hombre religioso y correcto: *«Os es necesario nacer otra vez»* (Jn 3:7).\n\nEs una obra que hace Dios. No somos nosotros quienes nos regeneramos: es Cristo en nosotros, por el Espíritu Santo. Nuestra parte es rendirnos. Admitir la necesidad. Abrir la puerta.\n\nCristo vino *«á buscar y á salvar lo que se había perdido»* (Lc 19:10). No vino solo a dar una ley mejor, una enseñanza más clara, un ejemplo más puro: vino a darse a sí mismo. Sin él, morimos; con él, vivimos.\n\nReconocer nuestra necesidad de Cristo es la primera señal de que la gracia está obrando. Quien cree que no necesita médico nunca buscará curarse. Pero los que están *«trabajados y cargados»* (Mt 11:28) son precisamente aquellos a quienes Jesús llama: *«Venid á mí.»*\n\nNo esperes a sentir que eres digno. Por ti mismo nunca lo serás. Ve tal como estás, con todo lo roto y lo sucio, y deja que él haga la obra."
+    },
+    {
+     "kind": "reflection",
+     "id": "r2",
+     "title": "Reflexiona",
+     "prompt": "¿Qué área de tu vida estás intentando reformar con tu propio esfuerzo, cuando deberías entregársela a Cristo?"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "El arrepentimiento",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev3",
+     "title": "No solo dolor: un regreso",
+     "body": "El arrepentimiento no es solo sentir tristeza por el pecado. Es más: es un cambio profundo de mente, de corazón y de dirección.\n\nEn la Escritura hay dos tristezas diferentes. Pablo las explica:\n\n> «Porque el dolor que es según Dios, obra arrepentimiento saludable, de que no hay que arrepentirse; mas el dolor del siglo obra muerte.» (2 Co 7:10)\n\nLa primera mira el pecado y ve la ofensa hecha a Dios. La segunda mira el pecado y solo ve las consecuencias para uno mismo. Judas sintió la segunda, y se ahorcó. Pedro sintió la primera, y fue restaurado.\n\n¿Cómo llegamos al verdadero arrepentimiento? No por nuestro propio esfuerzo. *«Su benignidad te guía á arrepentimiento»* (Ro 2:4). Es mirando el amor del Padre y la cruz del Hijo como el corazón se ablanda. Cuanto más nos acercamos a Cristo, más sentimos la profundidad del pecado, y más nos atrae su gracia.\n\nAlgunos esperan *«sentirse lo bastante arrepentidos»* antes de ir a Cristo. Es un engaño. No somos nosotros quienes producimos el arrepentimiento; es Cristo quien lo obra en nosotros. *«A éste ha Dios ensalzado con su diestra por Príncipe y Salvador, para dar á Israel arrepentimiento y remisión de pecados.»* (Hch 5:31). El arrepentimiento es un don: pídeselo.\n\nNo esperes a ser mejor para ir a Jesús. Ve a él **tal como estás**, y déjalo obrar. Admite tu pecado. Dile: *«Señor, no puedo solo. Tú tienes que cambiar mi corazón.»*\n\nEsta es la verdadera entrada a la vida cristiana."
+    },
+    {
+     "kind": "reflection",
+     "id": "r3",
+     "title": "Reflexiona",
+     "prompt": "¿Qué te impide ir hoy a Cristo, exactamente como estás?"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "La confesión",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev4",
+     "title": "La sanidad comienza cuando se nombra la herida",
+     "body": "La confesión es el lado visible del arrepentimiento. La Palabra es clara:\n\n> «Si confesamos nuestros pecados, él es fiel y justo para que nos perdone nuestros pecados, y nos limpie de toda maldad.» (1 Jn 1:9)\n\nConfesar no es una fórmula genérica (*«perdóname mis pecados»*): es nombrar con honestidad lo que sabemos que está mal. El pecado vive en la oscuridad; la confesión trae luz.\n\nDavid, después de su caída con Betsabé, escribió el Salmo 51: *«Porque yo reconozco mis rebeliones; y mi pecado está siempre delante de mí»* (Sal 51:3). No esconde. No se excusa. No culpa a Betsabé ni a Urías. Llama al pecado por su nombre y pide misericordia.\n\nHay tres clases de confesión:\n\n1. **A Dios**, por todos los pecados. Directamente, sin intermediario humano.\n2. **A quien herimos**, por los pecados cometidos contra otra persona. Jesús dijo: *«Por tanto, si trajeres tu presente al altar, y allí te acordares de que tu hermano tiene algo contra ti, Deja allí tu presente delante del altar, y vete, vuelve primero en amistad con tu hermano, y entonces ven y ofrece tu presente.»* (Mt 5:23-24).\n3. **A la iglesia o a alguien de confianza**, cuando el pecado afectó a la comunidad o cuando necesitas ayuda para cambiar. *«Confesaos vuestras faltas unos á otros, y rogad los unos por los otros, para que seáis sanos»* (Stg 5:16).\n\nLa confesión no hace que Dios perdone: él ya está dispuesto. La confesión prepara **tu corazón** para recibir el perdón.\n\nCuidado con las confesiones que disimulan. *«Que Dios me perdone si ofendí a alguien»* esconde la responsabilidad. La verdadera confesión es concreta: *«Pequé al hacer esto, contra esta persona, y estoy arrepentido.»* Cuesta más. Sana más."
+    },
+    {
+     "kind": "reflection",
+     "id": "r4",
+     "title": "Reflexiona",
+     "prompt": "¿Hay alguna confesión concreta, a Dios o a alguien, que necesitas hacer hoy y que has ido postergando?"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "La consagración",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev5",
+     "title": "Entregarte por completo",
+     "body": "La condición para obtener la vida eterna es hoy la misma de siempre, la misma que oyó el joven rico de Mateo 19: *«Ven, sígueme.»*\n\nNo es una mera aceptación intelectual. Es entregarle a Cristo **todo lo que eres**: la voluntad, los afectos, el tiempo, los talentos, el dinero, los planes. La consagración es poner todo a los pies de Aquel que nos compró.\n\nY aquí es donde muchos dudan. Entregan una parte, pero se guardan otra. Confían en Dios para la vida eterna, pero no para la vida de esta semana. Le entregan el sábado, pero no el martes. Le entregan el diezmo, pero no todo el presupuesto.\n\nEl Señor no acepta entregas a medias: no porque sea severo, sino porque sabe que todo lo que le retenemos se echa a perder. Un corazón dividido es un corazón infeliz.\n\n> «Dame, hijo mío, tu corazón.» (Pr 23:26)\n\nMuchos piensan: *«Si me entrego por completo, Dios me va a pedir algo que no quiero hacer.»* Pero en realidad la entrega total trae la libertad total. Lo que Dios quita, lo devuelve multiplicado. *«Porque mi yugo es fácil, y ligera mi carga.»* (Mt 11:30).\n\nLa consagración no es una decisión de una sola vez: es una disposición diaria. Cada mañana, otra vez, pones a los pies de Cristo lo que es tuyo y le dices: *«Señor, mi vida es tuya. Haz lo que quieras.»*\n\nSi dudas, pregúntate: ¿hay alguien en quien confíes más que en el Creador que murió por ti? No lo hay.\n\nEntrégate. Por completo. Y descubre que en ese momento la propia voluntad, que parecía morir, empieza a vivir de verdad."
+    },
+    {
+     "kind": "reflection",
+     "id": "r5",
+     "title": "Reflexiona",
+     "prompt": "¿Qué parte de tu vida le has estado reteniendo a Dios? ¿Qué pasaría si se la entregaras hoy?"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Fe y aceptación",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev6",
+     "title": "Tomarle la palabra a Dios",
+     "body": "Muchos preguntan: *«¿Cómo puedo aceptar a Cristo?»* La respuesta es sencilla: tómale la palabra.\n\nLa fe es confiar en lo que Dios dijo. No es un sentimiento ni una certeza emocional: es la decisión de creer.\n\n> «Mas á todos los que le recibieron, dióles potestad de ser hechos hijos de Dios, á los que creen en su nombre:» (Jn 1:12)\n\nMira lo que dice este versículo: *a los que le recibieron les dio potestad de ser hijos de Dios, a los que creen en su nombre*. Recibir es creer. Creer es aceptar.\n\nAlgunos esperan un sentimiento especial antes de llamarse cristianos. Esperan alegría, paz, una certeza que se pueda sentir. Pero el fundamento de la fe no son los sentimientos: es la promesa.\n\nDios dijo: *«Si confesamos nuestros pecados, él es fiel y justo para que nos perdone»* (1 Jn 1:9). ¿Confesaste? Entonces, por su palabra, estás perdonado. No porque te sientas perdonado, sino porque él lo dijo.\n\nDios dijo: *«Al que á mí viene, no le hecho fuera»* (Jn 6:37). ¿Fuiste a él? Entonces él te recibe. No porque te sientas recibido, sino porque él lo dijo.\n\nLa fe es actuar según la palabra de Dios **antes** de ver el resultado. El fruto del Espíritu (alegría, paz, amor) vendrá después. Primero la fe, después el sentimiento; nunca al revés.\n\nLos sentimientos suben y bajan según la salud, el clima, las circunstancias. La palabra de Dios no se mueve. Edifica sobre ella.\n\nSi te parece imposible creer, empieza con una oración sencilla: *«Creo, ayuda mi incredulidad»* (Mr 9:24). Dios honra esa oración. Y te tomará de la mano."
+    },
+    {
+     "kind": "reflection",
+     "id": "r6",
+     "title": "Reflexiona",
+     "prompt": "¿En qué promesa de Dios necesitas confiar hoy, aunque todavía no sientas nada?"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "La prueba del discipulado",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev7",
+     "title": "El fruto revela el árbol",
+     "body": "¿Cómo saber si tu conversión es real?\n\nJesús dio la prueba más sencilla: *«Por sus frutos los conoceréis»* (Mt 7:16). Un árbol bueno no da frutos amargos. Un corazón que ha nacido de nuevo no produce las mismas obras de antes.\n\nNo se trata de perfección: se trata de **dirección**. Quien se ha convertido de verdad cae, pero vuelve a Cristo. Quien nunca se convirtió cae y sigue indiferente. La diferencia está en la respuesta.\n\nFíjate en lo que cambia:\n\n- **Los afectos.** Antes el pecado te atraía; ahora te repugna. Antes orar era un deber; ahora es un alivio.\n- **Los intereses.** Antes el mundo era el tema central; ahora lo es Cristo. La Biblia se vuelve alimento, no obligación.\n- **Los pensamientos.** Antes encontrabas justificación para pequeños engaños; ahora te pesan en la conciencia.\n- **El amor.** Antes el centro era el yo; ahora empiezas a interesarte de verdad por los demás.\n\nEl discípulo que no da ningún fruto, con el tiempo, tiene que preguntarse si alguna vez estuvo unido a la vid.\n\nEsta es la **prueba del discipulado**: no una lista de reglas, sino la evidencia de una naturaleza nueva.\n\nCuidado con el peligro opuesto: quienes dan fruto verdadero muchas veces dudan de sí mismos. Porque cada vez que se acercan más a Cristo, ven más el pecado que aún queda. Esa conciencia del pecado es, paradójicamente, señal de vida. Los muertos no se quejan.\n\n*«Os digo, que así habrá más gozo en el cielo de un pecador que se arrepiente, que de noventa y nueve justos, que no necesitan arrepentimiento.»* (Lc 15:7). Si te sientes como un pecador arrepentido, vas por buen camino.\n\nEl árbol crecerá. El fruto madurará. Basta con permanecer en la vid."
+    },
+    {
+     "kind": "reflection",
+     "id": "r7",
+     "title": "Reflexiona",
+     "prompt": "¿Qué fruto ha ido creciendo en tu vida desde que conoces a Cristo, por pequeño que sea?"
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "title": "El crecimiento en Cristo",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev8",
+     "title": "Permanecer en la vid",
+     "body": "La conversión es el nacimiento. La santificación es el crecimiento. Ningún bebé llega al mundo siendo adulto: todos crecen poco a poco, con alimento, ejercicio y relación.\n\nJesús usó una imagen perfecta:\n\n> «Estad en mí, y yo en vosotros. Como el pámpano no puede llevar fruto de sí mismo, si no estuviere en la vid; así ni vosotros, si no estuviereis en mí. Yo soy la vid, vosotros los pámpanos: el que está en mí, y yo en él, éste lleva mucho fruto; porque sin mí nada podéis hacer.» (Jn 15:4-5)\n\nEl secreto de la vida cristiana no está en redoblar el esfuerzo: está en la unión con Cristo. El pámpano no se esfuerza por dar fruto; simplemente permanece unido a la vid, y la savia hace el resto.\n\n¿Cómo *permanece* el pámpano? Para el cristiano, son unos hábitos sencillos de cada día:\n\n- **La oración**, la respiración del día.\n- **La Palabra**, el alimento diario, aunque sean pocas líneas.\n- **El sábado**, la pausa semanal que devuelve el equilibrio.\n- **La comunidad**, la red de hermanos que nos sostiene.\n- **El servicio**, el cauce por donde fluye el amor recibido.\n\nNinguno de estos hábitos, por sí solo, produce santidad; pero juntos te mantienen unido.\n\nHay tiempos de crecimiento rápido y otros lentos. Hay inviernos en que parece que nada crece. Pero la vid sigue trabajando en lo oculto, en las raíces, donde no se ve. Confía.\n\n*«Estando confiado de esto, que el que comenzó en vosotros la buena obra, la perfeccionará hasta el día de Jesucristo;»* (Fil 1:6). No te toca a ti terminar lo que Cristo empezó. Basta con que no dejes de permanecer.\n\nTu parte es sencilla: no separarte de la vid. Lo demás es obra suya."
+    },
+    {
+     "kind": "reflection",
+     "id": "r8",
+     "title": "Reflexiona",
+     "prompt": "¿Cuál de estos hábitos (oración, Palabra, sábado, comunidad, servicio) necesita hoy más atención en tu vida?"
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "title": "La obra y la vida",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev9",
+     "title": "Recibir para dar",
+     "body": "El amor de Cristo, cuando llena un corazón, no se queda allí. Rebosa.\n\n> «Mas el que bebiere del agua que yo le daré, para siempre no tendrá sed: mas el agua que yo le daré, será en él una fuente de agua que salte para vida eterna.» (Jn 4:14)\n\nFíjate: no es un depósito, es una fuente. Lo que entra, sale. Lo que se recibe, se comparte.\n\nMuchos cristianos viven angustiados porque acumulan la gracia sin darla. Estudian mucho, oran mucho, pero el corazón se seca, porque la vida cristiana **fue hecha para fluir**.\n\nDios pudo haber escogido ángeles para anunciar el evangelio. No lo hizo. Nos escogió a nosotros. No porque estemos capacitados; al contrario, precisamente porque somos imperfectos. Lo que más impresiona a un vecino no es un santo impecable, sino alguien quebrantado que fue liberado.\n\nServir puede tener mil formas:\n\n- **Hablar de lo que sabes de Cristo** a quien te escucha, sin presionar.\n- **Visitar a quien está solo**: un anciano, un enfermo, un vecino recién llegado.\n- **Dar lo que tienes**: tiempo, dinero, una comida, un abrazo.\n- **Enseñar lo que aprendiste**: en la iglesia, en casa, a un hijo.\n- **Orar por los demás** en silencio: ese ya es el mayor de los servicios.\n\nEn el servicio se disipan muchas dudas. Quien solo piensa en sí mismo y en sus problemas se ahoga en ellos. Quien mira a los demás se olvida de sí por un momento, y es en ese olvido donde entra la alegría.\n\nNo esperes a sentirte *«listo para servir»*. Empieza en pequeño. Empieza hoy. La savia solo corre por una rama unida a la vid, y solo se vuelve fruto en una rama expuesta al viento, al sol y al trabajo.\n\n*«De gracia recibisteis, dad de gracia»* (Mt 10:8)."
+    },
+    {
+     "kind": "reflection",
+     "id": "r9",
+     "title": "Reflexiona",
+     "prompt": "¿A quién te puede estar pidiendo Dios que sirvas esta semana, aunque sea en algo pequeño?"
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "title": "El conocimiento de Dios",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev10",
+     "title": "Tres libros: la creación, las Escrituras, la providencia",
+     "body": "Según Jesús, la vida eterna es una relación: *«Esta empero es la vida eterna: que te conozcan el solo Dios verdadero, y á Jesucristo, al cual has enviado.»* (Jn 17:3).\n\nConocer, no solo saber acerca de. Hay una diferencia enorme entre conocer la biografía de alguien y estar con esa persona.\n\nDios nos da tres libros para conocerlo:\n\n**1. La creación.** *«Los cielos cuentan la gloria de Dios, y la expansión denuncia la obra de sus manos.»* (Sal 19:1). Cada puesta de sol, cada árbol, cada estrella es una carta del Creador. Sal. Mira. Presta atención. La naturaleza habla, pero solo la escuchan los que hacen silencio.\n\n**2. Las Escrituras.** La Biblia es la forma más clara que Dios escogió para revelarse. Si la naturaleza habla de un Dios grandioso, la Biblia nos muestra a un Dios personal, que sale a tu encuentro. Léela cada día, poco a poco, como quien conversa. Pregunta mientras lees: *«Señor, ¿qué quieres que vea hoy aquí?»*\n\n**3. La providencia.** La forma en que Dios obra en tu vida también es una revelación. Mira hacia atrás y descubre sus huellas. Dónde abrió puertas inesperadas. Dónde cerró caminos que parecían buenos. Dónde te levantó después de caer. *«Y sabemos que á los que á Dios aman, todas las cosas les ayudan á bien, es á saber, á los que conforme al propósito son llamados.»* (Ro 8:28).\n\nConocerlo es la tarea de toda una vida, y también de toda una eternidad. Cuanto más lo conoces, más descubres que apenas empezaste a conocerlo.\n\nEl mundo nos invita a conocer mil cosas. Es posible pasar una vida entera siguiendo noticias, tendencias y personas, y llegar al final sin haber conocido al Único que nos conoce de verdad.\n\nDedícale tiempo. Abre el libro. Mira el cielo. Observa la providencia. Y déjate encontrar."
+    },
+    {
+     "kind": "reflection",
+     "id": "r10",
+     "title": "Reflexiona",
+     "prompt": "¿A cuál de estos tres libros (creación, Escrituras, providencia) le dedicas menos atención? ¿Cómo puedes equilibrarlo?"
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "title": "El privilegio de la oración",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev11",
+     "title": "Respirar el aire del cielo",
+     "body": "La oración es la respiración del alma. Es el secreto del poder espiritual. Quitarle la oración a un cristiano es tan absurdo como quitarle el aire a un ser humano: ambos mueren.\n\n> «Orad sin cesar.» (1 Ts 5:17)\n\nNo es un mandato imposible. Es una invitación a vivir en comunión constante: no siempre de rodillas, pero siempre en conversación silenciosa con el Padre. Mientras conduces. Mientras trabajas. Mientras esperas en el semáforo.\n\nDios no necesita fórmulas. El modelo que dio Cristo, el Padrenuestro, se dice en unos segundos. *«Venid á mí»* (Mt 11:28) es una invitación, no un protocolo.\n\nHay tres razones para orar:\n\n**1. Para adorar.** Empezar por la alabanza. Reconocer quién es Dios antes de pedir lo que queremos.\n**2. Para confesar.** Mantener corto el hilo que une la conciencia con el cielo. No dejar que los pecados se acumulen.\n**3. Para pedir.** Por nosotros, por los demás, por el mundo. *«Pedid, y se os dará»* (Mt 7:7).\n\n¿Qué impide orar a las personas?\n\n- **La duda.** *«¿De verdad Dios escucha?»* Sí. *«Cercano está Jehová á todos los que le invocan, á todos los que le invocan de veras.»* (Sal 145:18).\n- **La vergüenza.** *«No soy digno.»* Nadie lo es. Ve en la gracia, no en el mérito.\n- **La apatía.** *«No tengo ganas.»* Ora de todos modos. El sentimiento vendrá después, como con la fe.\n- **Las ocupaciones.** *«No tengo tiempo.»* Se atribuye a Martín Lutero esta frase: *«Tengo tanto que hacer hoy que no puedo dejar de pasar tres horas en oración.»*\n\nLee la Biblia con oración. Duérmete orando. Despiértate orando. La oración no es un acto religioso separado de la vida: es el sistema circulatorio de la vida cristiana.\n\n*«Y todo lo que pidiereis en oración, creyendo, lo recibiréis.»* (Mt 21:22)."
+    },
+    {
+     "kind": "reflection",
+     "id": "r11",
+     "title": "Reflexiona",
+     "prompt": "Si orar es respirar el cielo, ¿cuántas veces al día respiras? ¿Qué cambiaría si te detuvieras tres veces al día para hacerlo?"
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "title": "Qué hacer con la duda",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev12",
+     "title": "La fe que crece con la luz, no con la oscuridad",
+     "body": "Llegará un día (probablemente temprano en tu vida cristiana) en que la duda te visitará.\n\n*«¿De verdad existe Dios?» «¿Son fieles las Escrituras?» «¿Tengo yo la salvación?»*\n\nNo te asustes. La duda no es pecado: es parte de ser humano. Hasta Abraham preguntó: *«Señor Jehová, ¿en qué conoceré…?»* (Gn 15:8). Hasta Juan el Bautista preguntó: *«¿Eres tú aquél que había de venir, ó esperaremos á otro?»* (Mt 11:3).\n\nEl problema no es que aparezca la duda. Es cómo la manejas.\n\nLa Escritura ofrece tres principios:\n\n**1. No alimentes la duda con más duda.** Muchos, cuando dudan, se sumergen en libros escépticos, podcasts adversos y conversaciones que solo corroen. Es como regar la mala hierba. La duda necesita menos alimento, no más.\n\n**2. Actúa según la luz que tienes.** En la Biblia hay pasajes que sabes que son verdad, aunque otros te confundan. Actúa según la luz que ya tienes. Obedece lo que ya entendiste. Jesús prometió: *«El que quisiere hacer su voluntad, conocerá de la doctrina si viene de Dios, ó si yo hablo de mí mismo.»* (Jn 7:17). La fe y la obediencia crecen juntas.\n\n**3. Busca a Cristo, no la respuesta.** Muchos quieren tener primero todas las respuestas para después creer. Pero la fe es una persona, no una fórmula. Cuando miras a Cristo (su amor, su vida, su cruz, su resurrección), las dudas no desaparecen todas, pero dejan de dominarte. *«Señor, ¿á quién iremos? tú tienes palabras de vida eterna»* (Jn 6:68).\n\nHay misterios que quedarán sin resolver en esta vida. Dios no nos debe explicaciones de todo. Pero lo esencial para la salvación está claro.\n\nAférrate a lo que es claro. Lo que es oscuro queda para la eternidad.\n\nY cuando la duda llame a la puerta, ora: *«Creo, ayuda mi incredulidad»* (Mr 9:24). Él honra esa oración."
+    },
+    {
+     "kind": "reflection",
+     "id": "r12",
+     "title": "Reflexiona",
+     "prompt": "¿Qué duda has estado alimentando? ¿Y según qué verdad clara puedes decidir actuar hoy, a pesar de ella?"
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "title": "Regocijaos en el Señor",
+   "segments": [
+    {
+     "kind": "devotional",
+     "id": "dev13",
+     "title": "El gozo que es vuestra fortaleza",
+     "body": "La vida cristiana es una vida de gozo.\n\n> «El gozo de Jehová es vuestra fortaleza.» (Neh 8:10)\n\nNo el gozo artificial del mundo, que depende de las circunstancias y se evapora cuando el mar se agita. Sino un gozo que nace de saber **a Quién pertenecemos**: ese es invencible.\n\nMuchos cristianos viven como si tuvieran arrepentimiento pero no perdón. Miran hacia adentro y encuentran pecado; no miran hacia arriba para ver al Salvador. Por eso viven abatidos.\n\nEl remedio es sencillo e inmediato: **mirar a Cristo**.\n\nPor cada vez que te miras al espejo y ves defectos, mira diez veces al Cordero en la cruz.\nPor cada vez que piensas en tus fracasos, recuerda una vez más su victoria.\nPor cada día en que quieras darte por perdido, recibe este versículo: sus misericordias *«nuevas son cada mañana»* (Lm 3:23).\n\nEl cristiano triste da un mal testimonio. Al mundo no lo atraen las religiones grises. Lo atraen las vidas que brillan, que tienen algo que el dinero no compra.\n\nEn Filipenses, Pablo, que escribía desde una prisión, repitió: *«Gozaos en el Señor siempre: otra vez digo: Que os gocéis.»* (Fil 4:4). Dos veces, en una sola frase. No es opcional. Es una orden, y una promesa.\n\nEsta es la vida en Cristo:\n\n- **Por la mañana**: gratitud. Un nuevo día, el perdón renovado, el aliento prestado.\n- **Durante el día**: obediencia sencilla. Un paso a la vez. Sin intentar ser santo en lo grande; solo santo en lo pequeño.\n- **Por la noche**: entrega. Lo que hiciste bien, para Dios. Lo que fallaste, también. Ambas cosas quedan en sus manos.\n- **Mañana**: esperanza. La segunda venida. El Esposo que viene.\n\nY así, paso a paso, el camino **hacia** Cristo se convierte en el camino **con** Cristo. Y un día, el camino **con** Cristo se convertirá en la eternidad **en** Cristo.\n\nLlegaste al final de estos trece días. Pero es el comienzo de toda una vida.\n\n*«Y la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús.»* (Fil 4:7).\n\nVe en paz."
+    },
+    {
+     "kind": "reflection",
+     "id": "r13",
+     "title": "Reflexiona",
+     "prompt": "Al cerrar estos 13 días, ¿qué quieres escribir como primer paso concreto de tu vida en Cristo?"
+    },
+    {
+     "kind": "memory",
+     "id": "m13",
+     "title": "Versículo final",
+     "reference": "Filipenses 4:4",
+     "text": "Gozaos en el Señor siempre: otra vez digo: Que os gocéis."
+    }
+   ]
+  }
+ ]
+}

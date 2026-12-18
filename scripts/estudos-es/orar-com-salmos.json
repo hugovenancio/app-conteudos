@@ -1,0 +1,107 @@
+{
+ "id": "orar-com-salmos",
+ "title": "Orar con los Salmos",
+ "subtitle": "Diez salmos como oraciones personales",
+ "description": "Los Salmos son el libro de oración que Dios mismo nos dio. Diez días orando con David: lamento, confesión, confianza, angustia, alabanza. Tu voz en la voz de él.",
+ "author": "App Adventista",
+ "coverGradient": ["#BCE3DF", "#62B4AB", "#2E8F82"],
+ "accent": "#2E8F82",
+ "onAccent": "#FFFFFF",
+ "duration": 10,
+ "categories": ["oracao", "biblia"],
+ "badge": "recomendado",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Salmo 23: confianza",
+   "segments": [
+    {"kind": "bible", "id": "sl23", "title": "Salmo 23", "reference": "Salmo 23"},
+    {"kind": "devotional", "id": "dev1", "title": "«Jehová es mi pastor»", "body": "El Salmo 23 es quizás el más amado de todos. David, que fue pastor antes de ser rey, sabía por experiencia lo que significa un **buen pastor**.\n\nLa oración del Salmo 23 puede ser tuya hoy, frase por frase:\n\n> **«Jehová es mi pastor»**: una afirmación de pertenencia. No eres tú quien cuida de ti. Alguien te cuida.\n\n> **«Nada me faltará»**: tienes lo esencial, hoy y mañana.\n\n> **«En lugares de delicados pastos me hará yacer»**: él cuida de tu descanso y de tu alimento.\n\n> **«Junto á aguas de reposo me pastoreará»**: no torrentes que asusten. Aguas tranquilas.\n\n> **«Confortará mi alma»**: te trae de vuelta cuando te cansas.\n\n> **«Aunque ande en valle de sombra de muerte, no temeré mal alguno»**: el valle puede llegar. Él se queda.\n\n> **«Tu vara y tu cayado me infundirán aliento»**: hasta la disciplina es consuelo.\n\n> **«Aderezarás mesa delante de mí»**: en medio de la dificultad, hay provisión.\n\nOra así hoy:\n\n**«Señor, tú eres mi pastor. Me faltan tantas cosas en el día a día: paciencia, sabiduría, valor. Pero prometiste que nada esencial me faltará. Guíame hoy junto a aguas de reposo. Y cuando llegue el valle, no me dejes temer. Amén.»**"},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "¿Qué versículo del Salmo 23 necesitas más hoy: aguas de reposo, valle de sombra o mesa preparada?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Salmo 51: confesión",
+   "segments": [
+    {"kind": "bible", "id": "sl51", "title": "Salmo 51", "reference": "Salmo 51"},
+    {"kind": "devotional", "id": "dev2", "title": "«Crea en mí, oh Dios, un corazón limpio»", "body": "El Salmo 51 es la oración de David después de su pecado con Betsabé y del asesinato de Urías. El rey había cometido **dos pecados gravísimos** (adulterio y homicidio) y el profeta Natán vino a confrontarlo.\n\nLa reacción de David es un modelo de **arrepentimiento genuino**:\n\n> «{{RV:Sal 51:1}}»\n\nNo pide tolerancia. Pide **misericordia**: lo que no merece.\n\n> «{{RV:Sal 51:3}} … {{RV:Sal 51:5}}»\n\nNo pone excusas. Reconoce que **el problema es profundo**, no superficial.\n\n> «{{RV:Sal 51:7}}»\n\nSolo Dios puede limpiar. No las promesas. No las buenas obras. **Su lavamiento.**\n\n> «{{RV:Sal 51:10}}»\n\nPide un corazón **nuevo**. No una mejora del viejo: una nueva creación.\n\n> «Vuélveme el gozo de tu salud.» (Sal 51:12)\n\nEl pecado le había robado la alegría. Pide que se la devuelva.\n\nSi hay un pecado que te pesa, ora así hoy:\n\n**«Señor, ten piedad de mí. Confieso [nómbralo]. No tengo excusa. Te pido perdón, no por mis méritos, sino por tu misericordia. Crea en mí un corazón limpio. Devuélveme la alegría. En el nombre de Cristo, que murió también por este pecado. Amén.»**"},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Hay algún pecado concreto que nunca confesaste con esta profundidad? Hazlo hoy."}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Salmo 103: gratitud",
+   "segments": [
+    {"kind": "bible", "id": "sl103", "title": "Salmo 103", "reference": "Salmo 103"},
+    {"kind": "devotional", "id": "dev3", "title": "«Bendice, alma mía, á Jehová»", "body": "El Salmo 103 es alabanza sin fin. David le ordena a su propia alma:\n\n> «{{RV:Sal 103:1}}»\n\nA veces el alma necesita que se le **ordene** agradecer. La gratitud no siempre surge sola: hay que elegirla.\n\nY David sigue, con una lista:\n\n> «{{RV:Sal 103:3-5}}»\n\n**Cinco verbos de Dios:** perdona, sana, rescata, corona, sacia. Ninguno es casual.\n\n> «{{RV:Sal 103:12}}»\n\nEl oriente y el occidente nunca se encuentran: esa es la distancia de tus pecados perdonados.\n\n> «{{RV:Sal 103:13}}»\n\nDios es Padre. **Compasivo.** Conoce tu fragilidad.\n\n> «{{RV:Sal 103:14}}»\n\nNo te exige lo que no puedes dar. Sabe que eres polvo.\n\nHoy, ora con el Salmo 103:\n\n**«Bendice, alma mía, a Jehová. Por los pecados perdonados: gracias. Por la salud que todavía tengo: gracias. Por tu protección todos estos años: gracias. Por ser un Padre para mí: gracias. Bendito seas, Señor.»**\n\nHaz una lista de 5 cosas por las que das gracias hoy. No dejes pasar la gratitud sin ponerle nombre."},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "¿Cuáles son las 5 cosas por las que quieres dar gracias hoy?"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Salmo 121: protección",
+   "segments": [
+    {"kind": "bible", "id": "sl121", "title": "Salmo 121", "reference": "Salmo 121"},
+    {"kind": "devotional", "id": "dev4", "title": "«Alzaré mis ojos á los montes»", "body": "El Salmo 121 es un **cántico gradual**: lo cantaban los peregrinos que subían a Jerusalén para las fiestas. Entre montañas. Expuestos a los asaltantes. Cansados.\n\n> «{{RV:Sal 121:1-2}}»\n\nLos montes no socorren. Dan sombra, esconden peligros. **El socorro viene de Aquel que hizo los montes.**\n\n> «{{RV:Sal 121:3}}»\n\nDios no duerme. Las 24 horas. Siempre despierto a tu lado.\n\n> «{{RV:Sal 121:7}}»\n\nNo es solo protección física: es **guardar el alma**. Lo más importante.\n\n> «{{RV:Sal 121:8}}»\n\nSalidas y entradas: cada día, todos los días. Dios es el guardián.\n\nOra hoy con el Salmo 121:\n\n**«Señor, alzo mis ojos. Hoy me siento vulnerable en [nómbralo: salud, trabajo, familia, miedo]. Mi socorro no viene de los montes de este mundo: viene de ti. Guárdame. Guarda a los que amo. Guarda mi salida y mi entrada. Hasta mañana. Amén.»**\n\nUsa este salmo como **oración de la mañana** durante una semana. Notarás la diferencia."},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "¿En qué situación actual necesitas recordar que Dios «no se adormecerá ni dormirá»?"}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Salmo 139: intimidad",
+   "segments": [
+    {"kind": "bible", "id": "sl139", "title": "Salmo 139", "reference": "Salmo 139"},
+    {"kind": "devotional", "id": "dev5", "title": "«Oh Jehová, tú me has examinado y conocido»", "body": "El Salmo 139 es **temible y hermoso**. Temible porque Dios lo sabe **todo** de ti. Hermoso porque Dios **ama** todo de ti.\n\n> «{{RV:Sal 139:1-4}}»\n\nNo hay privacidad delante de Dios. Y eso es una **buena noticia**, no una mala. Porque alguien que te conoce perfectamente y aun así te ama: eso es **un hogar**.\n\n> «{{RV:Sal 139:7-8}}»\n\nNo hay adónde huir. Ni al cielo ni a lo profundo de la tierra. Dios está.\n\n> «{{RV:Sal 139:13-14}}»\n\nNo eres un accidente. Fuiste **tejido** con intención en el vientre de tu madre. Cada célula, diseñada.\n\n> «{{RV:Sal 139:23-24}}»\n\nDavid **invita** a Dios a examinarlo. No se esconde. No se defiende. Se abre.\n\nOra hoy:\n\n**«Señor, tú me conoces. Más de lo que yo me conozco. Ves los lugares donde me escondo hasta de mí mismo. Examíname. Si hay en mí algo malo, muéstramelo. Guíame en el camino eterno. Gracias por haberme formado. Soy obra tuya. Amén.»**"},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "¿Te asusta o te consuela que Dios te conozca por completo?"}
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Salmo 13: lamento",
+   "segments": [
+    {"kind": "bible", "id": "sl13", "title": "Salmo 13", "reference": "Salmo 13"},
+    {"kind": "devotional", "id": "dev6", "title": "«¿Hasta cuándo, Jehová?»", "body": "No toda oración es alegre. La Biblia contiene **salmos de lamento**: clamores de sufrimiento de personas que aman a Dios, pero lo están pasando mal.\n\nEl Salmo 13 es uno de los más breves y directos:\n\n> «{{RV:Sal 13:1-2}}»\n\nCuatro veces *«¿hasta cuándo?»*. Frustración desnuda. David no fingió estar bien: dijo lo que sentía.\n\nLa Biblia **valida el lamento**. Es oración. Dios prefiere el clamor honesto a la hipocresía serena.\n\nPero el salmo **no se queda en la queja**:\n\n> «{{RV:Sal 13:5-6}}»\n\nLa queja es real. La confianza **también es real**. Las dos conviven. Lamentarse con esperanza.\n\nSi hoy tienes un dolor que no pasa, una espera que no termina, una injusticia que no se resuelve, **es legítimo orar así**:\n\n**«Señor, ¿hasta cuándo? Estoy cansado. No entiendo. Ya te lo pedí tantas veces. Te siento lejos. Aun así, confío. No tengo otro lugar donde apoyarme. Algún día, muéstrate. Mientras tanto, no me sueltes. Amén.»**\n\nEl Salmo 13 es corto (6 versículos). Léelo en voz alta cuando te duela el alma. Te ayudará a **no quedarte en silencio** con Dios."},
+    {"kind": "reflection", "id": "r6", "title": "Reflexiona", "prompt": "¿Cuál es tu «¿hasta cuándo?» en este momento de tu vida?"}
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Salmo 46: refugio en la crisis",
+   "segments": [
+    {"kind": "bible", "id": "sl46", "title": "Salmo 46", "reference": "Salmo 46"},
+    {"kind": "devotional", "id": "dev7", "title": "«Dios es nuestro amparo y fortaleza»", "body": "Cuando el mundo parece derrumbarse, el Salmo 46 nos da palabras:\n\n> «{{RV:Sal 46:1-2}}»\n\nFíjate en el drama: *«la tierra removida, los montes en el corazón del mar»*. Lenguaje apocalíptico. Aun en la peor crisis imaginable, Dios es refugio.\n\n> «{{RV:Sal 46:4}}»\n\nLa ciudad de Dios **tiene agua viva**. Aunque afuera el mundo sea un caos, adentro hay paz.\n\n> «Dios está en medio de ella; no será conmovida.» (Sal 46:5)\n\nSi estás en él, lo demás no te sacude.\n\n> **«Estad quietos, y conoced que yo soy Dios.»** (Sal 46:10)\n\nEste versículo es medicina para el alma ansiosa. **Detenerse.** **Saber.** Dios es Dios. No tú. No las circunstancias. **Él.**\n\nEste salmo era el favorito de Martín Lutero, que se inspiró en él para su himno *«Castillo fuerte es nuestro Dios»*. Lo cantaba en tiempos de peste y de amenaza.\n\nOra hoy, sobre todo si atraviesas una crisis:\n\n**«Señor, tú eres mi refugio. Todo parece tambalear: [nómbralo: salud, finanzas, una relación, el mundo]. Me niego a temer. Tú estás en medio. Dame silencio para aquietarme. Hazme saber, hoy, que tú eres Dios. Amén.»**\n\nEl Salmo 46 funciona muy bien como **oración de medianoche**, cuando la cabeza no se detiene."},
+    {"kind": "reflection", "id": "r7", "title": "Reflexiona", "prompt": "¿Qué te está sacudiendo? ¿Dónde necesitas «estar quieto»?"}
+   ]
+  },
+  {
+   "day": 8,
+   "title": "Salmo 91: protección espiritual",
+   "segments": [
+    {"kind": "bible", "id": "sl91", "title": "Salmo 91", "reference": "Salmo 91"},
+    {"kind": "devotional", "id": "dev8", "title": "«El que habita al abrigo del Altísimo»", "body": "El Salmo 91 es **la oración de la batalla espiritual**. Promesas extraordinarias para quienes habitan en Dios:\n\n> «{{RV:Sal 91:1-2}}»\n\n*«Habitar»*: no visitar. No pasar de vez en cuando. **Vivir** en Dios.\n\n> «{{RV:Sal 91:3}} … {{RV:Sal 91:5-6}}»\n\nImágenes de peligros reales: cazadores, enfermedades, ataques nocturnos, epidemias. El salmo dice: **Dios te protege de lo que no ves venir**.\n\n> «{{RV:Sal 91:7}}»\n\nUna promesa fuerte. Pero no mágica: es condicional: *«por cuanto en mí ha puesto su voluntad… ha conocido mi nombre»*.\n\n> «{{RV:Sal 91:14}}»\n\nCuando Satanás tentó a Jesús en el desierto, citó este salmo (Mt 4:6). Jesús respondió: *«No tentarás al Señor tu Dios»*. La protección del Salmo 91 **no nos autoriza a poner a prueba a Dios**: es para quien ya habita en él.\n\nOra hoy, especialmente por protección espiritual para ti y tu familia:\n\n**«Señor, habito en ti. Te confío a los que amo. Protégenos de lo que no vemos venir: de la tentación que se acerca, de la enfermedad, del accidente, del enemigo espiritual. Ponnos en alto, en tu refugio. Amén.»**"},
+    {"kind": "reflection", "id": "r8", "title": "Reflexiona", "prompt": "¿Qué persona o situación vas a entregar hoy a la protección del Salmo 91?"}
+   ]
+  },
+  {
+   "day": 9,
+   "title": "Salmo 63: anhelo",
+   "segments": [
+    {"kind": "bible", "id": "sl63", "title": "Salmo 63", "reference": "Salmo 63"},
+    {"kind": "devotional", "id": "dev9", "title": "«Mi alma tiene sed de ti»", "body": "David escribió el Salmo 63 en el **desierto**. El alma sedienta. Y la respuesta que encontró fue **Dios**.\n\n> «{{RV:Sal 63:1}}»\n\nReconoce tres cosas:\n\n1. **«Dios mío eres tú»**: pertenencia.\n2. **«Levantaréme á ti de mañana»**: la primera prioridad.\n3. **«Mi alma tiene sed de ti»**: un anhelo que se siente en todo el ser, no solo en la mente.\n\n> «{{RV:Sal 63:3}}»\n\nHabrá momentos en que la vida parezca vacía. La misericordia de Dios es mejor. *Mejor.*\n\n> «{{RV:Sal 63:4-6}}»\n\nDavid ora de madrugada y ora en la cama por la noche. La oración no es un evento: es un **ritmo diario**.\n\nMuchos andamos con el alma seca y ni lo sabemos. Sed espiritual. Síntomas: irritación fácil, distracción, llenar el tiempo con el celular, una tristeza difusa. La cura no es más entretenimiento: es **volver a la fuente**.\n\nOra hoy:\n\n**«Señor, mi alma tiene sed. Me secó una sequía que ni siquiera notaba. Busqué en cosas que no sacian. Hoy vuelvo a ti. Mejor que la vida es tu misericordia. Sáciame. Amén.»**\n\nUn experimento: **15 minutos antes de cualquier pantalla, abre la Biblia**. La sed empezará a saciarse."},
+    {"kind": "reflection", "id": "r9", "title": "Reflexiona", "prompt": "¿Dónde has estado buscando saciar la sed de tu alma en lugar de ir a Dios?"}
+   ]
+  },
+  {
+   "day": 10,
+   "title": "Salmo 150: la alabanza final",
+   "segments": [
+    {"kind": "bible", "id": "sl150", "title": "Salmo 150", "reference": "Salmo 150"},
+    {"kind": "devotional", "id": "dev10", "title": "«Todo lo que respira alabe á JAH»", "body": "El libro de los Salmos termina con **alabanza total**. Un grito final:\n\n> «{{RV:Sal 150:1-2}}»\n\n¿Dónde alabar? *«En su santuario»* y *«en la extensión de su fortaleza»*: dentro de la iglesia y en todo el universo. La alabanza es cósmica.\n\n¿**Por qué** alabar? *«Por sus proezas… conforme á la muchedumbre de su grandeza.»*\n\n¿**Cómo** alabar? El salmo enumera instrumentos:\n\n> «{{RV:Sal 150:3-5}}»\n\nTodos los instrumentos disponibles. Toda la creatividad. La música es un lenguaje universal, y es **el lenguaje de la alabanza** por excelencia.\n\nY el final:\n\n> «{{RV:Sal 150:6}}»\n\n**Todo ser que respira** está llamado a alabar. Mientras respiras, alabas.\n\nEl libro comienza con angustia (Sal 3: David huyendo) y termina en alabanza absoluta (Sal 150). **Esa es la trayectoria de la vida cristiana**: de la angustia a la alabanza, pasando por el lamento, la confianza y la comunión.\n\nAl cerrar estos 10 días:\n\n- **Recibiste 10 modelos** de oración. Guárdalos.\n- **Tu vida es un salmo en construcción.** Tiene todos los tonos.\n- **Alaba.** Ahora mismo, antes de cerrar el estudio. En voz alta si puedes. En silencio si no.\n\n**«Te alabo, Señor. Por todo lo que hiciste. Por quién eres. Por ser mi Dios. Bendito seas. Por hoy. Por siempre. Amén.»**"},
+    {"kind": "reflection", "id": "r10", "title": "Reflexiona", "prompt": "¿Cuál de los 10 salmos vas a adoptar como tu oración habitual?"},
+    {"kind": "memory", "id": "m10", "title": "Versículo final", "reference": "Salmo 150:6", "text": "{{RV}}"}
+   ]
+  }
+ ]
+}
