@@ -1,0 +1,80 @@
+{
+ "id": "deus-calado",
+ "title": "Cuando Dios parece callar",
+ "subtitle": "Siete días en el silencio",
+ "description": "Job sin respuesta. Jeremías ante un pueblo que no escucha. Habacuc preguntando por qué. Pablo con un aguijón que no se va. Jesús en Getsemaní. Siete días sobre perseverar cuando Dios parece lejano.",
+ "author": "App Adventista",
+ "coverGradient": ["#8A95A3", "#5A6474", "#2E3744"],
+ "accent": "#4E5968",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": ["oracao"],
+ "badge": "nova",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Job: cuando llega la tragedia",
+   "segments": [
+    {"kind": "bible", "id": "jo30", "title": "Job 30:20", "reference": "Job 30:20"},
+    {"kind": "devotional", "id": "dev1", "title": "«Clamo á ti, y no me oyes»", "body": "En pocos días, Job lo perdió todo:\n\n- **Sus hijos** (diez), todos muertos en una desgracia.\n- **Su fortuna**: ganado, propiedades, rebaños.\n- **Su salud**: úlceras de pies a cabeza.\n- **Su dignidad**: su esposa le dijo que maldijera a Dios y muriera; sus amigos vinieron a acusarlo.\n\nEn medio de todo eso, Job ora:\n\n> «{{RV:Job 30:20}}» (Job 30:20)\n\nY antes:\n\n> «{{RV:Job 23:8-9}}» (Job 23:8-9)\n\nJob buscó a Dios en todas las direcciones, **y no lo encontró**. Esto es real en la vida cristiana. Hay épocas en que el alma clama y parece no haber respuesta.\n\nLos amigos de Job dieron la respuesta equivocada: dijeron que sufría **por su pecado**. Pero el lector del libro sabe la verdad: Job era **justo**. El sufrimiento no era un castigo. Era una **prueba**, y Dios, tras bastidores, confiaba en Job (Job 1:8).\n\nEl libro de Job enseña:\n\n1. **Dios no te debe una explicación inmediata.** Job preguntó mucho; Dios apareció recién en el capítulo 38. Y cuando apareció, no dio respuestas: hizo decenas de preguntas. Job aprendió que **Dios es más grande que nuestro entendimiento**.\n\n2. **El silencio no es ausencia.** Mientras Job creía que Dios no estaba, Dios estaba obrando al máximo a su favor.\n\n3. **La fe en el silencio es la fe más grande.** *«Aunque me matare, en él esperaré»* (Job 13:15).\n\nSi hoy estás atravesando un «Job» (perdiste algo que amas, la salud se quebranta, el mundo parece injusto), los próximos seis días son para ti.\n\nNo estás solo. Dios no está callado. Está obrando **donde no ves**."},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "¿Cuál es tu «Job» de ahora, el área donde parece que no recibes respuesta?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Jeremías: el profeta que llora",
+   "segments": [
+    {"kind": "bible", "id": "jr20", "title": "Jeremías 20:7-9", "reference": "Jeremías 20:7-9"},
+    {"kind": "devotional", "id": "dev2", "title": "«Alucinásteme, oh Jehová»", "body": "A Jeremías se le conoce como el *«profeta llorón»*. Fue llamado por Dios siendo muy joven, enviado a un pueblo que **no quería escuchar**, y sirvió durante **40 años** sin ver una conversión significativa.\n\nY en un momento de crisis, oró así:\n\n> «{{RV:Jer 20:7-9}}» (Jer 20:7-9)\n\nLa queja es grave: *«me engañaste»*. Pero la conclusión es profunda: *«la palabra es fuego en mis huesos, no puedo callar»*.\n\nJeremías nos enseña:\n\n**1. Servir a Dios puede ser desolador.** Años de fidelidad sin frutos visibles. Incomprensión, persecución, soledad.\n\n**2. Es legítimo quejarnos ante Dios.** El profeta escribió Lamentaciones, un libro entero de lamento. Dios no se ofende con el dolor honesto. Se ofende con la frialdad y la indiferencia.\n\n**3. La vocación sobrevive al desánimo.** Jeremías intentó rendirse. No pudo. El llamado era más fuerte. *«Fuego en los huesos.»*\n\nSi hoy te sientes como Jeremías (sirviendo desde hace mucho sin ver frutos, incomprendido, agotado), la respuesta bíblica **no es rendirse**. Es **perseverar con honestidad**. Dile a Dios cómo te sientes. Y sigue adelante.\n\nDios honró a Jeremías con la profecía del **nuevo pacto** (Jer 31:31-34), uno de los textos mesiánicos más importantes de todo el Antiguo Testamento. Su fidelidad no fue estéril. Fue **semilla**."},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Dónde sientes que tu fidelidad no da fruto? ¿Cómo puedes perseverar?"}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Habacuc: las preguntas sin respuesta",
+   "segments": [
+    {"kind": "bible", "id": "hb1", "title": "Habacuc 1:2-4 + 3:17-19", "reference": "Habacuc 1:2-4"},
+    {"kind": "devotional", "id": "dev3", "title": "«¿Hasta cuándo clamaré, y no oirás?»", "body": "Habacuc comienza su libro con dos **preguntas difíciles a Dios**:\n\n**Pregunta 1: ¿Por qué el pecado crece impune?**\n\n> «{{RV:Hab 1:2-3}}» (Hab 1:2-3)\n\nLa respuesta de Dios escandaliza al profeta: *«Voy a usar a los caldeos (los babilonios) para juzgar a Judá»*. Un pueblo todavía más impío para castigar al pueblo infiel.\n\n**Pregunta 2: ¿Cómo puede Dios usar a los peores para castigar a los malos?**\n\n> «¿Por qué ves los menospreciadores, y callas cuando destruye el impío al más justo que él?» (Hab 1:13)\n\nLas preguntas son **reales, duras, sin respuestas fáciles**. Y Habacuc tuvo que **esperar** la respuesta.\n\nPero la respuesta llegó, en el capítulo 2:\n\n> «{{RV:Hab 2:3-4}}» (Hab 2:3-4)\n\n*«El justo en su fe vivirá»*: la frase que el Nuevo Testamento usaría tres veces como base de la doctrina de la justificación por la fe (Ro 1:17; Gá 3:11; He 10:38).\n\nY Habacuc, aunque las respuestas no fueron las que quería, terminó **alabando**:\n\n> «{{RV:Hab 3:17-18}}» (Hab 3:17-18)\n\n**Alegría a pesar de todo.** No brotó el fruto. La cosecha fracasó. El ganado fue robado. **Y aun así, alabo.**\n\nCuando tus preguntas no tengan respuesta, recuerda: Dios responde, pero no siempre de inmediato. Y aun sin respuestas, **el justo vive por la fe**."},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "¿Qué pregunta difícil le has hecho a Dios? ¿Puedes confiar aun sin respuesta?"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Salmos de lamento: llorar con David",
+   "segments": [
+    {"kind": "bible", "id": "sl22", "title": "Salmo 22:1-11", "reference": "Salmo 22:1-11"},
+    {"kind": "devotional", "id": "dev4", "title": "«Dios mío, Dios mío, ¿por qué me has dejado?»", "body": "David, varón conforme al corazón de Dios (1 S 13:14), escribió muchos salmos de **angustia profunda**. El Salmo 22 comienza con palabras que Jesús repitió en la cruz:\n\n> «{{RV:Sal 22:1-2}}» (Sal 22:1-2)\n\nSi Jesús, **el Hijo perfecto del Padre**, sintió que Dios lo había abandonado, **no eres un hereje** por haber sentido lo mismo.\n\nEl Salmo 22 sigue en un vaivén:\n\n- **Desesperación**: *«Mas yo soy gusano, y no hombre»* (v. 6)\n- **Memoria de la fidelidad pasada**: *«En ti esperaron nuestros padres»* (v. 4)\n- **Otra vez desesperación**: *«Hanme rodeado muchos toros»* (v. 12)\n- **Afirmación de fe**: *«Tú eres el que me sacó del vientre»* (v. 9)\n\nLa oración no es una línea recta. **Sube y baja**, como el propio corazón humano.\n\nY en la **segunda mitad** del salmo (v. 22-31), todo cambia:\n\n> «{{RV:Sal 22:22-23}}» (Sal 22:22-23)\n\nEl lamento **termina en alabanza**. Pero no se saltó el dolor: pasó a través de él.\n\n**Así es la oración honesta**:\n\n1. **Comienza donde estás**, aunque sea en el abismo.\n2. **Dile la verdad a tu Padre**: él puede con ella.\n3. **Recuerda el pasado**: lo que él ya hizo por ti.\n4. **Deja que el Espíritu te mueva** del lamento a la esperanza.\n5. **Termina en fe**, aunque la circunstancia no haya cambiado.\n\nHoy, escribe tu propio lamento. No para publicarlo, sino para **entregarlo**. Dios recibe lamentos. Jesús entregó uno en la cruz, y el Padre respondió tres días después con la resurrección."},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "Escribe hoy un lamento honesto a Dios. No omitas nada. Termina con una afirmación de fe."}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "El aguijón de Pablo",
+   "segments": [
+    {"kind": "bible", "id": "2co12", "title": "2 Corintios 12:7-10", "reference": "2 Corintios 12:7-10"},
+    {"kind": "devotional", "id": "dev5", "title": "«Tres veces he rogado»", "body": "Pablo, el apóstol que sanó enfermos, resucitó muertos y escribió buena parte del Nuevo Testamento, **tuvo una oración que nunca fue respondida como él quería**.\n\n> «Me es dado un aguijón en mi carne, un mensajero de Satanás que me abofetee, para que no me enaltezca sobremanera. Por lo cual tres veces he rogado al Señor, que se quite de mí.» (2 Co 12:7-8)\n\nNadie sabe con certeza qué era el «aguijón»: una enfermedad de la vista, jaquecas, un adversario humano. Sabemos que era **persistente**, **doloroso** y **limitante**.\n\nPablo oró tres veces. Y Dios respondió, pero **no con sanidad**:\n\n> «Y me ha dicho: Bástate mi gracia; porque mi potencia en la flaqueza se perfecciona.» (2 Co 12:9)\n\n**«Bástate mi gracia.»**\n\nEsta es una de las respuestas más sorprendentes de Dios. No quita el problema. **Da gracia suficiente para soportarlo**.\n\nY Pablo respondió con sabiduría:\n\n> «De buena gana me gloriaré más bien en mis flaquezas… porque cuando soy flaco, entonces soy poderoso.» (2 Co 12:9-10)\n\nLa debilidad que no le fue quitada se convirtió en el **lugar de la fuerza** de Cristo.\n\nDios responde a la oración de tres maneras:\n\n1. **«Sí»**: te da lo que pides.\n2. **«Espera»**: te lo da más tarde, en un tiempo mejor.\n3. **«No, pero…»**: te da otra cosa, más grande.\n\nPablo recibió la tercera. Quizás tú también la recibas.\n\nTres cosas prácticas:\n\n1. **Ora con perseverancia.** Jesús enseñó que *«es necesario orar siempre, y no desmayar»* (Lc 18:1). Pablo oró tres veces antes de aceptar la respuesta. Tú puedes orar trescientas.\n\n2. **Pero acepta la respuesta cuando llegue.** La obstinación que se niega a aceptar el no de Dios es un pecado sutil.\n\n3. **Busca la gracia.** Cuando Dios no quita el aguijón, da gracia. Y la gracia se descubre **en el aguijón**, no fuera de él.\n\nTu mayor debilidad puede ser tu mayor ministerio, si aceptas vivir con gracia suficiente."},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "¿Tienes un «aguijón» que Dios no quita? ¿Sabes que su gracia te basta?"}
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Getsemaní: la oración más pesada",
+   "segments": [
+    {"kind": "bible", "id": "mt26", "title": "Mateo 26:36-46", "reference": "Mateo 26:36-46"},
+    {"kind": "devotional", "id": "dev6", "title": "«No como yo quiero, sino como tú»", "body": "La oración más pesada de la historia la oró Cristo en **Getsemaní**, la noche antes de la cruz.\n\n> «Comenzó á entristecerse y á angustiarse en gran manera. Entonces Jesús les dice: Mi alma está muy triste hasta la muerte.» (Mt 26:37-38)\n\nEl Hijo de Dios, **angustiado hasta la muerte**. Sudor como grandes gotas de sangre (Lc 22:44). El rostro en tierra. La misma oración, tres veces.\n\n¿Qué oró?\n\n> «Padre mío, si es posible, pase de mí este vaso; **empero no como yo quiero, sino como tú**.» (Mt 26:39)\n\nDos partes de una oración modelo:\n\n**Parte 1: Honestidad.** *«Pase de mí este vaso.»* Cristo **pidió** que no fuera necesario. No aguantó en un falso silencio. Expuso su deseo.\n\n**Parte 2: Rendición.** *«No como yo quiero, sino como tú.»* Después de decir lo que siente, **se rinde** a la voluntad del Padre.\n\nEsta es la **arquitectura de la oración genuina** en el sufrimiento:\n\n1. **Abre tu corazón.** Di lo que sientes, pide lo que quieres. Sin máscaras.\n\n2. **Ríndete a Dios.** *«Hágase tu voluntad.»* La voluntad de Dios puede ser diferente de la tuya. Y eso se puede soportar porque él es Padre, no tirano.\n\nCristo no huyó. No negó. Pero tampoco fingió que todo estaba bien. Atravesó la agonía con honestidad, y después se entregó.\n\n**Cuando Dios parece callar, el modelo es Getsemaní:**\n\n- Cristo también pidió algo que Dios no le concedió.\n- Cristo también sintió la agonía.\n- Cristo también fue a la cruz a pesar de su oración.\n- Cristo también resucitó tres días después, y por eso **la oración no fue en vano**.\n\nSi Dios no aparta tu copa, recuerda: tu Cristo conoce esa copa. Y si confías, la resurrección viene en camino: no necesariamente en este mundo, pero con toda certeza en el próximo.\n\n> «{{RV:Mt 10:39}}» (Mt 10:39)"},
+    {"kind": "reflection", "id": "r6", "title": "Reflexiona", "prompt": "¿Puedes orar «no como yo quiero, sino como tú» sobre lo que hoy te duele?"}
+   ]
+  },
+  {
+   "day": 7,
+   "title": "La esperanza en el silencio",
+   "segments": [
+    {"kind": "bible", "id": "hb11", "title": "Hebreos 11:1, 13, 39-40", "reference": "Hebreos 11:1, 13, 39-40"},
+    {"kind": "devotional", "id": "dev7", "title": "«Murieron todos éstos sin haber recibido las promesas»", "body": "Hebreos 11 es el **capítulo de los héroes de la fe**. Abel, Enoc, Noé, Abraham, Sara, José, Moisés, Rahab, Gedeón, David: una galería gloriosa.\n\nY después de enumerar victorias, el texto dice algo inesperado:\n\n> «{{RV:He 11:13}}» (He 11:13)\n\nY todavía más sorprendente al final:\n\n> «{{RV:He 11:39-40}}» (He 11:39-40)\n\nLos héroes de la Biblia **murieron sin ver** aquello por lo que oraron toda la vida. Abraham murió sin ver la gran nación prometida. Moisés murió sin entrar en Canaán. David murió sin ver al Hijo de David (Cristo). Los profetas murieron sin ver el cumplimiento de sus visiones.\n\nPero **tuvieron fe**. Y su fe **es alabada**.\n\nLo que esto nos enseña:\n\n1. **Algunas oraciones se responden solo en la eternidad.** Cuando Cristo vuelva, miles de años de oraciones de los fieles recibirán respuesta completa.\n\n2. **La fe es, en esencia, esperar sin ver.** *«{{RV:He 11:1}}»* (He 11:1). Si ves, ya no es fe: es experiencia.\n\n3. **El silencio no anula la fidelidad.** Dios puede parecer callado **hoy**. Pero estará respondiendo **por la eternidad**.\n\n4. **Estamos unidos a los santos del pasado.** Ellos no recibieron; nosotros tampoco, todavía. Pero **juntos** recibiremos, al final.\n\nAl cerrar estos siete días:\n\n**Si Dios parece callado ahora**, sigue orando. Job, Jeremías, Habacuc, David, Pablo y Cristo pasaron por lo mismo. La respuesta llegó: a veces en esta vida, a veces solo en el cielo.\n\n**No te rindas.** Los que perseveran en el silencio oyen con más claridad cuando Dios habla.\n\n**Vive la fe.** No te aferres a la respuesta inmediata. El final de tu historia **es bueno**: garantizado.\n\n> «{{RV:He 11:8}}» (He 11:8)\n\nSal sin saber. Dios sabe."},
+    {"kind": "reflection", "id": "r7", "title": "Reflexiona", "prompt": "Al cerrar estos 7 días, ¿puedes confiar en que Dios responde, aunque no sea hoy?"},
+    {"kind": "memory", "id": "m7", "title": "Versículo final", "reference": "Hebreos 11:1", "text": "{{RV}}"}
+   ]
+  }
+ ]
+}

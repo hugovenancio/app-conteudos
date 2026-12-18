@@ -99,9 +99,14 @@ def verse_text(b, ch, v):
         # Os títulos dos Salmos vêm no v. 1; numa citação não fazem falta.
         if _titles is None:
             _titles = json.load(open(os.path.join(ROOT, "scripts", "rv1909-titulos-salmos.json"), encoding="utf-8"))
-        title = _titles.get(ch)
+        title = (_titles.get(ch) or "").rstrip("¡¿ ")
         if title and t.startswith(title):
             t = t[len(title):].strip()
+            t = t[:1].upper() + t[1:]
+    if b == 18 and ch == "119" and (v - 1) % 8 == 0:
+        # Letras hebraicas do acróstico («Aleph.», «Beth», …) no início de cada estrofe.
+        t = re.sub(r"^[A-Z][a-z]+\.?\s+", "", t)
+        t = t[:1].upper() + t[1:]
     return t
 
 

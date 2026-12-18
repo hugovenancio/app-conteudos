@@ -1,0 +1,198 @@
+{
+ "id": "dom-profetico-es",
+ "title": "El don profético: Elena G. de White",
+ "subtitle": "Siete días sobre un don bíblico",
+ "description": "La Biblia anuncia el don profético para los últimos días. Siete días para entender su base bíblica, quién fue Elena G. de White y cómo leer sus obras manteniendo la Biblia como la luz mayor.",
+ "author": "App Adventista",
+ "coverGradient": [
+  "#766F88",
+  "#4E4860",
+  "#2B2538"
+ ],
+ "accent": "#5D556E",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": [
+  "egw",
+  "biblia"
+ ],
+ "badge": "nova",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "El don profético en la Biblia",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ef4",
+     "title": "Efesios 4:11-14",
+     "reference": "Efesios 4:11-14"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev1",
+     "title": "Uno de los dones de Cristo a la iglesia",
+     "body": "Antes de hablar de Elena G. de White, tenemos que empezar por la Biblia: la base de cualquier estudio sobre el don profético.\n\nPablo escribe a los efesios:\n\n> «Y él mismo dió unos, ciertamente apóstoles; y otros, profetas; y otros, evangelistas; y otros, pastores y doctores; Para perfección de los santos, para la obra del ministerio, para edificación del cuerpo de Cristo;» (Ef 4:11-12)\n\nEl **don profético** es uno de los cinco dones de liderazgo que Cristo dio a su iglesia, junto al de apóstol, evangelista, pastor y maestro.\n\nPablo también lo menciona en 1 Corintios 12:\n\n> «Á éste es dada por el Espíritu palabra de sabiduría… y á otro, profecía… repartiendo particularmente á cada uno como quiere.» (1 Co 12:8, 10-11)\n\nY en Romanos 12:6: *«si el de profecía, úsese conforme á la medida de la fe»*.\n\n**¿Qué es un profeta bíblico?** No es (necesariamente) alguien que predice el futuro. Es **alguien por medio de quien Dios habla a su pueblo**. El profeta transmite el mensaje de Dios: a veces anunciando el futuro, pero con más frecuencia llamando al arrepentimiento y señalando el camino.\n\nHay más de 40 profetas en la Biblia: Moisés, Samuel, Elías, Isaías, Jeremías, Ezequiel, Daniel, los doce profetas menores, Juan el Bautista, y también **mujeres**: María (hermana de Moisés), Débora, Hulda, Ana, las hijas de Felipe (Hch 21:9).\n\nLa pregunta importante: **¿cesó este don con los apóstoles?** Muchos cristianos dicen que sí. Pero la Biblia parece decir lo contrario, y Joel, en el Antiguo Testamento, prometió precisamente un **renacimiento** de este don en los últimos días.\n\nDe eso seguiremos hablando."
+    },
+    {
+     "kind": "reflection",
+     "id": "r1",
+     "title": "Reflexiona",
+     "prompt": "Antes de este estudio, ¿cómo entendías el don profético? ¿Era solo cosa del pasado o seguía activo?"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Las pruebas de un profeta",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "dt18",
+     "title": "Deuteronomio 18:21-22 + Isaías 8:20",
+     "reference": "Deuteronomio 18:21-22"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev2",
+     "title": "Cómo probar a quien dice hablar en nombre de Dios",
+     "body": "La Biblia es **realista**: siempre hubo falsos profetas. Jesús advirtió:\n\n> «Y muchos falsos profetas se levantarán y engañarán á muchos.» (Mt 24:11)\n\nPor eso la Palabra dio **pruebas** claras para distinguir lo verdadero de lo falso. Cuatro principales:\n\n**1. Armonía con las Escrituras anteriores**\n\n> «¡A la ley y al testimonio! Si no dijeren conforme á esto, es porque no les ha amanecido.» (Is 8:20)\n\nNingún profeta verdadero contradice la Escritura. Si alguien dice que ahora Dios manda guardar el domingo, o adorar imágenes, o que Cristo no resucitó literalmente, es falso. La medida es la Biblia.\n\n**2. Cumplimiento de las predicciones**\n\n> «Cuando el profeta hablare en nombre de Jehová, y no fuere la tal cosa, ni viniere, es palabra que Jehová no ha hablado.» (Dt 18:22)\n\nSi un profeta predice algo y no sucede, no pasa la prueba. Los profetas verdaderos de la Biblia vieron cumplirse lo que anunciaron.\n\n**3. Confesión de Cristo venido en carne**\n\n> «Todo espíritu que confiesa que Jesucristo es venido en carne es de Dios: Y todo espíritu que no confiesa que Jesucristo es venido en carne, no es de Dios.» (1 Jn 4:2-3)\n\n**4. Frutos espirituales**\n\n> «Por sus frutos los conoceréis.» (Mt 7:16-20)\n\nLa vida del profeta, los frutos en la comunidad, la santidad de la enseñanza: todo debe poder examinarse.\n\nDios no pide fe ciega en quien dice hablar en su nombre. Pide **discernimiento**. Los creyentes de Berea recibieron la palabra *«escudriñando cada día las Escrituras, si estas cosas eran así»* (Hch 17:11), aun cuando quien predicaba era Pablo.\n\nCon estas pruebas en la mano, permanecemos fieles e inmunes al engaño."
+    },
+    {
+     "kind": "reflection",
+     "id": "r2",
+     "title": "Reflexiona",
+     "prompt": "¿Cuál de estas cuatro pruebas aplicas con más naturalidad? ¿Cuál olvidas?"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "El don profético en los últimos días",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ap12",
+     "title": "Apocalipsis 12:17 + 19:10",
+     "reference": "Apocalipsis 12:17"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev3",
+     "title": "«Tienen el testimonio de Jesucristo»",
+     "body": "Joel profetizó un derramamiento especial del Espíritu en los últimos días:\n\n> «Y será que después de esto, derramaré mi Espíritu sobre toda carne, y profetizarán vuestros hijos y vuestras hijas; vuestros viejos soñarán sueños, y vuestros mancebos verán visiones. Y aun también sobre los siervos y sobre las siervas derramaré mi Espíritu en aquellos días.» (Jl 2:28-29)\n\nEl apóstol Pedro, en Pentecostés, citó exactamente este pasaje (Hch 2:17), diciendo que Joel empezaba a cumplirse en la iglesia. Pero el cumplimiento pleno queda para los últimos días, antes del «día grande y espantoso de Jehová».\n\nEl Apocalipsis describe al **pueblo remanente** de Dios en el tiempo del fin con dos marcas:\n\n> «Entonces el dragón fué airado contra la mujer; y se fué á hacer guerra contra los otros de la simiente de ella, los cuales guardan los mandamientos de Dios, y tienen el testimonio de Jesucristo.» (Ap 12:17)\n\n¿Y qué es este *«testimonio de Jesucristo»*? El mismo libro lo explica:\n\n> «Yo soy siervo contigo, y con tus hermanos que tienen el testimonio de Jesús: adora á Dios; porque **el testimonio de Jesús es el espíritu de la profecía**.» (Ap 19:10)\n\nAsí, el pueblo que Dios levanta al final tiene **dos marcas**:\n\n1. **Guardar los mandamientos**: los Diez Mandamientos, incluido el sábado del séptimo día.\n2. **Tener el testimonio de Jesús = el espíritu de profecía**: el don profético activo en medio de ellos.\n\nEsto no es un invento adventista. Es el texto del Apocalipsis. Los adventistas simplemente leen y creen lo que allí está escrito.\n\n¿Levantaría Dios un profeta en el tiempo del fin, que advirtiera a la iglesia, la animara y la señalara hacia Cristo? Sí, si es coherente con lo que prometió.\n\nEn este contexto miraremos mañana a Elena G. de White."
+    },
+    {
+     "kind": "reflection",
+     "id": "r3",
+     "title": "Reflexiona",
+     "prompt": "¿Tiene sentido para ti que Dios, que llamó profetas a lo largo de la historia, levante uno en el tiempo del fin? ¿Por qué?"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Elena G. de White: quién fue",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "1co1",
+     "title": "1 Corintios 1:26-29",
+     "reference": "1 Corintios 1:26-29"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev4",
+     "title": "Una joven improbable",
+     "body": "Ellen Gould Harmon nació el **26 de noviembre de 1827** en Maine, Estados Unidos. Su familia era metodista y sencilla, con ocho hijos.\n\nA los nueve años sufrió un accidente grave: una compañera le arrojó una piedra que le rompió la nariz. Quedó inconsciente y estuvo a punto de morir. Cuando se recuperó, le quedaron secuelas físicas permanentes: debilidad crónica, dificultad para respirar, inestabilidad. Nunca más pudo asistir a la escuela con regularidad más allá del tercer grado.\n\nA los 17 años, en diciembre de 1844, mientras oraba con otras cuatro mujeres en Portland, Maine, tuvo **su primera visión**. En los 70 años siguientes tendría aproximadamente **2000 visiones y sueños proféticos**.\n\nPero su vida no fue de glamour profético. Fue de:\n\n- **Mucho trabajo**: habló en público unas 10 000 veces.\n- **Muchos viajes**: Europa, Australia, Nueva Zelanda, en una época sin aviones.\n- **Escritura constante**: más de 5000 artículos y 40 libros en vida; material suficiente para 100 000 páginas.\n- **Salud frágil**: siempre.\n- **Vida familiar**: se casó en 1846 con James White y tuvo cuatro hijos (dos de los cuales murieron jóvenes).\n- **Murió** el 16 de julio de 1915, a los 87 años.\n\nNunca se llamó a sí misma «profetisa». Prefería el título de *«mensajera del Señor»*, o simplemente *«hermana White»*. Decía que no era más que un instrumento: la obra era del Señor.\n\nEra una mujer sin formación académica, de salud frágil, de una familia sin renombre. Exactamente el tipo de instrumento que Pablo describe:\n\n> «Antes lo necio del mundo escogió Dios, para avergonzar á los sabios; y lo flaco del mundo escogió Dios, para avergonzar lo fuerte; … Para que ninguna carne se jacte en su presencia.» (1 Co 1:27, 29)\n\nMañana: lo que escribió, y por qué millones todavía lo leen hoy."
+    },
+    {
+     "kind": "reflection",
+     "id": "r4",
+     "title": "Reflexiona",
+     "prompt": "¿Qué detalle de la vida de Elena de White te sorprende más? ¿Por qué?"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Lo que escribió",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "sl119",
+     "title": "Salmo 119:105",
+     "reference": "Salmo 119:105"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev5",
+     "title": "Una biblioteca entera",
+     "body": "Elena G. de White escribió durante 70 años. El volumen de su obra impresiona, pero lo que llamó la atención de millones de lectores es su **calidad espiritual y su coherencia doctrinal**.\n\n**Sus libros más conocidos:**\n\n- **El camino a Cristo (1892)**: 13 capítulos sobre cómo venir a Cristo. El más leído y traducido (más de 150 idiomas).\n- **El Deseado de todas las gentes (1898)**: la vida de Cristo. Muchos la consideran la obra más bella sobre Jesús escrita fuera del Nuevo Testamento.\n- **El conflicto de los siglos (1888, edición final 1911)**: un panorama de la historia de la salvación, desde la caída de Satanás hasta los cielos nuevos y la tierra nueva.\n- **Patriarcas y profetas (1890)**: la historia bíblica desde Adán hasta David.\n- **Profetas y reyes (1917)**: desde Salomón hasta el regreso del cautiverio.\n- **Los hechos de los apóstoles (1911)**: la iglesia primitiva.\n\nEstos cinco últimos forman la **serie del Conflicto de los Siglos**: una lectura continua de la historia a través del lente del gran conflicto.\n\n**Otras áreas:**\n\n- **Educación**: *La educación* (1903), que establece principios cristianos de enseñanza.\n- **Salud**: *El ministerio de curación* (1905), principios de salud y de medicina natural.\n- **Familia**: *El hogar cristiano* (compilación), principios para la vida doméstica.\n- **Evangelismo**: *El servicio cristiano*, *El evangelismo*.\n- **Consejos a la iglesia**: los 9 tomos de *Testimonios para la iglesia*.\n\nMuchos de sus consejos de salud (alimentación vegetariana, ejercicio regular, abstinencia de alcohol y tabaco, la importancia del descanso) eran revolucionarios en 1860 y hoy la ciencia los confirma.\n\nLeer a Elena de White no reemplaza a la Biblia. **La complementa.** Es como escuchar a una maestra experimentada explicar el libro que tú también tienes en las manos. Mañana veremos precisamente esa relación."
+    },
+    {
+     "kind": "reflection",
+     "id": "r5",
+     "title": "Reflexiona",
+     "prompt": "¿Has leído alguna obra de Elena de White? Si es así, ¿cuál te marcó? Si no, ¿con cuál te gustaría empezar?"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Una luz menor que señala a la mayor",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "2tm3",
+     "title": "2 Timoteo 3:14-17",
+     "reference": "2 Timoteo 3:14-17"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev6",
+     "title": "La Biblia sigue siendo la regla de fe",
+     "body": "La posición oficial de la Iglesia Adventista sobre Elena G. de White es clara:\n\n> La Biblia es la **única regla** de fe y práctica. Los escritos de Elena de White no son un añadido a la Biblia. No son otro «Antiguo Testamento» ni otro «Nuevo Testamento». Son **una luz menor que señala hacia la luz mayor** (la misma metáfora que ella usó).\n\nElla misma escribió que la Biblia, y solo la Biblia, debe ser nuestra regla de fe, y que sus escritos no tenían el propósito de ocupar el lugar de la Biblia.\n\nY también:\n\n> *«Se presta poca atención a la Biblia, y el Señor ha dado una luz menor para guiar a los hombres y mujeres a la luz mayor.»*\n\nSus escritos se prueban con los mismos criterios de Isaías 8:20: *«¡A la ley y al testimonio!»*. Se aceptan porque concuerdan con la Escritura, no al revés.\n\nLos adventistas del séptimo día:\n\n- **Aceptan la Biblia** como plenamente inspirada y como autoridad final.\n- **Reconocen el don profético** en Elena G. de White, fruto del Espíritu Santo, subordinado a la Escritura.\n- **No adoran a Elena de White** ni le oran. La adoración pertenece solo a Dios.\n- **Prueban sus escritos** con la Biblia, y encuentran coherencia. Pero la Biblia es siempre la prueba, no al revés.\n\nExtremos que evitar:\n\n1. **Descartar a Elena de White por completo**: rechazar, sin razón bíblica, un don que Dios dio.\n2. **Elevar a Elena de White por encima de la Biblia**: usar sus escritos como «la última palabra» cuando debería serlo la Biblia.\n\nEl camino sobrio: leer primero la Biblia, cada día; leer a Elena de White como un comentario que enriquece; probar siempre ambos con la propia Biblia.\n\n> «Toda Escritura es inspirada divinamente y útil para enseñar, para redargüir, para corregir, para instituir en justicia,» (2 Ti 3:16)\n\nLa Escritura es el **sol**. Los escritos de Elena de White son como una **linterna** que nos ayuda a no tropezar en el camino, siempre a la luz del sol."
+    },
+    {
+     "kind": "reflection",
+     "id": "r6",
+     "title": "Reflexiona",
+     "prompt": "¿Hacia qué extremo te inclinas más: leer más la Biblia y menos a Elena de White, o más a Elena de White y menos la Biblia?"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Cómo leer sus escritos",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "1ts5b",
+     "title": "1 Tesalonicenses 5:19-21",
+     "reference": "1 Tesalonicenses 5:19-21"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev7",
+     "title": "«Examinadlo todo; retened lo bueno»",
+     "body": "Pablo dejó una regla práctica sobre el don profético:\n\n> «No apaguéis el Espíritu. No menospreciéis las profecías. Examinadlo todo; retened lo bueno.» (1 Ts 5:19-21)\n\nCuatro órdenes breves:\n\n1. **No apagar el Espíritu**: tener la mente abierta a sus manifestaciones.\n2. **No menospreciar las profecías**: tener un corazón humilde para escuchar.\n3. **Examinarlo todo**: con la Biblia como medida.\n4. **Retener lo bueno**: no lo malo, no lo dudoso.\n\nCómo leer hoy a Elena de White con equilibrio:\n\n**1. Primero la Biblia.** Todos los días, la Biblia. Poco o mucho, pero primero. Elena de White nunca reemplaza ese momento.\n\n**2. Empieza por *El camino a Cristo*.** Es la puerta de entrada. Breve, centrado en Cristo, sobre cómo venir a él.\n\n**3. Después, *El Deseado de todas las gentes*.** La vida de Jesús, con una belleza literaria y espiritual poco común.\n\n**4. Ten en cuenta el contexto histórico.** Escribía para personas del siglo XIX. Algunos consejos específicos (por ejemplo, sobre las bicicletas) pertenecen al contexto de la época. Los principios eternos, sí; las aplicaciones literales de 1860, no siempre.\n\n**5. Lee obras completas.** No vivas de «citas» sacadas de contexto. Una frase aislada puede decir lo contrario del párrafo entero.\n\n**6. Lee con oración.** Pide discernimiento al Espíritu antes de leer.\n\n**7. No uses a Elena de White como garrote contra los demás.** Muchos adventistas cayeron en este error. Sus escritos eran para **corregir con amor**, no para armar guerras.\n\n**8. Recuerda la jerarquía.** Si Elena de White y la Biblia parecen estar en tensión, gana la Biblia. Siempre. (La mayoría de las veces, la «tensión» es una mala interpretación de una de las dos.)\n\nElena G. de White fue usada por Dios. Sus escritos siguen señalando a millones hacia Cristo. Pero ella no es Cristo. Ella no es la Biblia. Es una **sierva fiel**, una de las muchas que Dios levantó a lo largo de la historia.\n\nAl cerrar este estudio: abre primero la Biblia. Esa es la prueba final de todo don profético.\n\n> «Bendito el Dios y Padre del Señor nuestro Jesucristo, el cual nos bendijo con toda bendición espiritual en lugares celestiales en Cristo:» (Ef 1:3)"
+    },
+    {
+     "kind": "reflection",
+     "id": "r7",
+     "title": "Reflexiona",
+     "prompt": "¿Qué desequilibrio tenías, si lo había, respecto a Elena de White antes de este estudio? ¿Cómo lo vas a corregir?"
+    },
+    {
+     "kind": "memory",
+     "id": "m7",
+     "title": "Versículo final",
+     "reference": "Apocalipsis 19:10",
+     "text": "El testimonio de Jesús es el espíritu de la profecía."
+    }
+   ]
+  }
+ ]
+}
