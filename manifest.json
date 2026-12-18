@@ -1,6 +1,31 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T00:00:00Z",
+  "updatedAt": "2026-12-18T10:34:50Z",
   "hideBundled": [],
-  "items": []
+  "items": [
+    {
+      "id": "rv1909",
+      "kind": "bible",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "biblias/rv1909/es-v1.json"
+      },
+      "title": {
+        "es": "Reina-Valera 1909",
+        "pt": "Reina-Valera 1909"
+      },
+      "subtitle": {
+        "es": "RV1909 · Dominio público"
+      },
+      "description": {
+        "es": "La revisión de 1909 de la Biblia de Casiodoro de Reina y Cipriano de Valera. Texto de dominio público, preparado a partir de eBible.org."
+      },
+      "extra": {
+        "abbrev": "RV1909",
+        "lang": "es",
+        "credit": "Dominio público"
+      }
+    }
+  ]
 }
