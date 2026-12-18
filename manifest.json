@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T11:52:29Z",
+  "updatedAt": "2026-12-18T17:58:52Z",
   "hideBundled": [],
   "items": [
     {
@@ -2046,6 +2046,34 @@
       },
       "subtitle": {
         "es": "Siete días leyendo el reloj profético"
+      }
+    },
+    {
+      "id": "estrela-belem",
+      "kind": "kids",
+      "tier": "free",
+      "version": 1,
+      "featured": true,
+      "files": {
+        "pt": "kids/estrela-belem/pt-v1.json"
+      },
+      "title": {
+        "pt": "Uma Estrela sobre Belém"
+      },
+      "subtitle": {
+        "pt": "O nascimento de Jesus"
+      },
+      "description": {
+        "pt": "Deus tinha prometido um Salvador. Acompanha Maria e José até Belém, ouve os anjos com os pastores e segue a estrela com os sábios do Oriente: Jesus nasceu!"
+      },
+      "cover": "kids/estrela-belem/capa.webp",
+      "newUntil": "2027-01-15T00:00:00Z",
+      "extra": {
+        "medium": "comic",
+        "category": "comics",
+        "ageBand": "4-10 anos",
+        "durationMinutes": 8,
+        "hero": "kids/estrela-belem/hero.webp"
       }
     }
   ]
