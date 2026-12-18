@@ -1,0 +1,569 @@
+{
+ "id": "proverbios-30d-es",
+ "title": "30 días en Proverbios",
+ "subtitle": "Un capítulo por día",
+ "description": "La sabiduría del libro más práctico de la Biblia, repartida en 30 días de lectura. Sin devocional: solo el texto, una pregunta y tiempo para meditar.",
+ "author": "App Adventista",
+ "coverGradient": [
+  "#EDC4AC",
+  "#DBAA91",
+  "#A67658"
+ ],
+ "accent": "#8E5234",
+ "onAccent": "#FFFFFF",
+ "duration": 30,
+ "categories": [
+  "biblia"
+ ],
+ "badge": "popular",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "El principio de la sabiduría",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv1",
+     "title": "Proverbios 1",
+     "reference": "Proverbios 1"
+    },
+    {
+     "kind": "reflection",
+     "id": "r1",
+     "title": "Reflexiona",
+     "prompt": "¿Cuándo fue la última vez que le pediste sabiduría a Dios antes de una decisión importante?"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Búscala como a la plata",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv2",
+     "title": "Proverbios 2",
+     "reference": "Proverbios 2"
+    },
+    {
+     "kind": "reflection",
+     "id": "r2",
+     "title": "Reflexiona",
+     "prompt": "¿Qué tesoro buscas con más esfuerzo: posesiones, reconocimiento o la sabiduría de Dios?"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Fíate de todo corazón",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv3",
+     "title": "Proverbios 3",
+     "reference": "Proverbios 3"
+    },
+    {
+     "kind": "reflection",
+     "id": "r3",
+     "title": "Reflexiona",
+     "prompt": "¿Dónde has estado confiando en tu propia prudencia en lugar de confiar en el Señor?"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Guarda tu corazón",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv4",
+     "title": "Proverbios 4",
+     "reference": "Proverbios 4"
+    },
+    {
+     "kind": "reflection",
+     "id": "r4",
+     "title": "Reflexiona",
+     "prompt": "¿Qué entra hoy en tu corazón por los ojos y los oídos? ¿Qué necesitas filtrar mejor?"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Pureza en el matrimonio",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv5",
+     "title": "Proverbios 5",
+     "reference": "Proverbios 5"
+    },
+    {
+     "kind": "reflection",
+     "id": "r5",
+     "title": "Reflexiona",
+     "prompt": "¿Cómo ves hoy tu relación con la pureza y la fidelidad?"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Advertencias al perezoso",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv6",
+     "title": "Proverbios 6",
+     "reference": "Proverbios 6"
+    },
+    {
+     "kind": "reflection",
+     "id": "r6",
+     "title": "Reflexiona",
+     "prompt": "¿En qué área de tu vida estás postergando lo que deberías hacer?"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "La casa de la adúltera",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv7",
+     "title": "Proverbios 7",
+     "reference": "Proverbios 7"
+    },
+    {
+     "kind": "reflection",
+     "id": "r7",
+     "title": "Reflexiona",
+     "prompt": "¿Qué tentaciones están a tu puerta que necesitas reconocer y alejar?"
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "title": "El llamado de la sabiduría",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv8",
+     "title": "Proverbios 8",
+     "reference": "Proverbios 8"
+    },
+    {
+     "kind": "reflection",
+     "id": "r8",
+     "title": "Reflexiona",
+     "prompt": "La sabiduría estaba con Dios antes de la Creación. ¿Qué te dice esto sobre el valor de escucharla hoy?"
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "title": "Dos mesas, dos decisiones",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv9",
+     "title": "Proverbios 9",
+     "reference": "Proverbios 9"
+    },
+    {
+     "kind": "reflection",
+     "id": "r9",
+     "title": "Reflexiona",
+     "prompt": "¿A qué mesa te estás sentando hoy: a la de la Sabiduría o a la de la Insensatez?"
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "title": "El valor del trabajo",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv10",
+     "title": "Proverbios 10",
+     "reference": "Proverbios 10"
+    },
+    {
+     "kind": "reflection",
+     "id": "r10",
+     "title": "Reflexiona",
+     "prompt": "¿Cómo refleja hoy tu trabajo tu fe?"
+    }
+   ]
+  },
+  {
+   "day": 11,
+   "title": "Justicia y generosidad",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv11",
+     "title": "Proverbios 11",
+     "reference": "Proverbios 11"
+    },
+    {
+     "kind": "reflection",
+     "id": "r11",
+     "title": "Reflexiona",
+     "prompt": "¿Dónde estás reteniendo cuando Dios te pide que abras la mano?"
+    }
+   ]
+  },
+  {
+   "day": 12,
+   "title": "Palabras que sanan",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv12",
+     "title": "Proverbios 12",
+     "reference": "Proverbios 12"
+    },
+    {
+     "kind": "reflection",
+     "id": "r12",
+     "title": "Reflexiona",
+     "prompt": "¿Qué palabra tuya puede ser hoy una espada que hiere, o una medicina que sana?"
+    }
+   ]
+  },
+  {
+   "day": 13,
+   "title": "El camino de la vida",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv13",
+     "title": "Proverbios 13",
+     "reference": "Proverbios 13"
+    },
+    {
+     "kind": "reflection",
+     "id": "r13",
+     "title": "Reflexiona",
+     "prompt": "¿Con quién andas? ¿Tus amigos te elevan o te arrastran hacia abajo?"
+    }
+   ]
+  },
+  {
+   "day": 14,
+   "title": "Sabiduría en casa",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv14",
+     "title": "Proverbios 14",
+     "reference": "Proverbios 14"
+    },
+    {
+     "kind": "reflection",
+     "id": "r14",
+     "title": "Reflexiona",
+     "prompt": "¿Tu casa está siendo edificada o derribada por tus actitudes?"
+    }
+   ]
+  },
+  {
+   "day": 15,
+   "title": "La blanda respuesta",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv15",
+     "title": "Proverbios 15",
+     "reference": "Proverbios 15"
+    },
+    {
+     "kind": "reflection",
+     "id": "r15",
+     "title": "Reflexiona",
+     "prompt": "¿Cuál es tu reacción natural en una discusión: calmar o encender?"
+    }
+   ]
+  },
+  {
+   "day": 16,
+   "title": "Los caminos del Señor",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv16",
+     "title": "Proverbios 16",
+     "reference": "Proverbios 16"
+    },
+    {
+     "kind": "reflection",
+     "id": "r16",
+     "title": "Reflexiona",
+     "prompt": "¿Qué planes tuyos necesitas encomendar a Dios para que él los afirme?"
+    }
+   ]
+  },
+  {
+   "day": 17,
+   "title": "El amigo verdadero",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv17",
+     "title": "Proverbios 17",
+     "reference": "Proverbios 17"
+    },
+    {
+     "kind": "reflection",
+     "id": "r17",
+     "title": "Reflexiona",
+     "prompt": "¿Quién es el amigo que ama en todo tiempo? ¿Y cómo lo eres tú para alguien?"
+    }
+   ]
+  },
+  {
+   "day": 18,
+   "title": "Torre fuerte",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv18",
+     "title": "Proverbios 18",
+     "reference": "Proverbios 18"
+    },
+    {
+     "kind": "reflection",
+     "id": "r18",
+     "title": "Reflexiona",
+     "prompt": "¿A dónde corres cuando te sientes vulnerable: a una persona, a un hábito o al nombre del Señor?"
+    }
+   ]
+  },
+  {
+   "day": 19,
+   "title": "Pobreza honrada",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv19",
+     "title": "Proverbios 19",
+     "reference": "Proverbios 19"
+    },
+    {
+     "kind": "reflection",
+     "id": "r19",
+     "title": "Reflexiona",
+     "prompt": "¿Prefieres ser pobre con integridad o rico con mentiras? ¿Es eso lo que muestran tus decisiones?"
+    }
+   ]
+  },
+  {
+   "day": 20,
+   "title": "La juventud y los años",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv20",
+     "title": "Proverbios 20",
+     "reference": "Proverbios 20"
+    },
+    {
+     "kind": "reflection",
+     "id": "r20",
+     "title": "Reflexiona",
+     "prompt": "¿Qué fuerza de la juventud o qué sabiduría de los años le agradeces hoy a Dios?"
+    }
+   ]
+  },
+  {
+   "day": 21,
+   "title": "Corazón y balanzas",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv21",
+     "title": "Proverbios 21",
+     "reference": "Proverbios 21"
+    },
+    {
+     "kind": "reflection",
+     "id": "r21",
+     "title": "Reflexiona",
+     "prompt": "¿Dónde necesitan ajuste tus balanzas: en el trabajo, en el dinero, en tus palabras?"
+    }
+   ]
+  },
+  {
+   "day": 22,
+   "title": "El buen nombre",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv22",
+     "title": "Proverbios 22",
+     "reference": "Proverbios 22"
+    },
+    {
+     "kind": "reflection",
+     "id": "r22",
+     "title": "Reflexiona",
+     "prompt": "¿Tu buen nombre es algo que estás construyendo, o descuidando?"
+    }
+   ]
+  },
+  {
+   "day": 23,
+   "title": "No envidies el mal",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv23",
+     "title": "Proverbios 23",
+     "reference": "Proverbios 23"
+    },
+    {
+     "kind": "reflection",
+     "id": "r23",
+     "title": "Reflexiona",
+     "prompt": "¿Dónde miras con envidia algo que Dios ya te advirtió que no es para ti?"
+    }
+   ]
+  },
+  {
+   "day": 24,
+   "title": "Casas edificadas con sabiduría",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv24",
+     "title": "Proverbios 24",
+     "reference": "Proverbios 24"
+    },
+    {
+     "kind": "reflection",
+     "id": "r24",
+     "title": "Reflexiona",
+     "prompt": "¿Qué cimientos estás poniendo hoy en lo que dentro de diez años será tu casa: tu familia, tu salud, tu fe?"
+    }
+   ]
+  },
+  {
+   "day": 25,
+   "title": "Manzana de oro",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv25",
+     "title": "Proverbios 25",
+     "reference": "Proverbios 25"
+    },
+    {
+     "kind": "reflection",
+     "id": "r25",
+     "title": "Reflexiona",
+     "prompt": "¿Cuál es la palabra oportuna que necesitas decir, o callar, hoy?"
+    }
+   ]
+  },
+  {
+   "day": 26,
+   "title": "Necedad y pereza",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv26",
+     "title": "Proverbios 26",
+     "reference": "Proverbios 26"
+    },
+    {
+     "kind": "reflection",
+     "id": "r26",
+     "title": "Reflexiona",
+     "prompt": "¿En qué excusa persistente te escondes para no hacer lo que ya sabes que debes hacer?"
+    }
+   ]
+  },
+  {
+   "day": 27,
+   "title": "El hierro se afila con hierro",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv27",
+     "title": "Proverbios 27",
+     "reference": "Proverbios 27"
+    },
+    {
+     "kind": "reflection",
+     "id": "r27",
+     "title": "Reflexiona",
+     "prompt": "¿Quién te afila a ti? ¿Y a quién afilas tú?"
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "title": "Justicia y poder",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv28",
+     "title": "Proverbios 28",
+     "reference": "Proverbios 28"
+    },
+    {
+     "kind": "reflection",
+     "id": "r28",
+     "title": "Reflexiona",
+     "prompt": "¿Qué pecado oculto necesita ser confesado hoy para que alcances misericordia?"
+    }
+   ]
+  },
+  {
+   "day": 29,
+   "title": "El orgulloso y el humilde",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv29",
+     "title": "Proverbios 29",
+     "reference": "Proverbios 29"
+    },
+    {
+     "kind": "reflection",
+     "id": "r29",
+     "title": "Reflexiona",
+     "prompt": "¿Dónde se está interponiendo tu orgullo en la obra de Dios en tu vida?"
+    }
+   ]
+  },
+  {
+   "day": 30,
+   "title": "La mujer virtuosa",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv31",
+     "title": "Proverbios 31",
+     "reference": "Proverbios 31"
+    },
+    {
+     "kind": "reflection",
+     "id": "r30",
+     "title": "Reflexiona",
+     "prompt": "¿Qué virtudes de esta mujer piden hoy en tu vida una oración, un paso o una gratitud?"
+    },
+    {
+     "kind": "memory",
+     "id": "m30",
+     "title": "Versículo final",
+     "reference": "Proverbios 31:30",
+     "text": "Engañosa es la gracia, y vana la hermosura: la mujer que teme á Jehová, ésa será alabada."
+    }
+   ]
+  }
+ ]
+}

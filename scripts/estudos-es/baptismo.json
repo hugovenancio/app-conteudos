@@ -1,0 +1,62 @@
+{
+ "id": "baptismo",
+ "title": "Bautismo: morir para vivir",
+ "subtitle": "Cinco días sobre la nueva vida en Cristo",
+ "description": "El bautismo no es un final, es un comienzo. Cinco días para redescubrir por qué el agua es tumba y vientre a la vez: muere un yo, nace otro, y el Espíritu Santo escribe la segunda historia.",
+ "author": "App Adventista",
+ "coverGradient": ["#6BA5C7", "#3E8CB5", "#1F5878"],
+ "accent": "#2F7EA8",
+ "onAccent": "#FFFFFF",
+ "duration": 5,
+ "categories": ["mordomia", "graca"],
+ "badge": "nova",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "La orden de Cristo",
+   "segments": [
+    {"kind": "bible", "id": "mt28", "title": "Mateo 28:18-20", "reference": "Mateo 28:18-20"},
+    {"kind": "devotional", "id": "dev1", "title": "«Id, y doctrinad… bautizándolos»", "body": "Las últimas palabras de Cristo antes de subir al Padre fueron una **orden**, no una sugerencia:\n\n> «{{RV:Mt 28:19-20}}» (Mt 28:19-20)\n\nFíjate en la secuencia:\n\n1. **Id**: salir de la comodidad, buscar a quien todavía no conoce.\n2. **Haced discípulos**: no solo convertidos de un día, sino seguidores de toda una vida.\n3. **Bautizándolos**: con un acto público, específico, en el nombre de la Trinidad.\n4. **Enseñándoles que guarden**: el discipulado continúa después del agua.\n\nEl bautismo no es un paso cultural. Es una orden de Cristo, tan directa como «amaos unos a otros».\n\n¿Por qué? Porque el bautismo:\n\n- **Marca un antes y un después.** Hay quienes han tenido una experiencia real con Cristo; el bautismo la hace pública y concreta.\n- **Nos une al cuerpo de Cristo.** Entramos formalmente en la iglesia como familia.\n- **Es obediencia visible.** La primera decisión de fe que todo el mundo puede ver.\n\nSi todavía no te has bautizado y conoces a Cristo, ¿por qué lo postergas? Si ya lo hiciste, recuerda hoy aquel momento y el compromiso que asumiste. El bautismo no es un día del pasado; es una dirección para toda la vida."},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "Si ya te bautizaste, ¿qué le prometiste a Dios ese día? Si todavía no, ¿qué te lo impide?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Morir y renacer: el significado",
+   "segments": [
+    {"kind": "bible", "id": "rm6", "title": "Romanos 6:3-11", "reference": "Romanos 6:3-11"},
+    {"kind": "devotional", "id": "dev2", "title": "Tumba y vientre en el mismo instante", "body": "Pablo usó una de las imágenes más impactantes de la fe cristiana para describir el bautismo: **una sepultura**.\n\n> «{{RV:Ro 6:4}}» (Ro 6:4)\n\nCuando el creyente desciende a las aguas del bautismo, **representa** la muerte de su viejo yo. El egoísta, el engañado, el esclavo de los vicios, el separado de Dios: ese se hunde en el agua. Y cuando sube, sube una **nueva criatura**.\n\nLa inmersión no es un detalle. Es la esencia del símbolo:\n\n- La **aspersión** (echar un poco de agua) no muestra ni muerte ni resurrección.\n- La **inmersión** (sumergir por completo) es **sepultura** y **vientre** al mismo tiempo.\n\nPor eso los adventistas bautizan por inmersión: no por tradición, sino porque es lo que **el símbolo exige**. Así fue bautizado Cristo: *«subió luego del agua»* (Mt 3:16). Así bautizó Felipe al eunuco etíope: *«descendieron ambos al agua, Felipe y el eunuco; y bautizóle»* (Hch 8:38).\n\nUna vida muere. Otra nace. El mismo cuerpo, una historia completamente distinta.\n\nAlgún día te preguntarás: *«Aquel viejo yo, ¿murió de verdad?»* Si todavía domina tus días, tal vez el bautismo fue solo mojarse y no una sepultura. La buena noticia: hoy puedes pedirle a Cristo que lo entierre de nuevo, por dentro. El agua fue un día; la muerte al pecado es diaria."},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Qué parte del «viejo hombre» todavía no ha sido realmente sepultada en tu vida? Entrégala hoy."}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Antes del bautismo: el camino",
+   "segments": [
+    {"kind": "bible", "id": "act2", "title": "Hechos 2:37-41", "reference": "Hechos 2:37-41"},
+    {"kind": "devotional", "id": "dev3", "title": "Arrepentimiento, fe, y después el agua", "body": "El día de Pentecostés, después del sermón de Pedro, los oyentes preguntaron: *«Varones hermanos, ¿qué haremos?»*. La respuesta fue clara y ordenada:\n\n> «{{RV:Hch 2:38}}» (Hch 2:38)\n\n**Primero el arrepentimiento. Después el bautismo.** No al revés.\n\nPor eso los adventistas, como muchas otras denominaciones evangélicas, **no bautizan bebés**. Porque el bautismo requiere:\n\n1. **Conciencia del pecado**: un recién nacido no tiene esa experiencia.\n2. **Arrepentimiento genuino**: una elección, no una costumbre familiar.\n3. **Fe personal en Cristo**: no la fe de los padres.\n4. **Compromiso público**: tomar la cruz delante de todos.\n\nEl bautismo de infantes surgió siglos después de los apóstoles, fruto de teologías ajenas al Nuevo Testamento. La Biblia siempre bautiza a **adultos o jóvenes que creyeron personalmente**.\n\nEsto no significa que los padres cristianos esperen sin interés por sus hijos. Al contrario: **educamos para la decisión**. Oramos con ellos, les enseñamos la Palabra, vivimos la fe delante de ellos; y cuando el corazón del niño madura y dice «quiero seguir a Jesús», entonces llega el bautismo.\n\nSi nunca te has bautizado y estás listo, el camino es sencillo:\n\n- Habla con el pastor de tu iglesia local.\n- Comienza un estudio bíblico para preparar el corazón (muchas iglesias tienen clases bautismales).\n- Un sábado, en público, desciendes al agua.\n\nY entonces la vida nueva comienza a escribirse."},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "¿Conoces a alguien que esté cerca de decidirse por el bautismo? ¿Cómo puedes apoyarlo (sin presionarlo)?"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Después del bautismo: la nueva vida",
+   "segments": [
+    {"kind": "bible", "id": "2co5", "title": "2 Corintios 5:17", "reference": "2 Corintios 5:17"},
+    {"kind": "devotional", "id": "dev4", "title": "«Nueva criatura»", "body": "> «{{RV:2 Co 5:17}}» (2 Co 5:17)\n\nPablo no escribió: *«se portará mejor»*. Escribió: *es* una nueva criatura. Una identidad distinta.\n\nPero esa identidad necesita ser vivida. El bautismo es el comienzo, no el fin. Después del agua viene la **vida nueva**, y tiene sus señales:\n\n**1. Asistencia al culto**: no como obligación, sino como familia. El sábado pasa a ser el punto culminante de la semana.\n\n**2. Estudio regular de la Biblia**: no solo leerla, sino dejar que ella te lea. Permitir que la Palabra reescriba tu mente.\n\n**3. Oración diaria**: comunión viva con el Padre, como vimos en el estudio anterior.\n\n**4. Servicio en la comunidad**: descubrir tu don espiritual y usarlo. Visitar a los ancianos. Enseñar a los niños. Devolver el diezmo. Ofrecer un lugar en tu mesa.\n\n**5. Testimonio personal**: no discutir, sino contar. Quien te pregunta «¿por qué cambiaste?» merece una respuesta honesta.\n\n**6. Crecimiento moral**: no perfección, sino dirección. Mes a mes, ¿te pareces más a Cristo que antes? Esa es la pregunta.\n\nLa vida nueva es un **caminar**, no un concierto perfecto. Habrá caídas. Habrá semanas en que el viejo yo intentará volver. Pero Cristo es fiel. *«El que comenzó en vosotros la buena obra, la perfeccionará hasta el día de Jesucristo»* (Fil 1:6).\n\nSi ya te bautizaste y perdiste el rumbo, **en el cielo nadie se da por vencido contigo**. Vuelve. Confiesa. Regresa a la mesa. Cristo nunca se alejó."},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "De las seis señales de la vida nueva, ¿cuál ha estado más dormida en ti? ¿Qué harás para despertarla?"}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Recordar el bautismo cada día",
+   "segments": [
+    {"kind": "bible", "id": "gl2", "title": "Gálatas 2:20", "reference": "Gálatas 2:20"},
+    {"kind": "devotional", "id": "dev5", "title": "Lo que ahora vivo en la carne, lo vivo en la fe", "body": "> «{{RV:Gá 2:20}}» (Gá 2:20)\n\nPablo nunca olvidó su bautismo. Escribe a los gálatas con la misma claridad: *«Con Cristo estoy juntamente crucificado»*. **Presente continuo.** No una vez: siempre.\n\nMartín Lutero, cuando luchaba contra dudas y ataques espirituales, solía decirse en voz alta: ***«Baptizatus sum»***, «Estoy bautizado». Una respuesta a sí mismo: quien se sumergió en las aguas pertenece a Cristo.\n\nCada sábado que llega, cada Santa Cena que compartimos, cada himno que cantamos juntos **nos recuerda** el bautismo. Son anclas semanales de la nueva identidad.\n\nFormas sencillas de recordar tu bautismo en el día a día:\n\n- **Al lavarte la cara por la mañana**, piensa: «Esta agua sobre mi rostro me recuerda la que me cubrió en el bautismo.»\n- **Al ponerse el sol el viernes**, cuando comienza el sábado, di en voz alta: *«Soy del Señor.»*\n- **Cuando caigas**, no digas «fallé, lo perdí todo». Di: *«Estoy bautizado. Pertenezco a Cristo. Me levanto y sigo adelante.»*\n\nEl bautismo es el acto más pequeño y más grande que un cristiano realiza en la vida. Pequeño: son dos minutos, unas pocas palabras, un poco de agua. Grande: nos sostiene por la eternidad.\n\n> «{{RV:Mt 28:20}}» (Mt 28:20)\n\nFin de los cinco días. Comienzo de una vida."},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "Si mañana por la mañana te dices a ti mismo: *«Estoy bautizado, pertenezco a Cristo»*, ¿qué diferencia hará en tu día?"},
+    {"kind": "memory", "id": "m5", "title": "Versículo final", "reference": "Romanos 6:4", "text": "{{RV}}"}
+   ]
+  }
+ ]
+}

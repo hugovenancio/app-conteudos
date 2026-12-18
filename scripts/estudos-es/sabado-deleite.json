@@ -1,0 +1,64 @@
+{
+ "id": "sabado-deleite",
+ "title": "El sábado como delicia",
+ "subtitle": "El corazón del cuarto mandamiento",
+ "description": "Cinco días para redescubrir el sábado, desde la Creación hasta la eternidad. Una pausa que Dios nos ofreció, no para limitarnos, sino para liberarnos.",
+ "author": "App Adventista",
+ "coverGradient": ["#3F7A86", "#1F4750", "#0E2A33"],
+ "accent": "#1F4750",
+ "onAccent": "#FFFFFF",
+ "duration": 5,
+ "categories": ["sabado"],
+ "featured": true,
+ "badge": "recomendado",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "El sábado en el principio",
+   "segments": [
+    {"kind": "bible", "id": "gn2", "title": "Génesis 2:1-3", "reference": "Génesis 2:1-3"},
+    {"kind": "devotional", "id": "dev1", "title": "Antes que nada, un regalo", "body": "**Antes de que existiera Israel. Antes de que hubiera ley escrita. Antes de que hubiera pecado.** Había un sábado.\n\nEn las primeras páginas de la Biblia, cuando el mundo todavía olía a nuevo, Dios miró todo lo que había creado y vio que era bueno en gran manera. Y entonces hizo algo extraordinario: descansó.\n\nNo porque lo necesitara. El Creador de los cielos y la tierra no se cansa. Descansó porque quiso, y al hacerlo nos enseñó la pausa. «{{RV:Gn 2:3}}» (Génesis 2:3).\n\nFíjate en lo que Dios hizo aquel día:\n\n1. **Lo bendijo.** Le dio un poder especial para hacernos bien.\n2. **Lo santificó.** Lo apartó para sí.\n3. **Reposó en él.** Nos mostró el modelo.\n\nEl sábado no se inventó en el Sinaí. Fue plantado en el huerto, cuando todo era perfecto. Por eso, cuando Dios entregó los Diez Mandamientos, no dijo *«aprende el sábado»*, sino *«acuérdate del sábado»* (Éxodo 20:8), porque ya existía desde el séptimo día de la Creación.\n\nEste descubrimiento lo cambia todo. El sábado no es una exigencia cultural de un pueblo antiguo. **Es un regalo universal**, dado antes de cualquier pecado, antes de cualquier frontera entre judío y gentil. Es tan tuyo hoy, dondequiera que vivas, como lo fue de Adán en el principio.\n\n> «El sábado por causa del hombre es hecho» (Jesús, en Marcos 2:27).\n\nDios, en la cumbre de su alegría creadora, nos dejó un día entero por semana solo para detenernos, respirar y estar con él. No es una carga: es una herencia.\n\nHoy, al comenzar este camino de cinco días, pregúntate: *¿Y si el sábado realmente es un regalo?*"},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "¿Qué idea sobre el sábado necesitas dejar ir para poder recibirlo como el regalo que Dios quiso que fuera?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Acuérdate",
+   "segments": [
+    {"kind": "bible", "id": "ex20", "title": "Éxodo 20:8-11", "reference": "Éxodo 20:8-11"},
+    {"kind": "devotional", "id": "dev2", "title": "El único mandamiento que empieza con «acuérdate»", "body": "De los Diez Mandamientos, casi todos son prohibiciones: *no tendrás, no harás, no tomarás, no matarás, no cometerás adulterio…* Solo uno, el cuarto, comienza de otra manera:\n\n> **«{{RV:Éx 20:8}}»** (Éxodo 20:8)\n\n¿Por qué *acuérdate*? Porque Dios sabía que lo íbamos a olvidar.\n\nLa rutina, el trabajo, la prisa moderna: todo conspira para que trabajemos sin parar. Hace dos mil años era el esclavo quien trabajaba seis días por semana; hoy es el trabajador independiente, la madre que nunca descansa, el estudiante con cuatro empleos. Dios, que nos conoce, nos marcó un tiempo innegociable y dijo: *descansa*.\n\nFíjate en los detalles:\n\n- **Seis días trabajarás.** El trabajo dignifica; es parte del diseño original.\n- **El séptimo día es reposo para Jehová tu Dios.** No es «un día cualquiera», es *el* día. El sábado, el séptimo.\n- **No hagas en él obra alguna.** Ni tú, ni tu hijo, ni tu siervo, ni tu animal, ni el extranjero. Un descanso que no discrimina.\n- **Porque en seis días hizo Jehová los cielos y la tierra.** La razón es la Creación. No es un rito vacío; es el recuerdo semanal de Quién hizo el mundo.\n\nEl sábado es la forma más antigua y más sencilla de decir: *el mundo no gira por mí*.\n\nCuando nos detenemos el séptimo día, declaramos que no somos nosotros quienes sostenemos el universo. Somos criaturas, no el Creador. Y esta verdad, lejos de empequeñecernos, es la que nos da paz.\n\n**El cuarto mandamiento es un recordatorio contra la ansiedad.** Cada sábado, Dios nos invita a soltar las riendas por 24 horas. A descubrir, otra vez, que todo sigue funcionando cuando no estamos al mando.\n\nPara los adventistas del séptimo día, guardar este mandamiento es más que obediencia: es gratitud. Es decir sí al Padre que nos pidió, antes que cualquier otra cosa, que nos acordáramos."},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Qué parte de tu vida te niegas a dejar descansar en sábado? ¿Y qué podría querer enseñarte Dios precisamente ahí?"}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "El sábado como delicia",
+   "segments": [
+    {"kind": "bible", "id": "is58", "title": "Isaías 58:13-14", "reference": "Isaías 58:13-14"},
+    {"kind": "devotional", "id": "dev3", "title": "Si al sábado llamares delicias", "body": "Hay una forma triste de guardar el sábado: con cara seria, contando las horas, esperando que el reloj corra para volver a lo «normal».\n\nIsaías, el profeta, sabía que ese riesgo existía. Y dejó una palabra que es invitación y promesa a la vez:\n\n> **«{{RV:Is 58:13-14}}»** (Isaías 58:13-14)\n\nDios no nos dio el sábado para ser infelices una vez por semana. Nos lo dio para ser felices de una manera que el resto de la semana no permite.\n\nDelicias. Esa es la palabra.\n\nEntonces, ¿qué es un sábado de delicias?\n\n- **Es desconectar lo que cansa**: notificaciones, trabajo, preocupaciones económicas.\n- **Es conectar lo que alimenta**: familia, naturaleza, comunión, Biblia, silencio.\n- **Es caminar sin prisa.** Literalmente. Ir a ver la puesta del sol. Detenerse junto a la ventana.\n- **Es poner la mesa con calma.** Celebrar la comida, la conversación, la presencia.\n- **Es adorar**, no como obligación, sino como alivio. Venir a la presencia de Aquel que carga el peso de mi semana.\n\n> «{{RV:Mr 2:27}}» (Marcos 2:27)\n\nSi el sábado ha sido una carga para ti, quizás lo estés llevando de la manera equivocada. Elena G. de White escribió: *«El sábado debería ser el día más agradable de la semana.»*\n\nEl desafío de Isaías es este: **trata el sábado como tratas a alguien que amas**. Prepárate para él. Espéralo. Dale tu mejor tiempo. Y descubre que, al honrar el día del Señor, él te honra a ti con una alegría que el resto de la semana no sabe dar."},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "Si convirtieras el próximo sábado en un día de verdadera delicia, ¿qué harías? ¿Y qué *no* harías?"},
+    {"kind": "memory", "id": "m3", "title": "Versículo para memorizar", "reference": "Isaías 58:14", "text": "{{RV}}"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "El Señor del sábado",
+   "segments": [
+    {"kind": "bible", "id": "mc2", "title": "Marcos 2:23-28", "reference": "Marcos 2:23-28"},
+    {"kind": "devotional", "id": "dev4", "title": "Jesús, Señor aun del sábado", "body": "En tiempos de Jesús, el sábado había sido rodeado de muros de reglas. Los fariseos habían convertido el regalo en una prisión: no se podía sanar, no se podía arrancar una espiga, no se podía ayudar; todo era sospechoso.\n\nJesús, que entraba en la sinagoga el sábado *«conforme á su costumbre»* (Lucas 4:16), hizo dos cosas muy claras:\n\n**1. Guardó el sábado.** Fue a la sinagoga. Leyó la Escritura. Enseñó. Descansó. No lo abolió.\n\n**2. Lo liberó.** Sanó en sábado. Alimentó en sábado. Defendió a los discípulos que habían arrancado espigas. Y declaró: *«{{RV:Mr 2:27-28}}»* (Marcos 2:27-28).\n\nEsto es enorme.\n\nCristo no solo mantuvo el sábado como día sagrado; se llamó a sí mismo su Señor. Fíjate: no se llamó Señor del domingo, ni Señor de un «nuevo día». Señor **del sábado**: el séptimo día, el mismo que él había bendecido en el principio.\n\nAlgunos argumentan que la resurrección en el primer día de la semana cambió el día de adoración. Pero la Biblia no registra ningún mandamiento al respecto. Los apóstoles siguieron guardando el sábado (Hechos 13:14, 42-44; 16:13; 17:2; 18:4). El cambio al domingo llegó siglos después, por tradición, no por la Escritura.\n\nLo que Jesús hizo en sábado fue liberarlo:\n\n- Sanó al hombre de la mano seca, y preguntó a los religiosos: *«¿Es lícito hacer bien en sábado, ó hacer mal? ¿salvar la vida, ó quitarla?»* (Marcos 3:4).\n- Sanó en sábado al ciego de nacimiento (Juan 9).\n- Sanó a la mujer encorvada desde hacía dieciocho años, y se defendió: *«{{RV:Lc 13:16}}»* (Lucas 13:16).\n\nEl sábado de Jesús es liberador, sanador, relacional. Es el sábado como Dios siempre quiso que fuera.\n\nHoy, al guardar el sábado a la manera de Cristo, no cargamos con el yugo de los fariseos ni con la indiferencia del mundo. Descansamos **en él**, que es su Señor, y también el nuestro."},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "Si Jesús fuera a pasar el próximo sábado contigo, ¿qué crees que haría? ¿Y qué te pediría que dejaras atrás?"}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Un sábado eterno",
+   "segments": [
+    {"kind": "bible", "id": "hb4", "title": "Hebreos 4:1-11", "reference": "Hebreos 4:1-11"},
+    {"kind": "devotional", "id": "dev5", "title": "El reposo que todavía viene", "body": "El sábado semanal es un regalo. Pero también es una flecha que apunta a algo mayor.\n\nEl autor de Hebreos escribe: *«{{RV:He 4:9}}»* (Hebreos 4:9). La palabra original es *sabbatismós*: un «reposo sabático» que todavía no ha llegado en plenitud.\n\nCada sábado que guardamos aquí es una anticipación, un ensayo, un regalo adelantado de lo que Dios nos está preparando.\n\nIsaías miró hacia el futuro y vio:\n\n> **«{{RV:Is 66:22-23}}»** (Isaías 66:22-23)\n\nEn la tierra nueva, la que Cristo viene a inaugurar, el sábado continúa. No como un día de religión rígida, sino como el centro natural del ritmo eterno.\n\nPiensa en esto: llegará un tiempo en que la puesta del sol del viernes no nos encontrará cansados de la semana, sino alegres por la comunión. En que los sábados se celebrarán con los que amamos y con los que ahora ya no podemos ver. En que el Creador, cara a cara, estará con nosotros.\n\nPor eso, para los adventistas del séptimo día, el sábado no es una reliquia. Es una promesa.\n\nCada viernes al atardecer, cuando el sol se pone sobre tu ciudad, sobre tu pueblo, sobre tu ventana, comienza un sábado que pertenece a Dios y a ti. Y cada uno de estos sábados apunta al Sábado de los sábados, cuando el Cordero regrese y la historia llegue a su reposo final.\n\n**«Procuremos pues de entrar en aquel reposo»** (Hebreos 4:11).\n\nEmpieza por este. El próximo sábado es tuyo. Prepárate. Espéralo. Recíbelo como lo que es: una delicia, una liberación y un anticipo de la eternidad."},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "Si el próximo sábado fuera un ensayo del reposo eterno, ¿qué cambiarías hoy en tu manera de prepararte para él?"},
+    {"kind": "memory", "id": "m5", "title": "Versículo final", "reference": "Hebreos 4:9-10", "text": "{{RV}}"}
+   ]
+  }
+ ]
+}

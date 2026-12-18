@@ -1,0 +1,80 @@
+{
+ "id": "sabado-criacao",
+ "title": "El sábado en la Creación",
+ "subtitle": "Siete días en Génesis 1 y 2",
+ "description": "Antes de que existiera Israel, había un huerto. Siete días para redescubrir el sábado como memorial de la Creación literal en seis días, y por qué eso lo cambia todo frente al evolucionismo, en la identidad y en la fe.",
+ "author": "App Adventista",
+ "coverGradient": ["#3F7A86", "#1F4750", "#0E2A33"],
+ "accent": "#1F4750",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": ["sabado", "biblia"],
+ "badge": "nova",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "«En el principio»",
+   "segments": [
+    {"kind": "bible", "id": "gn11", "title": "Génesis 1:1-5", "reference": "Génesis 1:1-5"},
+    {"kind": "devotional", "id": "dev1", "title": "La frase que divide las visiones del mundo", "body": "> **«{{RV:Gn 1:1}}»** (Gn 1:1)\n\nEsta es la primera frase de la Biblia. Y es una de las más **polémicas** del mundo moderno, porque divide las visiones del universo en dos:\n\n- **Con Dios**: hay Creador, hay propósito, hay dirección, hay origen.\n- **Sin Dios**: azar, materia, tiempo y muerte. El universo aparece de la nada por procesos sin mente.\n\nLa Biblia es clara: **«En el principio crió Dios.»** La existencia tiene Autor. El universo no es un accidente cósmico: es una **obra**.\n\nLa teoría de la evolución por selección natural, propuesta por Darwin en 1859, ofrece una explicación alternativa. Según ella, el universo y la vida surgieron por procesos naturales sin dirección, a lo largo de miles de millones de años.\n\nPero la Biblia presenta otra secuencia:\n\n1. **Dios habla** → *«Y dijo Dios: Sea la luz»* (Gn 1:3). La palabra crea.\n2. **Dios separa** → la luz de las tinieblas, las aguas de las aguas, la tierra del mar.\n3. **Dios nombra** → da nombre a las cosas (día, noche, cielos, mares, tierra).\n4. **Dios ve** → *«y vió Dios que era bueno.»*\n\nEste primer día es el inicio de un patrón: Dios trabaja con **orden**, con **palabra**, con **juicio estético** (es bueno). Nada de lo que vemos en el mundo natural (la fotosíntesis, la reproducción, las matemáticas de la naturaleza) contradice este cuadro: lo confirma.\n\nCreer en Génesis 1:1 no es retroceder a una época anterior a la ciencia. Es tener una respuesta honesta a la pregunta más antigua del ser humano: *«¿Por qué existe algo, en lugar de nada?»*\n\n**Porque Dios quiso.**"},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "¿Cómo cambia tu visión de «En el principio» la forma en que ves el resto de tu vida?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Seis días, no miles de millones de años",
+   "segments": [
+    {"kind": "bible", "id": "gn1", "title": "Génesis 1:6-25", "reference": "Génesis 1:6-25"},
+    {"kind": "devotional", "id": "dev2", "title": "«Y fué la tarde y la mañana el día segundo…»", "body": "El texto de Génesis 1 tiene una **estructura poética y cronológica precisa**:\n\n- **Día 1:** La luz separada de las tinieblas\n- **Día 2:** Los cielos (la expansión, la atmósfera)\n- **Día 3:** La tierra seca separada del mar; la vegetación\n- **Día 4:** El sol, la luna, las estrellas (los cuerpos celestes)\n- **Día 5:** Los peces y las aves\n- **Día 6:** Los animales terrestres y el ser humano\n\nY la frase se repite una y otra vez: ***«Y fué la tarde y la mañana el día…»***\n\nLos adventistas, junto con muchos cristianos a lo largo de la historia, leen esta secuencia como **seis días literales** de 24 horas. ¿Por qué?\n\n**1. El hebreo es claro.** La palabra *yom* (día) puede significar distintos períodos, pero en Génesis 1 siempre va acompañada de *«tarde y mañana»* y de un número, una construcción que en el Antiguo Testamento siempre indica un día solar literal.\n\n**2. El cuarto mandamiento lo confirma.** *«Seis días trabajarás… porque en seis días hizo Jehová los cielos y la tierra»* (Éx 20:9-11). Si los «seis días» fueran eras geológicas, la analogía con el descanso humano no tendría sentido.\n\n**3. Jesús trató la Creación como literal.** *«{{RV:Mr 10:6}}»* (Mr 10:6): Adán y Eva mencionados como personas históricas.\n\nNo es una lectura ingenua; es una lectura coherente con la propia Biblia.\n\nHay científicos adventistas que exploran modelos de **creación reciente** (tierra joven, o modelos del diluvio que expliquen el registro geológico). El debate científico no está cerrado. Pero la base bíblica es firme: Dios creó en **seis días literales**.\n\nEsto no es solo una cuestión de cosmogonía. Es una cuestión de **confianza en la Palabra**. Si Génesis 1 no es literal, ¿por dónde empiezo a dudar?"},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Sientes tensión entre la ciencia que escuchas y la lectura bíblica de la Creación? ¿Dónde echas el ancla?"}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "El hombre a imagen de Dios",
+   "segments": [
+    {"kind": "bible", "id": "gn126", "title": "Génesis 1:26-31", "reference": "Génesis 1:26-31"},
+    {"kind": "devotional", "id": "dev3", "title": "«Hagamos al hombre á nuestra imagen»", "body": "En el sexto día sucede algo único:\n\n> «Y dijo Dios: **Hagamos al hombre á nuestra imagen, conforme á nuestra semejanza**.» (Gn 1:26)\n\nFíjate en dos cosas:\n\n**1. El plural.** *«Hagamos»*. La Trinidad (Padre, Hijo y Espíritu Santo) en deliberación antes de crear al ser humano. La vida humana no fue un accidente.\n\n**2. «A nuestra imagen».** El ser humano no fue creado como «una especie más». Fue creado **distinto**: con capacidad de pensar, amar, crear, gobernar, orar. Un reflejo de Dios.\n\nEsta verdad es revolucionaria:\n\n- **Cada persona tiene una dignidad inherente.** El bebé por nacer, el anciano con demencia, el extranjero, el preso: todos llevan la imagen. Ninguno es descartable.\n- **Cada persona es responsable.** Al hombre se le dio la mayordomía de la creación (Gn 1:28). No un dominio depredador, sino el cuidado de un jardinero.\n- **Cada persona tiene capacidad de relacionarse.** Fuimos hechos para Dios, para los demás, para el planeta.\n\nLa teoría evolucionista, cuando se aplica a la humanidad, nos reduce a *«monos desnudos»*, resultado de miles de mutaciones al azar. La Biblia dice lo contrario: fuimos **formados por la mano de Dios** (Gn 2:7), con intención, con identidad, con destino.\n\nY luego, al final del sexto día, Dios mira todo y declara:\n\n> «{{RV:Gn 1:31}}» (Gn 1:31)\n\nEl mundo original no tenía muerte, ni dolor, ni espinas, ni lágrimas. Todo eso entró después, por el pecado. Pero en el diseño original, todo era **bueno en gran manera**.\n\nRecuérdalo cuando el mundo te parezca insoportable: este no es el estado original. Es la consecuencia de una caída. Y el Creador tiene un plan de **restauración**."},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "Si llevas la imagen de Dios, ¿cómo cambia esa verdad la manera en que te ves a ti mismo y a los demás?"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "El séptimo día: santificado y bendecido",
+   "segments": [
+    {"kind": "bible", "id": "gn21", "title": "Génesis 2:1-3", "reference": "Génesis 2:1-3"},
+    {"kind": "devotional", "id": "dev4", "title": "Antes del pecado, antes de Israel", "body": "Después de seis días de actividad creadora, Dios hace algo inesperado:\n\n> «{{RV:Gn 2:2-3}}» (Gn 2:2-3)\n\nTres actos divinos en este día:\n\n1. **Reposó**: no por agotamiento (Dios no se cansa, Is 40:28), sino como ejemplo, como pedagogía.\n2. **Bendijo**: le dio un poder especial para hacer bien a la humanidad.\n3. **Santificó**: lo apartó, lo marcó como sagrado.\n\nPara los adventistas, este es el punto clave del estudio: **el sábado fue instituido en la Creación**, **antes del pecado, antes de Israel, antes del Sinaí**. Es un regalo **universal**, no étnico ni cultural.\n\nEsto tiene consecuencias teológicas importantes:\n\n- No es *«el día de los judíos»*. Es el día de toda la humanidad creada.\n- No se inventó en el Sinaí. El cuarto mandamiento dice *«acuérdate»*: presupone algo que ya existía.\n- Cristo no lo abolió. Cristo guardó el sábado (Lc 4:16) y dijo *«el sábado por causa del hombre es hecho»* (Mr 2:27): lenguaje de creación.\n\nEl cambio del sábado al domingo llegó **siglos después de Cristo**, consolidado en decretos de Constantino (321 d.C.) y en el Concilio de Laodicea (364 d.C.). No tiene base bíblica. Es una tradición humana que intentó sustituir un regalo divino.\n\nLos adventistas guardan el **sábado**, desde la puesta del sol del viernes hasta la puesta del sol del sábado (Lv 23:32), precisamente porque es el día que Dios mismo apartó en la Creación. Guardar el sábado es declarar: *«Creo en el Dios Creador que estableció este día antes de que existiera el pecado.»*\n\nEs una profesión de fe semanal."},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "¿Cómo cambia tu forma de ver el sábado saber que es anterior al pecado y anterior a Israel?"}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Adán, el séptimo día y la misión",
+   "segments": [
+    {"kind": "bible", "id": "gn25", "title": "Génesis 2:5-25", "reference": "Génesis 2:5-25"},
+    {"kind": "devotional", "id": "dev5", "title": "El primer sábado humano", "body": "Imagina la perspectiva de Adán.\n\nFue creado el sexto día. Recibió a Eva al final de esa tarde. Y enseguida, el **primer día completo** que él y Eva vivieron juntos fue el **sábado**.\n\nEl primer día completo de los seres humanos **no fue de trabajo**. Fue de **descanso, comunión con el Creador y descubrimiento del huerto**.\n\nTeológicamente, esto es hermoso. El descanso viene **antes** del trabajo. La gracia precede a la obra. No nos ganamos el descanso: lo recibimos como regalo.\n\nDespués, Dios le dio al hombre una misión:\n\n- **Labrar el huerto y guardarlo** (Gn 2:15): un trabajo digno, productivo y satisfactorio.\n- **Poner nombre a los animales** (Gn 2:19-20): ejercitar la sabiduría y la creatividad.\n- **Multiplicarse** (Gn 1:28): formar familia, comunidad.\n- **Señorear la tierra**: mayordomía, no explotación.\n\nEl trabajo no es un castigo del pecado. El **trabajo dignifica; es parte del diseño original**. Lo que hizo el pecado fue introducir la dificultad, el sudor, los espinos (Gn 3:17-19), pero no abolió el trabajo.\n\nY el sábado semanal **sostiene** todo eso. Seis días para labrar, un día para recibir. Seis días para hacer, un día para ser. El ritmo que Dios diseñó es sabio; ignorarlo es enfermarse.\n\nElena G. de White: *«Si el hombre hubiera guardado el sábado, el hogar del Edén habría sido perpetuo.»*\n\nGuardar el sábado es declarar que estamos de acuerdo con el ritmo del Creador. Es participar, cada semana, del primer día del primer ser humano."},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "Si el descanso viene antes del trabajo, ¿qué ajustes le pide eso a tu ritmo semanal?"}
+   ]
+  },
+  {
+   "day": 6,
+   "title": "La caída y la mentira del evolucionismo",
+   "segments": [
+    {"kind": "bible", "id": "gn31", "title": "Génesis 3:1-19", "reference": "Génesis 3:1-19"},
+    {"kind": "devotional", "id": "dev6", "title": "Dos relatos sobre el ser humano", "body": "Génesis 3 cuenta cómo todo se rompió. La serpiente le ofreció a Eva una promesa: *«seréis como dioses»* (Gn 3:5). Comieron del fruto. Entraron en el mundo la vergüenza, la culpa, el miedo, el dolor, la muerte.\n\nY aquí encontramos **dos visiones opuestas** de la humanidad:\n\n**La visión evolucionista:** el ser humano es un animal en ascenso. Empezamos abajo y estamos subiendo. La moral, la conciencia y la religión son subproductos de la evolución. El **problema del mundo** es la ignorancia o la desigualdad, que se resuelven con educación, tecnología y política.\n\n**La visión bíblica:** el ser humano es una criatura caída. Empezamos perfectos y descendimos. La moral fue impresa por Dios y corrompida por el pecado. El **problema del mundo** es el pecado, que solo se resuelve con redención.\n\nSi la primera visión es correcta, la cruz de Cristo es innecesaria. Si es la segunda, sin la cruz estamos perdidos.\n\n¿Y quién tiene razón? Mira a tu alrededor. Tres generaciones de gran riqueza, educación universal, tecnología explosiva, y el ser humano sigue siendo cruel, egoísta, ansioso, adicto, capaz de guerras mundiales. Cuanta más información tenemos, más claro queda: el problema **no es falta de información**. Es **el corazón**.\n\nEl evolucionismo no explica el mal. La Biblia lo explica, y ofrece sanidad.\n\n> «{{RV:Lc 19:10}}» (Lc 19:10)\n\nLa Creación bíblica tiene esta consecuencia práctica: **tenemos un Creador, caímos, y él vino a salvarnos**. Sin Creador no hay caída; sin caída no hay salvación; sin salvación no hay esperanza.\n\nGuardar el sábado es **confesar todo este relato** en una práctica semanal. El día que recuerda al Creador también recuerda la cruz, porque el Cristo que reposó el séptimo día después de crear, reposó el séptimo día después de redimir (Lc 23:56)."},
+    {"kind": "reflection", "id": "r6", "title": "Reflexiona", "prompt": "¿Cuál de estos dos relatos, «en ascenso» o «caídos», has aceptado en el día a día sin pensarlo?"}
+   ]
+  },
+  {
+   "day": 7,
+   "title": "El sábado como confesión de fe",
+   "segments": [
+    {"kind": "bible", "id": "ex20b", "title": "Éxodo 20:8-11", "reference": "Éxodo 20:8-11"},
+    {"kind": "devotional", "id": "dev7", "title": "«Porque en seis días…»", "body": "En el cuarto mandamiento, Dios da una razón específica para guardar el sábado:\n\n> «{{RV:Éx 20:11}}» (Éx 20:11)\n\nGuardar el sábado es, cada semana, **profesar la fe en la Creación literal**. Es decir:\n\n- Creo en un Dios Creador.\n- Creo que él creó en seis días.\n- Creo que el séptimo día es suyo.\n- Creo que soy criatura, no un accidente.\n\nEn el siglo XIX, cuando la teoría darwiniana empezó a extenderse por Europa, Elena G. de White escribió algo profético:\n\n> *«El sábado será la gran prueba de lealtad… Los que honran la ley de Dios tendrán razones para esperar con gozo la venida de Cristo. Pero los que rechazaron la ley pasarán por grandes pruebas.»*\n\nEn el tiempo del fin, guardar el sábado se ha convertido en una **señal distintiva** del pueblo fiel (Ap 14:12). No porque el acto físico salve: la salvación es por la gracia de Cristo (Ef 2:8-9). Sino porque el sábado es la **prueba visible** de dónde ponemos la fe: en la Biblia o en las tradiciones humanas; en el Creador o en la evolución; en Dios o en el ser humano.\n\nAl cerrar estos siete días:\n\n- **Mira al cielo**: el mismo que Dios creó. Si es obra suya, tiene dueño.\n- **Mírate a ti**: llevas su imagen, a pesar de la caída. La dignidad permanece.\n- **Mira al séptimo día**: semana tras semana, es tu herencia. Es tiempo tuyo con Dios, creado antes de que existiera el pecado.\n\nGuardar el sábado no es religiosidad. Es **gratitud.** Es el día en que el alma respira.\n\n> «Toda la tierra está llena de su gloria.» (Is 6:3)\n\nQue este sea tu sábado, hoy y para siempre.\n\nAmén."},
+    {"kind": "reflection", "id": "r7", "title": "Reflexiona", "prompt": "Al cerrar estos siete días, ¿qué quedaría igual y qué necesitaría cambiar en la forma en que hoy vives el sábado?"},
+    {"kind": "memory", "id": "m7", "title": "Versículo final", "reference": "Génesis 2:3", "text": "{{RV}}"}
+   ]
+  }
+ ]
+}

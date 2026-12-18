@@ -1,0 +1,149 @@
+{
+ "id": "oracao-move-ceu-es",
+ "title": "La oración que mueve el cielo",
+ "subtitle": "Cinco días de conversación con el Padre",
+ "description": "El Padrenuestro como mapa, la intercesión como arma, el silencio como encuentro. Cinco días breves que devuelven a la oración su lugar de respiración del alma.",
+ "author": "App Adventista",
+ "coverGradient": [
+  "#BCE3DF",
+  "#99D8D2",
+  "#62B4AB"
+ ],
+ "accent": "#2E8F82",
+ "onAccent": "#FFFFFF",
+ "duration": 5,
+ "categories": [
+  "oracao"
+ ],
+ "badge": "nova",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Padrenuestro: el mapa de la oración",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "mt6",
+     "title": "Mateo 6:5-13",
+     "reference": "Mateo 6:5-13"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev1",
+     "title": "Padre: antes de pedir, recordar quién es Él",
+     "body": "Cuando los discípulos le pidieron a Jesús que les enseñara a orar, él no les dio una fórmula religiosa. Les dio un **mapa**.\n\n> «Padre nuestro que estás en los cielos…» (Mt 6:9)\n\nLa primera palabra es **«Padre»**. Antes de pedir, recordamos quién nos escucha. No un dios lejano, no un juez implacable: un **Padre**, que ya nos ama antes de que abramos la boca.\n\nLa segunda palabra es **«nuestro»**. Aun cuando oramos a solas, nunca estamos solos. Oramos con la iglesia, con los hermanos, con generaciones enteras.\n\nJesús siguió con seis peticiones, y ninguna comienza con «yo». Su oración, antes de llegar a lo personal («pan», «perdón», «líbranos»), se eleva hacia lo que es de Dios: **el Nombre, el Reino, la voluntad.** Eso lo cambia todo.\n\nElena G. de White escribió: *«Orar es el acto de abrir nuestro corazón a Dios como a un amigo.»* No es una actuación. No necesita palabras difíciles. Empieza por mirar hacia arriba, llamarlo Padre, y dejar que todo lo demás fluya desde ahí.\n\nPruébalo hoy: antes de pedir algo, recuerda que estás hablando con el Padre. Solo eso."
+    },
+    {
+     "kind": "reflection",
+     "id": "r1",
+     "title": "Reflexiona",
+     "prompt": "Si Dios es tu Padre, ¿qué miedo o distancia necesitas soltar hoy para hablar con él con confianza?"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Intercesión: orar por los demás",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "1tm2",
+     "title": "1 Timoteo 2:1-4",
+     "reference": "1 Timoteo 2:1-4"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev2",
+     "title": "Llevar a alguien a los pies de Cristo",
+     "body": "La intercesión es la oración que sale de nosotros y va a favor de otra persona. Es una de las formas más desinteresadas del amor.\n\n> «Amonesto pues, ante todas cosas, que se hagan rogativas, oraciones, peticiones, hacimientos de gracias, por todos los hombres;» (1 Ti 2:1)\n\nPablo coloca la intercesión **antes** que cualquier otro tema de su carta. Antes que la doctrina, antes que el liderazgo: **orar por los demás**.\n\nJesús es el mayor intercesor. Él vive *«siempre para interceder»* por los suyos (He 7:25). Y nos invita a participar en esa obra: orar por quien todavía no cree, por quien está enfermo, por quien nos hirió, por los gobernantes del país.\n\nAlgunas formas prácticas de interceder:\n\n- **Una lista con nombres.** De tres a cinco personas por las que te comprometes a orar esta semana.\n- **Orar por quien te irrita.** Jesús mandó: *«orad por los que os ultrajan y os persiguen»* (Mt 5:44). Inténtalo. La oración cambia a la persona, o te cambia a ti.\n- **Orar con alguien.** Poner la mano sobre alguien y orar en voz alta por esa persona es una de las experiencias más conmovedoras del evangelio.\n\nLa intercesión no pide poco. Pide que dejemos a un lado nuestro propio ego por unos minutos y llevemos al otro a los pies de Dios. Pero es también donde más nos parecemos a Cristo."
+    },
+    {
+     "kind": "reflection",
+     "id": "r2",
+     "title": "Reflexiona",
+     "prompt": "¿Quién necesita hoy que alguien presente su nombre delante de Dios? ¿Serás tú?"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Silencio: escuchar, no solo hablar",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "sl46",
+     "title": "Salmos 46:10",
+     "reference": "Salmos 46:10"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev3",
+     "title": "«Estad quietos, y conoced que yo soy Dios»",
+     "body": "La mayor parte de nuestra oración consiste en **hablar**. Pedimos, agradecemos, confesamos, nos quejamos. Y Dios escucha todas esas formas.\n\nPero hay un tipo de oración que muchos nunca han experimentado: **el silencio**.\n\n> «Estad quietos, y conoced que yo soy Dios.» (Sal 46:10)\n\nElías, agotado, fue al monte Horeb. Pasó el viento, el terremoto, el fuego, pero Dios no estaba en ellos. Dios estaba en *«un silbo apacible y delicado»* (1 R 19:12). La voz de Dios muchas veces es silenciosa, y es fácil perderla si nunca nos detenemos.\n\nPrueba esto:\n\n1. **Cinco minutos de silencio**, sin celular, sin música.\n2. Respira despacio. Di en tu mente: *«Aquí estoy. Habla, Señor.»*\n3. Si la mente se distrae, y lo hará, tráela de vuelta con calma, sin frustrarte.\n4. Termina con una oración sencilla: *«Gracias por escucharme.»*\n\nElena G. de White escribió: *«Hay quienes oran mucho sin escuchar. Estaremos perdiendo lo que Dios quiere decirnos.»*\n\nEl silencio no es vacío. Es el lugar donde Dios habla sin ser interrumpido. Inténtalo."
+    },
+    {
+     "kind": "reflection",
+     "id": "r3",
+     "title": "Reflexiona",
+     "prompt": "¿Cuántos minutos al día dejas de hablarle a Dios para escucharlo? Comprométete hoy a intentarlo."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Cuando Dios parece callado",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "lc18",
+     "title": "Lucas 18:1-8",
+     "reference": "Lucas 18:1-8"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev4",
+     "title": "Perseverancia: cuando el cielo tarda",
+     "body": "Jesús contó una parábola *«sobre que es necesario orar siempre, y no desmayar»* (Lc 18:1).\n\nUna viuda sin recursos se enfrentaba a un juez injusto. No tenía poder, no tenía dinero, no tenía amigos influyentes. Solo tenía **perseverancia**. Y venció.\n\nLa lección no es que Dios sea como el juez injusto; todo lo contrario. La lección es: si *aquel* juez cedió ante la insistencia, ¿cuánto más nuestro Padre, que es **justo** y **bueno**, responderá a los que claman a él día y noche?\n\nHay oraciones que tardan años en ser respondidas. Abraham esperó 25 años a Isaac. Ana lloró por un hijo hasta que Dios le dio a Samuel. David oró salmos enteros de angustia antes de ver la respuesta.\n\nCuando Dios parece callado, NO significa que no nos escuche. Significa que:\n\n- **Está preparando una respuesta mejor** que la que queríamos.\n- **Nos está preparando** para recibir lo que pedimos sin que nos destruya.\n- **Nos está enseñando a depender de él**, algo que perderíamos si todo fuera instantáneo.\n\n> «Aguarda á Jehová; esfuérzate, y aliéntese tu corazón: sí, espera á Jehová.» (Sal 27:14)\n\nLa oración que persevera transforma a quien ora. Si Dios tarda, no te rindas: el cielo está poniendo en orden algo que solo se entiende después."
+    },
+    {
+     "kind": "reflection",
+     "id": "r4",
+     "title": "Reflexiona",
+     "prompt": "¿Cuál es la oración que llevas más tiempo haciendo sin respuesta? ¿Puedes confiar en que Dios la tiene en sus manos, aunque todavía no veas la respuesta?"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Orar sin cesar",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "1ts5",
+     "title": "1 Tesalonicenses 5:16-18",
+     "reference": "1 Tesalonicenses 5:16-18"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev5",
+     "title": "La oración como respiración",
+     "body": "> «Orad sin cesar. Dad gracias en todo; porque esta es la voluntad de Dios para con vosotros en Cristo Jesús.» (1 Ts 5:17-18)\n\nEs un mandamiento extraño. ¿Cómo puede alguien orar **sin parar**?\n\nNo se trata de estar arrodillado todo el día. Se trata de vivir en **comunión constante** con Dios: breves elevaciones del corazón a él a lo largo del día. Un *«gracias»* al levantarte. Un *«ayúdame»* antes de la reunión. Un *«guárdame»* antes de la pantalla. Un *«perdón»* después de la palabra dura.\n\nNehemías, cuando el rey Artajerjes le hizo una pregunta arriesgada, tuvo tres segundos para responder, y en medio de la presión escribe: *«Entonces oré al Dios de los cielos»* (Neh 2:4). Una oración en lo que dura una mirada.\n\nOrar sin cesar es:\n\n- **Al despertar:** «Gracias por un día más.»\n- **Antes del trabajo:** «Hazme útil hoy.»\n- **En la conversación difícil:** «Dame las palabras correctas.»\n- **En el cansancio:** «Hazme descansar en ti.»\n- **Al dormir:** «Perdóname en lo que fallé y sostenme esta noche.»\n\nElena G. de White escribió: *«La oración es el aliento del alma.»*\n\nSi respiras, puedes orar. Esta es la buena noticia al final de estos cinco días: la oración no es un evento, es una vida. Y ninguna oración que sube al cielo vuelve vacía.\n\n> «Venid á mí» (Mt 11:28): la invitación sigue abierta, hoy y todos los días."
+    },
+    {
+     "kind": "reflection",
+     "id": "r5",
+     "title": "Reflexiona",
+     "prompt": "Al cerrar estos cinco días, ¿cuál de estos hábitos (Padrenuestro, intercesión, silencio, perseverancia, oración constante) quieres llevar contigo primero?"
+    },
+    {
+     "kind": "memory",
+     "id": "m5",
+     "title": "Versículo final",
+     "reference": "1 Tesalonicenses 5:17",
+     "text": "Orad sin cesar."
+    }
+   ]
+  }
+ ]
+}
