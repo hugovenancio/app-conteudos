@@ -1,0 +1,98 @@
+{
+ "id": "santuario-celestial",
+ "title": "El santuario celestial",
+ "subtitle": "Nueve días en el corazón de la profecía",
+ "description": "Del tabernáculo del desierto al santuario en los cielos: un solo plan de salvación. Nueve días sobre el ministerio de Cristo como Sumo Sacerdote, el juicio investigador y el día de la expiación.",
+ "author": "App Adventista",
+ "coverGradient": ["#5E5489", "#3E3564", "#1F1A3D"],
+ "accent": "#4B4075",
+ "onAccent": "#FFFFFF",
+ "duration": 9,
+ "categories": ["profecia", "graca"],
+ "badge": "recomendado",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "«Yo habitaré entre ellos»",
+   "segments": [
+    {"kind": "bible", "id": "ex25", "title": "Éxodo 25:1-9", "reference": "Éxodo 25:1-9"},
+    {"kind": "devotional", "id": "dev1", "title": "Dios quiere vivir con nosotros", "body": "En el monte Sinaí, en medio de la multitud de israelitas liberados de Egipto, Dios le dio a Moisés una instrucción extraordinaria:\n\n> «{{RV:Éx 25:8-9}}» (Éx 25:8-9)\n\nNo *«para darles un lugar de culto»*, sino para que **Dios** viviera en medio del pueblo.\n\nEl pecado había separado al hombre de Dios en el Edén. Desde entonces, el Padre ha estado buscando restaurar esa cercanía. El santuario fue uno de los primeros grandes pasos: un edificio portátil, que se transportaba por el desierto, donde la gloria de Dios habitaba entre una nube y una columna de fuego.\n\nLa Biblia revela una progresión magnífica:\n\n1. **En el desierto:** el tabernáculo (Éx 40:34).\n2. **En Jerusalén:** el templo de Salomón (1 R 8:10-11).\n3. **En Jesús:** *«habitó entre nosotros»* (Jn 1:14; en griego, literalmente «puso su tienda»).\n4. **En la iglesia:** *«vuestro cuerpo es templo del Espíritu Santo»* (1 Co 6:19).\n5. **En el cielo:** *«el tabernáculo de Dios con los hombres»* (Ap 21:3).\n\nTodo apunta en la misma dirección: **Dios viviendo con nosotros**. El santuario es la arquitectura visible de ese deseo.\n\nEn estos nueve días recorreremos esa arquitectura, desde el modelo terrenal hasta el original celestial, y veremos cómo todo señala a la obra actual de Cristo como nuestro Sumo Sacerdote."},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "Si Dios de verdad quiere habitar contigo, ¿qué espacio interior necesitas abrirle hoy?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "El tabernáculo: el cielo en miniatura",
+   "segments": [
+    {"kind": "bible", "id": "hb8", "title": "Hebreos 8:5", "reference": "Hebreos 8:5"},
+    {"kind": "devotional", "id": "dev2", "title": "«Bosquejo y sombra de las cosas celestiales»", "body": "El tabernáculo tenía **tres zonas**:\n\n- **El atrio (patio exterior)**: donde estaban el **altar de los sacrificios** y la fuente de bronce para la purificación.\n- **El Lugar Santo**: la primera sala, donde estaban la **mesa de los panes de la proposición**, el **candelero de oro (menorá)** y el **altar del incienso**.\n- **El Lugar Santísimo**: la sala más interior, donde estaba el **arca del pacto**, cubierta por el **propiciatorio** con dos querubines. **Solo el sumo sacerdote entraba, una vez al año.**\n\nY Dios dio una orden curiosa: *«hazlos conforme á su modelo, que te ha sido mostrado en el monte»* (Éx 25:40). Hebreos explica por qué:\n\n> «{{RV:He 8:5}}» (He 8:5)\n\nEl tabernáculo terrenal es **una copia** de algo que existe en el cielo. No una invención humana. Una **miniatura de la realidad celestial**, diseñada para que Israel aprendiera visualmente el plan de salvación.\n\nCada objeto tenía un significado:\n\n- **El altar del holocausto** → la cruz de Cristo\n- **La fuente** → el bautismo, la purificación\n- **El pan** → Cristo, el pan de vida (Jn 6)\n- **La menorá** → Cristo, la luz del mundo (Jn 8)\n- **El altar del incienso** → las oraciones de los santos (Ap 5:8)\n- **El arca** → la presencia de Dios y su Ley\n- **El propiciatorio** → donde la sangre hacía expiación\n\nCada israelita, al mirar el tabernáculo, estaba viendo **el evangelio representado en escena**. Todo señalaba a Cristo.\n\nImagina el tabernáculo. Cada pieza habla. El Dios que diseñó esto diseñó también tu salvación."},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Qué objeto del tabernáculo te habla más hoy? ¿Qué te dice de Cristo?"}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Los sacrificios diarios: la culpa transferida",
+   "segments": [
+    {"kind": "bible", "id": "lv4", "title": "Levítico 4:27-31", "reference": "Levítico 4:27-31"},
+    {"kind": "devotional", "id": "dev3", "title": "El cordero en tu lugar", "body": "Todos los días había sacrificios en el tabernáculo. Cuando alguien pecaba, había un ritual específico:\n\n1. **El pecador traía un animal sin defecto** (cordero, cabrito, becerro, según la falta y sus recursos).\n2. **Ponía las manos sobre la cabeza del animal**: una confesión simbólica de sus pecados.\n3. **Degollaba el animal con sus propias manos.**\n4. **El sacerdote recogía la sangre** y la aplicaba en el altar.\n5. **La carne se quemaba o la comían los sacerdotes**, según el caso.\n\n> «Pondrá su mano sobre la cabeza de la expiación… así hará el sacerdote expiación por él, y será perdonado.» (Lv 4:29, 31)\n\nEl significado es estremecedor: **la culpa pasa del pecador al inocente**. El animal muere en lugar de quien pecó. Una vida por otra. Sangre por sangre.\n\nTodo esto señalaba directamente a Cristo:\n\n> «{{RV:Jn 1:29}}» (Jn 1:29)\n\n> «{{RV:Is 53:5}}» (Is 53:5)\n\nTodos los sacrificios del Antiguo Testamento (miles de ellos a lo largo de los siglos) fueron sombras de **un solo sacrificio**: Cristo en la cruz.\n\nLa terrible belleza del sistema del santuario es que nos hace ver, de forma visceral, **el costo del pecado**. Que Dios exija una muerte para cubrir el pecado no es un detalle decorativo. Es la realidad. El pecado mata: o al pecador, o a un sustituto.\n\nCristo eligió ser el sustituto.\n\nLa próxima vez que peques, no lo tomes a la ligera. Recuerda: el Cordero murió por cada uno de tus pecados."},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "¿Cómo cambia la forma en que recibes el perdón de Cristo entender el costo de los sacrificios?"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "El Día de la Expiación: el gran día",
+   "segments": [
+    {"kind": "bible", "id": "lv16", "title": "Levítico 16:29-34", "reference": "Levítico 16:29-34"},
+    {"kind": "devotional", "id": "dev4", "title": "Yom Kipur: la purificación del santuario", "body": "Una vez al año, Israel lo detenía todo. Era el día más solemne del calendario: **Yom Kipur**, el **Día de la Expiación**.\n\n> «{{RV:Lv 23:27}}» (Lv 23:27)\n\nEse día, el sumo sacerdote hacía algo que solo hacía una vez al año: entraba en el **Lugar Santísimo**, detrás del velo, con la sangre del sacrificio. Allí rociaba la sangre sobre el propiciatorio, el lugar donde Dios se encontraba con el hombre.\n\nLa ceremonia tenía dos machos cabríos:\n\n- **El macho cabrío de Jehová**: era sacrificado. Su sangre hacía expiación por el pueblo y por el santuario.\n- **El macho cabrío de Azazel** (o «chivo expiatorio»): vivo. Sobre su cabeza el sumo sacerdote confesaba todos los pecados de Israel, y después era enviado al desierto, llevándose los pecados lejos.\n\nDurante el día, el pueblo **afligía su alma**: ayunaba, oraba, examinaba su conciencia. Era un día de juicio: los pecados por fin eran *quitados* del santuario.\n\n> «{{RV:Lv 16:30}}» (Lv 16:30)\n\nEra el día en que el santuario **quedaba limpio** de los pecados acumulados durante el año: pecados que habían sido *perdonados* a lo largo del año (en los sacrificios diarios), pero que ahora eran *quitados*.\n\nEsta distinción importa:\n\n- **El perdón** ocurre en el momento del sacrificio (diario).\n- **La eliminación de los pecados** ocurre en el Día de la Expiación (anual).\n\nLos adventistas entienden que el Yom Kipur era figura de un gran Día de la Expiación final, que comenzó en 1844 en el cielo, cuando Cristo entró en el Lugar Santísimo del santuario celestial para realizar el **juicio investigador** antes de su regreso. Lo veremos en los próximos días."},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "¿Cómo cambia tu visión del plan de salvación la idea de la «eliminación final de los pecados» (y no solo el perdón)?"}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Cristo, el cumplimiento de las figuras",
+   "segments": [
+    {"kind": "bible", "id": "hb9", "title": "Hebreos 9:11-14", "reference": "Hebreos 9:11-14"},
+    {"kind": "devotional", "id": "dev5", "title": "«Entró una sola vez en el santuario, habiendo obtenido eterna redención»", "body": "El libro de Hebreos es la **guía teológica** del santuario. Muestra cómo Cristo **cumplió** todo el sistema de figuras.\n\n> «{{RV:He 9:11-12}}» (He 9:11-12)\n\nLa cruz fue el **cumplimiento perfecto** de los sacrificios diarios:\n\n- El cordero sin defecto → Cristo, sin mancha.\n- La sangre derramada → la sangre de Cristo en la cruz.\n- El sacerdote que hace expiación → Cristo, que es a la vez sacerdote y víctima.\n\nPablo escribe a los corintios:\n\n> «{{RV:1 Co 6:20}}» (1 Co 6:20)\n\nY el velo del templo, en el momento exacto de la muerte de Cristo, **se rasgó de arriba abajo** (Mt 27:51). Con ese gesto, Dios anunció: **el sistema de figuras terminó**. Llegó la realidad.\n\nDespués de la cruz, el cristiano **no necesita sacrificar animales**. No necesita llevar incienso a un sacerdote. No necesita repetir rituales anuales. **Cristo lo cumplió todo.**\n\n> «{{RV:He 10:12}}» (He 10:12)\n\nPero la obra de Cristo no terminó en la cruz. La cruz fue **una parte**: el sacrificio. Hay una **segunda parte**: la **intercesión**. Como Sumo Sacerdote, Cristo actúa ahora **en el cielo**, en el santuario celestial, aplicando los méritos de su sacrificio a cada creyente, cada día.\n\nDe eso hablaremos mañana: el santuario celestial, donde Cristo ministra ahora."},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "Si Cristo es a la vez el sacrificio y el sacerdote, ¿qué necesitas dejar de «sacrificar» para recibir lo que él ya completó?"}
+   ]
+  },
+  {
+   "day": 6,
+   "title": "El santuario celestial: donde Cristo está ahora",
+   "segments": [
+    {"kind": "bible", "id": "hb81", "title": "Hebreos 8:1-5", "reference": "Hebreos 8:1-5"},
+    {"kind": "devotional", "id": "dev6", "title": "«Ministro del santuario, y de aquel verdadero tabernáculo»", "body": "Hebreos es explícito:\n\n> «{{RV:He 8:1-2}}» (He 8:1-2)\n\nHay un **santuario en el cielo**. Real, no simbólico. Cristo está allí ahora, no como figura literaria, sino como **Sumo Sacerdote en acción**.\n\nEl Apocalipsis nos deja vislumbrarlo:\n\n- **El candelero**: *«siete candeleros de oro»* (Ap 1:12-13).\n- **El altar del incienso**: *«{{RV:Ap 8:3}}»* (Ap 8:3).\n- **El arca del pacto**: *«el templo de Dios fué abierto en el cielo, y el arca de su testamento fué vista en su templo»* (Ap 11:19).\n\nEl santuario celestial tiene las mismas divisiones que el terrenal: el **Lugar Santo** (donde Cristo ministra su sangre aplicando el perdón a los fieles) y el **Lugar Santísimo** (donde entra, en el tiempo señalado, para el juicio final).\n\nAhora bien, **¿qué hace Cristo allí?**\n\n1. **Intercede por nosotros.** *«Viviendo siempre para interceder por ellos»* (He 7:25).\n2. **Aplica su sangre.** En cada confesión, el Sumo Sacerdote aplica al pecador la sangre derramada en la cruz.\n3. **Sostiene a la iglesia.** Mantiene a los fieles en la gracia.\n4. **Prepara el juicio final.** En el tiempo señalado entra en el Lugar Santísimo para el Día de la Expiación cósmico, que comenzó en 1844 según la interpretación adventista de Daniel 8:14. Eso, mañana.\n\nUna verdad preciosa: cuando oramos hoy, Cristo **está recibiendo ahora mismo** nuestra oración en el cielo. No es una función histórica. Es presente, continua, activa.\n\n> «{{RV:He 9:24}}» (He 9:24)"},
+    {"kind": "reflection", "id": "r6", "title": "Reflexiona", "prompt": "¿Cómo cambia tu oración de esta mañana saber que Cristo intercede por ti ahora mismo?"}
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Los 2300 días: la profecía de Daniel 8:14",
+   "segments": [
+    {"kind": "bible", "id": "dn8", "title": "Daniel 8:13-14", "reference": "Daniel 8:13-14"},
+    {"kind": "devotional", "id": "dev7", "title": "«Hasta dos mil y trescientos días de tarde y mañana»", "body": "Daniel, el profeta del exilio en Babilonia, tuvo una visión en la que un santo pregunta:\n\n> «¿Hasta cuándo durará la visión…?»\n\nY la respuesta:\n\n> **«Hasta dos mil y trescientos días de tarde y mañana; y el santuario será purificado.»** (Dn 8:13-14)\n\nEsta es una de las profecías más importantes de la Biblia y uno de los **fundamentos** del movimiento adventista. Tres principios para entenderla:\n\n**1. Un día profético = un año literal.**\n\nDios establece este principio:\n\n> «Un año por cada día.» (Nm 14:34)\n\n> «Día por año, día por año te lo he dado.» (Ez 4:6)\n\nAsí, 2300 días proféticos = 2300 años literales.\n\n**2. El punto de partida.**\n\nDaniel 9:25 da el punto de partida de una profecía relacionada (las 70 semanas, que forman parte del mismo período): *«desde la salida de la palabra para restaurar y edificar á Jerusalem…»*.\n\nHistóricamente, esa orden (de Artajerjes) se emitió en el **457 a.C.** (Esdras 7:7-26).\n\n**3. El cálculo.**\n\n457 a.C. + 2300 años = **1844 d.C.** (ajustado porque no hay año cero entre a.C. y d.C.).\n\n> **«Y el santuario será purificado.»**\n\nEn 1844 comienza **en el cielo** el Día de la Expiación antitípico: el juicio investigador. Cristo entra en el Lugar Santísimo del santuario celestial para iniciar la purificación final de los registros.\n\nEste cálculo lo hicieron estudiantes de la Biblia **antes** de 1844 (como Guillermo Miller, en Estados Unidos). Esperaban algo visible en 1844: el regreso de Cristo. Quedaron chasqueados (se trataba de la «purificación del santuario», no de la segunda venida).\n\nDespués, estudiando con más cuidado, descubrieron el error: no se trataba del santuario terrenal sino del celestial, y la purificación no era la segunda venida, sino el **comienzo del juicio** que la precede.\n\nEse descubrimiento fue la base de lo que llegaría a ser la Iglesia Adventista del Séptimo Día. Mañana: qué es este juicio investigador."},
+    {"kind": "reflection", "id": "r7", "title": "Reflexiona", "prompt": "¿Cómo te inspira confianza hoy un Dios ordenado, que cumple sus profecías con precisión matemática?"}
+   ]
+  },
+  {
+   "day": 8,
+   "title": "El juicio investigador",
+   "segments": [
+    {"kind": "bible", "id": "dn7", "title": "Daniel 7:9-14", "reference": "Daniel 7:9-14"},
+    {"kind": "devotional", "id": "dev8", "title": "«El Juez se sentó, y los libros se abrieron»", "body": "Daniel tuvo una visión cósmica:\n\n> «{{RV:Dn 7:9-10}}» (Dn 7:9-10)\n\nDespués, *«en las nubes del cielo como un hijo de hombre que venía, y llegó hasta el Anciano de grande edad»* (7:13). Cristo **se acerca** al Padre en el cielo para recibir un reino.\n\nEsta es la escena del **juicio investigador** (o juicio previo al advenimiento). No es el juicio ejecutivo final (ese viene después del milenio, Ap 20). Es un juicio que ocurre **antes** del regreso de Cristo, en el que:\n\n1. **Se abren los libros.** El «libro de la vida» (Fil 4:3; Ap 3:5) y los libros de las obras (Ap 20:12).\n2. **Se examina a cada persona que profesó fe.** Sus registros, sus decisiones, si el arrepentimiento fue real, si permaneció hasta el fin.\n3. **Cristo es nuestro Abogado.** *«{{RV:1 Jn 2:1}}»* (1 Jn 2:1).\n4. **El juicio es a favor de los santos.** *«Vino el Anciano de grande edad, y se dió el juicio á los santos del Altísimo»* (Dn 7:22).\n\nEste proceso comenzó en **1844**. Cristo, que durante dieciocho siglos había ministrado en el Lugar Santo del santuario celestial (aplicando su sangre a cada pecador que se acercaba), entró en el Lugar Santísimo para iniciar la **fase final** de la obra de salvación.\n\nPara el creyente fiel, este juicio es una **buena noticia**:\n\n> «Ahora pues, ninguna condenación hay para los que están en Cristo Jesús.» (Ro 8:1)\n\nCristo es mi Abogado. El Padre es el Juez. Para quien está en Cristo, el veredicto es: **justo**.\n\nPero también es un llamado a velar. Mientras Cristo ministra en el Lugar Santísimo, **estamos viviendo el Día de la Expiación antitípico**. El pueblo de Dios *«aflige su alma»*: vive el evangelio con seriedad, confiesa sus pecados, rinde su corazón.\n\nEl juicio no es para tenerle miedo: es para tomarlo en serio."},
+    {"kind": "reflection", "id": "r8", "title": "Reflexiona", "prompt": "Si tu nombre pasara hoy por el juicio, ¿qué cambiarías ahora en tu vida?"}
+   ]
+  },
+  {
+   "day": 9,
+   "title": "El fin del juicio: la consumación",
+   "segments": [
+    {"kind": "bible", "id": "ap22", "title": "Apocalipsis 22:10-17", "reference": "Apocalipsis 22:10-17"},
+    {"kind": "devotional", "id": "dev9", "title": "«Hecho es»", "body": "El juicio investigador, una vez iniciado en 1844, no es interminable. Llegará el día en que se examine el último nombre y se pronuncie el último veredicto.\n\nLa señal de esa consumación está en el Apocalipsis:\n\n> «{{RV:Ap 22:11-12}}» (Ap 22:11-12)\n\nEsa declaración es el **cierre del tiempo de gracia**. Después de ella, el carácter de cada persona queda sellado. Cristo sale del santuario celestial y regresa **en gloria**.\n\nHay una secuencia ordenada:\n\n1. **Hoy**: tiempo de gracia. Cualquiera puede venir a Cristo.\n2. **Antes de la segunda venida**: termina el juicio investigador.\n3. **La segunda venida**: Cristo regresa, visible y gloriosamente.\n4. **El milenio (1000 años)**: los salvos reinan con Cristo en el cielo (Ap 20).\n5. **El juicio ejecutivo final**: después del milenio; los impíos y Satanás reciben la sentencia.\n6. **Cielo nuevo y tierra nueva**: la creación restaurada, sin pecado, sin lágrimas.\n\nEl santuario celestial alcanza su función más gloriosa **después de todo eso**:\n\n> «{{RV:Ap 21:3}}» (Ap 21:3)\n\nVolvemos al principio: Dios, que siempre quiso vivir entre nosotros, cumple su deseo **para siempre**. El santuario no es el fin del plan. Es el **medio**. El fin es **él con nosotros**.\n\nEstos nueve días terminan con esta convicción: tenemos **un Abogado justo**. Cristo está ahora junto al trono, intercediendo por nosotros. El veredicto está asegurado **si permanecemos en él**.\n\n> «{{RV:Ro 8:34}}» (Ro 8:34)\n\nQue este estudio termine en oración: *«Señor, soy tuyo. Mi pecado fue pagado. Cristo es mi Sumo Sacerdote. Guárdame en la fe hasta el día de tu regreso.»*\n\nAmén."},
+    {"kind": "reflection", "id": "r9", "title": "Reflexiona", "prompt": "Al cerrar estos nueve días, ¿qué aprendiste del santuario que quieres conservar?"},
+    {"kind": "memory", "id": "m9", "title": "Versículo final", "reference": "Hebreos 7:25", "text": "{{RV}}"}
+   ]
+  }
+ ]
+}

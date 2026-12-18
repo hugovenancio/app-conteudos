@@ -1,0 +1,198 @@
+{
+ "id": "sinais-tempos-es",
+ "title": "Señales de los tiempos",
+ "subtitle": "Siete días leyendo el reloj profético",
+ "description": "Guerras, apostasía, crisis moral, predicación a todas las naciones. Siete días leyendo Mateo 24, Lucas 21 y 2 Pedro 3 con el periódico en la mano: sin fijar fechas, pero sin cerrar los ojos.",
+ "author": "App Adventista",
+ "coverGradient": [
+  "#4A5E8C",
+  "#2E3D5E",
+  "#151E32"
+ ],
+ "accent": "#3F5382",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": [
+  "segunda-vinda",
+  "profecia"
+ ],
+ "badge": "recomendado",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Entre la complacencia y el fanatismo",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "mt243",
+     "title": "Mateo 24:3-8",
+     "reference": "Mateo 24:3-8"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev1",
+     "title": "«¿Qué señal habrá de tu venida?»",
+     "body": "Los discípulos tenían dos preguntas para Jesús, en el monte de los Olivos:\n\n> «Y sentándose él en el monte de las Olivas, se llegaron á él los discípulos aparte, diciendo: Dinos, ¿cuándo serán estas cosas, y qué señal habrá de tu venida, y del fin del mundo?» (Mt 24:3)\n\nJesús no las esquivó. Dio una **lista de señales** que recorre todo el capítulo. Mateo 24, Marcos 13 y Lucas 21 forman el **sermón profético**: el manual cristiano para leer los tiempos.\n\nLeer las señales exige equilibrio entre **dos extremos**:\n\n**Extremo 1: La complacencia.**\n> *«Mi señor se tarda en venir»* (Mt 24:48)\n\nQuien piensa que Cristo todavía no viene, vive como si nunca fuera a venir. Se duerme espiritualmente y se acomoda al mundo. Pedro advierte que en los últimos días *«vendrán burladores… diciendo: ¿Dónde está la promesa de su advenimiento?»* (2 P 3:3-4).\n\n**Extremo 2: El fanatismo.**\nFijar fechas, gritar que es mañana, sembrar pánico. Jesús es claro: *«Empero del día y hora nadie sabe, ni aun los ángeles de los cielos, sino mi Padre solo.»* (Mt 24:36). Todos los que intentaron fijar una fecha fracasaron, y avergonzaron la causa.\n\nLa posición bíblica está **en el medio**: una **vigilancia serena**. Leer las señales, preparar el corazón, mantener los ojos abiertos, pero sin histeria.\n\nJesús comparó el tiempo del fin con una mujer que va a dar a luz:\n\n> «Y todas estas cosas, principio de dolores.» (Mt 24:8)\n\nDolores de parto: cada vez más frecuentes e intensos, no aislados. Un solo acontecimiento no es una señal. Es el **conjunto**, en **aumento**, lo que señala.\n\nEn los próximos seis días vamos a mirar cada señal bíblica. No para asustarnos, sino para **prepararnos**.\n\nPorque la misma Biblia que advierte también promete: *«Y cuando estas cosas comenzaren á hacerse, mirad, y levantad vuestras cabezas, porque vuestra redención está cerca.»* (Lc 21:28)."
+    },
+    {
+     "kind": "reflection",
+     "id": "r1",
+     "title": "Reflexiona",
+     "prompt": "¿Te tienta más la complacencia o el fanatismo? ¿Cómo lo corriges?"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Guerras y rumores de guerras",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "mt246",
+     "title": "Mateo 24:6-7",
+     "reference": "Mateo 24:6-7"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev2",
+     "title": "Cuando el mundo arde",
+     "body": "Jesús comenzó la lista así:\n\n> «Y oiréis guerras, y rumores de guerras: mirad que no os turbéis; porque es menester que todo esto acontezca; mas aún no es el fin. Porque se levantará nación contra nación, y reino contra reino; y habrá pestilencias, y hambres, y terremotos por los lugares.» (Mt 24:6-7)\n\nGuerras siempre las hubo, pero **la escala moderna no tiene precedentes**. En el siglo XX hubo dos guerras **mundiales**, y en menos de cien años murieron más de cien millones de personas en conflictos armados.\n\nHoy:\n- La guerra entre Rusia y Ucrania, desde 2022.\n- La crisis entre Israel, Hamás y Gaza.\n- Tensiones entre China y Taiwán, y entre las dos Coreas.\n- Conflictos étnicos en varios países africanos.\n- Una amenaza nuclear real.\n\nLa señal no es solo la **existencia** de guerras. Es la **escala**, la **simultaneidad** y, sobre todo, los **rumores**: el miedo global y permanente a la próxima guerra. Nunca en la historia la humanidad estuvo tan conectada, tan tensa, tan preparada para la destrucción mutua.\n\nJesús nos pidió que **no nos turbemos**: *«mirad que no os turbéis; porque es menester que todo esto acontezca; mas aún no es el fin»* (Mt 24:6).\n\nTres lecciones prácticas:\n\n**1. No nos sorprende.** La Biblia nos lo advirtió. Leemos las noticias con ojos bíblicos.\n\n**2. No nos asusta.** Sabemos quién es soberano. *«Mi reino no es de este mundo»* (Jn 18:36).\n\n**3. No nos comprometemos con los sistemas.** El cristiano no pone ningún partido, ejército ni ideología por encima de Cristo. Por eso, históricamente, los adventistas han optado por el **servicio militar no combatiente**.\n\nLa guerra es el **símbolo del pecado** en su punto máximo: egoísmo, codicia y odio multiplicados por el poder del Estado. Cristo vuelve para **ponerle fin para siempre**.\n\n> «Y volverán sus espadas en rejas de arado, y sus lanzas en hoces: no alzará espada gente contra gente, ni se ensayarán más para la guerra.» (Is 2:4)\n\nEse es el futuro garantizado. Estas guerras son el presente doloroso. Entre los dos vivimos, oramos y testificamos."
+    },
+    {
+     "kind": "reflection",
+     "id": "r2",
+     "title": "Reflexiona",
+     "prompt": "Cuando ves noticias de guerra, ¿cuál es tu reacción dominante: miedo, indiferencia o vigilancia?"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Terremotos, pestes y la creación con dolores",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "lc21",
+     "title": "Lucas 21:10-11",
+     "reference": "Lucas 21:10-11"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev3",
+     "title": "«Todas las criaturas gimen»",
+     "body": "Lucas añade a la lista de Mateo:\n\n> «Y habrá grandes terremotos, y en varios lugares hambres y pestilencias: y habrá espantos y grandes señales del cielo.» (Lc 21:11)\n\nTerremotos siempre los hubo. Pero el **registro de los últimos cien años** muestra desastres de una escala impresionante:\n\n- El terremoto de Haití, en 2010 (más de 200 000 muertos).\n- El tsunami del océano Índico, en 2004 (unos 230 000 muertos).\n- El terremoto de Japón en 2011, y Fukushima.\n- Pandemias: SARS, ébola, H1N1, COVID-19 (millones de muertos).\n- Calentamiento global, incendios e inundaciones récord.\n\nPablo lo encuadra teológicamente:\n\n> «Porque sabemos que todas las criaturas gimen á una, y á una están de parto hasta ahora.» (Ro 8:22)\n\nLa creación **gime**. Está en dolor. Desde la caída de Génesis 3, todo el planeta está bajo la maldición, y la maldición se intensifica a medida que crece el pecado.\n\nLos ambientalistas tienen razón al alertar. Los cristianos tienen razón al señalar la causa más profunda: **no es solo el CO₂, es el pecado acumulado**.\n\nDos errores que debemos evitar:\n\n**1. No culpar a Dios por el sufrimiento.** Los desastres no son juicios específicos contra personas específicas. Cuando un terremoto mata a miles, es la **creación caída** que manifiesta su quebranto. Jesús dijo de unos galileos que murieron: *«No, os digo; antes si no os arrepintiereis, todos pereceréis igualmente.»* (Lc 13:3).\n\n**2. No minimizar la señal.** Los desastres que se acumulan **señalan** el fin. Cristo vendrá, y la creación será **restaurada** (Ro 8:21).\n\nTu respuesta práctica:\n- **Ora** por las víctimas de los desastres.\n- **Ayuda** donde puedas (donativos a ADRA, voluntariado).\n- **Cuida la creación** como parte de tu mayordomía (sin desperdicio, sin contaminación).\n- **No confíes** en un planeta estable: no va a durar en este estado.\n\n> «Mas el día del Señor vendrá como ladrón en la noche; en el cual los cielos pasarán con grande estruendo, y los elementos ardiendo serán deshechos, y la tierra y las obras que en ella están serán quemadas.» (2 P 3:10)"
+    },
+    {
+     "kind": "reflection",
+     "id": "r3",
+     "title": "Reflexiona",
+     "prompt": "Los desastres naturales, ¿fortalecen o debilitan tu fe? ¿Por qué?"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Decadencia moral: 2 Timoteo 3",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "2tm31",
+     "title": "2 Timoteo 3:1-5",
+     "reference": "2 Timoteo 3:1-5"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev4",
+     "title": "«Habrá hombres amadores de sí mismos»",
+     "body": "Pablo describió el **estado moral** de los últimos días con una precisión casi de retrato:\n\n> «Esto también sepas, que en los postreros días vendrán tiempos peligrosos: Que habrá hombres amadores de sí mismos, avaros, vanagloriosos, soberbios, detractores, desobedientes á los padres, ingratos, sin santidad, Sin afecto, desleales, calumniadores, destemplados, crueles, aborrecedores de lo bueno, Traidores, arrebatados, hinchados, amadores de los deleites más que de Dios; Teniendo apariencia de piedad, mas habiendo negado la eficacia de ella: y á éstos evita.» (2 Ti 3:1-5)\n\nLéelo despacio. Cuenta las características: son unos veinte rasgos. Y marca los que reconoces en el mundo actual.\n\n- **Amadores de sí mismos**: la cultura narcisista de las redes sociales, la selfie omnipresente.\n- **Sin afecto**: la ruptura de la familia, el desprecio por los padres.\n- **Intemperantes**: el dominio propio en caída, el hedonismo.\n- **Amadores de los deleites más que de Dios**: el entretenimiento como religión.\n- **Teniendo apariencia de piedad, mas negando la eficacia de ella**: un cristianismo cultural sin poder real.\n\nSi esto describe bien el siglo XXI, no es coincidencia. Pablo, inspirado por el Espíritu, lo escribió en el primer siglo para los últimos días.\n\nJesús también lo advirtió:\n\n> «Y por haberse multiplicado la maldad, la caridad de muchos se resfriará.» (Mt 24:12)\n\nEl **amor que se enfría** es quizá la señal más triste. Cuando el mundo se vuelve indiferente al dolor ajeno, cuando el prójimo es una molestia y no un hermano, cuando la dignidad humana se vacía, estamos en la víspera del fin.\n\nPero el cristiano **no se enferma junto con el mundo**. Pablo continúa: *«y á éstos evita»* (2 Ti 3:5). No somos llamados a adherirnos a la cultura degradada; somos llamados a ser **contracultura**.\n\n¿Cómo? Viviendo:\n- Un amor real, no fingido.\n- Una familia firme, no desechable.\n- Dominio propio, no impulso.\n- Dios por encima de los placeres.\n- Una piedad con eficacia: una fe que transforma la vida real.\n\nEn una cultura cada vez más pagana, el cristiano genuino empieza a **destacarse**. No por discutir con el mundo, sino por **vivir diferente**."
+    },
+    {
+     "kind": "reflection",
+     "id": "r4",
+     "title": "Reflexiona",
+     "prompt": "¿Cuáles de los rasgos de 2 Timoteo 3 ves crecer en ti mismo? ¿Qué vas a hacer?"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "El evangelio a todas las naciones",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "mt2414",
+     "title": "Mateo 24:14",
+     "reference": "Mateo 24:14"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev5",
+     "title": "«Y entonces vendrá el fin»",
+     "body": "En medio de señales sombrías, Jesús da una señal **luminosa**:\n\n> «Y será predicado este evangelio del reino en todo el mundo, por testimonio á todos los Gentiles; y entonces vendrá el fin.» (Mt 24:14)\n\nAntes del fin, una **misión global** tiene que completarse.\n\nCuando Jesús dijo esto, el mundo conocido era pequeño y la tecnología primitiva. La promesa parecía imposible.\n\nDos mil años después:\n\n- La Biblia, o parte de ella, está traducida a **más de 3600 idiomas**.\n- La radio cristiana llega a todos los rincones de la tierra.\n- Internet y los teléfonos inteligentes llevan el evangelio a quien nunca vio a un misionero.\n- Aplicaciones como esta enseñan la Palabra en muchos idiomas.\n\nLa Iglesia Adventista trabaja activamente por esta meta:\n\n- **Más de 22 millones** de miembros en más de 200 países.\n- ADRA lleva ayuda humanitaria a más de un centenar de países.\n- Hope Channel, Nuevo Tiempo y decenas de canales cristianos.\n- Iniciativas como *«Involucramiento Total de los Miembros»*, en la que cada miembro es evangelista.\n\n**Nunca en la historia** el evangelio estuvo tan cerca de llegar literalmente a toda nación, tribu, lengua y pueblo. Todavía faltan grupos no alcanzados, sí, pero hay **planes y recursos** para llegar a ellos.\n\n¿Qué significa esto para ti?\n\n**1. Ya no puedes decir «no conozco a ningún misionero».** Tú puedes ser uno. Hoy. Sin salir de tu calle.\n\n**2. Apoya las misiones.** Los diezmos sostienen el ministerio pastoral. Las ofrendas de la Escuela Sabática van directamente a las misiones. Tu contribución financia el evangelio.\n\n**3. Testifica donde estás.** Un vecino, un compañero, un familiar lejano todavía no conoce realmente a Cristo. Tú puedes presentárselo.\n\n**4. Ora por los misioneros.** Hay hermanos en campos difíciles: países cerrados, regiones remotas, aldeas lejanas. Tus oraciones cambian el campo de batalla.\n\nElena G. de White escribió que la gran obra del evangelio no ha de terminar con menor manifestación del poder de Dios que la que señaló su comienzo.\n\nEstamos cerca del final de esta misión. Sé parte de ella."
+    },
+    {
+     "kind": "reflection",
+     "id": "r5",
+     "title": "Reflexiona",
+     "prompt": "¿Cómo estás participando hoy en la misión global: orando, dando, testificando?"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Engaños y apostasía",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "mt2424",
+     "title": "Mateo 24:23-27 + 2 Tesalonicenses 2:9-12",
+     "reference": "Mateo 24:23-27"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev6",
+     "title": "«Engañarán, si es posible, aun a los escogidos»",
+     "body": "Jesús advirtió una y otra vez sobre el mayor peligro de los últimos días: el **engaño religioso**.\n\n> «Porque se levantarán falsos Cristos, y falsos profetas, y darán señales grandes y prodigios; de tal manera que engañarán, si es posible, aun á los escogidos.» (Mt 24:24)\n\nPablo añade:\n\n> «A aquel inicuo, cuyo advenimiento es según operación de Satanás, con grande potencia, y señales, y milagros mentirosos,» (2 Ts 2:9)\n\nEl engaño de los últimos días **no es tonto**. No es algo obvio y fácil de detectar. Es **religioso**, **espectacular**, **con señales y prodigios**. Para quien no tenga una base bíblica firme, parecerá genuino.\n\n¿Cuáles son los engaños específicos?\n\n**1. Falsos cristos.** Jesús dice: *«Entonces, si alguno os dijere: He aquí está el Cristo, ó allí, no creáis.»* (Mt 24:23). Hay movimientos que ya afirman haber encontrado a Cristo reencarnado. La prueba es una sola: la **segunda venida** es global, visible y audible (*«como el relámpago que sale del oriente y se muestra hasta el occidente, así será también la venida del Hijo del hombre»*, Mt 24:27). Cualquier «cristo» localizado es un fraude.\n\n**2. El espiritismo moderno.** Comunicación con los muertos, canalización, seudociencia espiritual, Nueva Era. Todo se basa en la mentira de Satanás en el Edén: *«No moriréis»* (Gn 3:4). La Biblia enseña claramente que los muertos **duermen**: *«los muertos nada saben»* (Ec 9:5; 1 Ts 4:13-18). Cuando «aparece» un familiar fallecido, **no es él**: es un engaño demoníaco.\n\n**3. La apostasía dentro de la iglesia cristiana.** *«Porque yo sé que después de mi partida entrarán en medio de vosotros lobos rapaces, que no perdonarán al ganado; Y de vosotros mismos se levantarán hombres que hablen cosas perversas, para llevar discípulos tras sí.»* (Hch 20:29-30). Muchas iglesias abandonaron la enseñanza bíblica: aceptan lo que la cultura acepta y niegan lo que la cultura niega. Un cristianismo diluido.\n\n**4. Una falsa unidad religiosa.** Movimientos que diluyen las verdades bíblicas en nombre de la paz, *«diciendo, Paz, paz; y no hay paz»* (Jer 6:14).\n\nLa inmunidad es **una sola**:\n\n> «¡A la ley y al testimonio! Si no dijeren conforme á esto, es porque no les ha amanecido.» (Is 8:20)\n\n**La Biblia es el filtro.** Todo pasa por ella: pastor, predicador, profeta, tradición, experiencia, emoción. Si no concuerda con la Palabra, recházalo.\n\nLa prueba de los de Berea: *«escudriñando cada día las Escrituras, si estas cosas eran así»* (Hch 17:11). Ningún evangelio se acepta por un *«yo lo digo»*. Solo por un *«escrito está»*.\n\nCuanto más cerca está el fin, **más Biblia necesitas**. Léela cada día. Estúdiala. Conócela. Es la única protección contra el engaño que ha de venir."
+    },
+    {
+     "kind": "reflection",
+     "id": "r6",
+     "title": "Reflexiona",
+     "prompt": "¿Cómo está tu lectura diaria de la Biblia? ¿Es suficiente para protegerte de engaños sutiles?"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Velar y orar",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "mt2442",
+     "title": "Mateo 24:42-44",
+     "reference": "Mateo 24:42-44"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev7",
+     "title": "«Velad, pues, porque no sabéis»",
+     "body": "Después de una larga lista de señales, Jesús da una instrucción breve:\n\n> **«Velad pues, porque no sabéis á qué hora ha de venir vuestro Señor.»** (Mt 24:42)\n\nLa palabra *velad* aparece una y otra vez en el sermón profético. No es neurosis. Es **alerta consciente**.\n\n¿Qué es velar?\n\n**1. Mantener el corazón en Cristo, no en el mundo.**\nNo vivir obsesionado con la próxima crisis política, la próxima tragedia, la próxima noticia. Estar anclado en lo **eterno**.\n\n**2. Vivir como si hoy fuera el último día.**\n- Perdonar ahora. No dejar resentimientos para mañana.\n- Reconciliarte ahora. Si tienes algo pendiente con alguien, resuélvelo.\n- Compartir a Cristo ahora. No esperar «el momento adecuado».\n\n**3. Vivir como si mañana hubiera cincuenta años más.**\n- Plantar árboles. Educar a los hijos. Invertir en las relaciones.\n- No usar el fin como excusa para la irresponsabilidad.\n\n**4. Mantener viva la oración.**\n*«Velad y orad»* (Mt 26:41). La oración es la lámpara de la vigilancia. Sin oración, te duermes.\n\n**5. Guardar el sábado con seriedad.**\nEl sábado semanal es un ensayo de la eternidad. Quien guarda el sábado se prepara cada semana para la venida.\n\nElena G. de White enseñó que quienes velan y esperan la venida de su Señor no están ociosos, sino trabajando activamente.\n\nLa **parábola de las diez vírgenes** (Mt 25:1-13) es la conclusión del sermón. Cinco prudentes tenían aceite en sus lámparas. Cinco insensatas no. Cuando vino el Esposo, solo entraron las cinco prudentes.\n\n- La **lámpara** es la Palabra (*«Lámpara es á mis pies tu palabra, y lumbrera á mi camino.»*, Sal 119:105).\n- El **aceite** es el Espíritu Santo, la piedad personal.\n- La **noche** es el tiempo actual.\n- El **sueño** es el riesgo al que todos sucumben.\n- El **clamor de medianoche** es el anuncio final.\n- La **puerta cerrada** es el fin del tiempo de gracia.\n\nNo basta con tener solo conocimiento doctrinal (la lámpara). Necesitas la **relación viva con Cristo** (el aceite). Y nadie puede prestarle la suya a otro.\n\nAl cerrar estos siete días:\n\n- **Lee la Biblia**: la lámpara.\n- **Vive en el Espíritu**: el aceite.\n- **Observa el mundo con ojos bíblicos**: no con miedo, sino con vigilancia.\n- **Testifica donde estás**: participa en la misión final.\n- **Espera con alegría**, no con miedo.\n\n> «Y cuando estas cosas comenzaren á hacerse, mirad, y levantad vuestras cabezas, porque vuestra redención está cerca.» (Lc 21:28)\n\nQue venga.\n\n**Maranata. Amén, sí, ven, Señor Jesús.**"
+    },
+    {
+     "kind": "reflection",
+     "id": "r7",
+     "title": "Reflexiona",
+     "prompt": "De las cinco prácticas de vigilancia, ¿cuál necesita empezar esta semana en tu vida?"
+    },
+    {
+     "kind": "memory",
+     "id": "m7",
+     "title": "Versículo final",
+     "reference": "Lucas 21:28",
+     "text": "Y cuando estas cosas comenzaren á hacerse, mirad, y levantad vuestras cabezas, porque vuestra redención está cerca."
+    }
+   ]
+  }
+ ]
+}

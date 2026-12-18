@@ -1,0 +1,198 @@
+{
+ "id": "saude-fe-es",
+ "title": "Salud y fe",
+ "subtitle": "El cuerpo como templo",
+ "description": "Siete días sobre el mensaje adventista de la salud. De la alimentación al descanso, del agua a la confianza: principios sencillos que Dios diseñó para nuestra vida.",
+ "author": "App Adventista",
+ "publisher": "Incluye ideas de El ministerio de curación (Elena G. de White)",
+ "coverGradient": [
+  "#4FB2A4",
+  "#2E9588",
+  "#1E6B5E"
+ ],
+ "accent": "#2E9588",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": [
+  "saude"
+ ],
+ "badge": "nova",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Templo del Espíritu Santo",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "1co6",
+     "title": "1 Corintios 6:19-20",
+     "reference": "1 Corintios 6:19-20"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev1",
+     "title": "El cuerpo en que Dios habita",
+     "body": "Hay una frase de Pablo que debería estar grabada en todas las cocinas, en todos los gimnasios, en cada decisión sobre la comida:\n\n> **«¿O ignoráis que vuestro cuerpo es templo del Espíritu Santo, el cual está en vosotros, el cual tenéis de Dios, y que no sois vuestros? Porque comprados sois por precio: glorificad pues á Dios en vuestro cuerpo y en vuestro espíritu, los cuales son de Dios.»** (1 Co 6:19-20)\n\nEl cuerpo no es una cáscara desechable a la espera de un espíritu eterno. El cuerpo es **templo**. Morada del Espíritu de Dios.\n\nEsta verdad tiene consecuencias enormes:\n\n- **Importa lo que comes**, porque alimentas el templo donde Dios habita.\n- **Importa lo que respiras**, porque ese templo es de Dios.\n- **Importa cómo descansas**, porque cuando el templo agotado falla, Dios se entristece.\n- **Importa lo que adoras**, porque el templo fue hecho para un solo Señor.\n\nEn el Antiguo Testamento, el tabernáculo se cuidaba con muchísimo detalle: los materiales, las medidas, los sacrificios, el aceite. Nada allí era trivial. Y hoy el tabernáculo cambió de dirección: pasó del desierto a nuestro interior.\n\nLos adventistas del séptimo día, a lo largo de los últimos 150 años, fueron impulsados a descubrir esto de forma práctica. Mucho antes de que la medicina moderna hablara de vida sana, ellos ya hablaban de alimentación sencilla, temperancia, ejercicio, agua, aire puro, sol, descanso semanal y confianza en Dios.\n\nNo es moralismo. Es amor aplicado a un cuerpo amado.\n\nElena G. de White enseñó que la verdadera salud del cuerpo y el vigor de la mente dependen, en gran parte, de los hábitos de vida.\n\nDe eso tratan estos siete días: vivir en el templo como quiere el Señor del templo."
+    },
+    {
+     "kind": "reflection",
+     "id": "r1",
+     "title": "Reflexiona",
+     "prompt": "Si trataras tu cuerpo como un templo donde Dios habita, ¿qué cambiarías hoy, algo pequeño pero real?"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Alimentación",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "gn1",
+     "title": "Génesis 1:29 + Daniel 1:8-15",
+     "reference": "Génesis 1:29"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev2",
+     "title": "Lo que el Creador diseñó para la mesa",
+     "body": "Lo primero que Dios le dijo al ser humano después de crearlo fue sobre la comida:\n\n> **«Y dijo Dios: He aquí que os he dado toda hierba que da simiente, que está sobre la haz de toda la tierra; y todo árbol en que hay fruto de árbol que da simiente, seros ha para comer.»** (Gn 1:29)\n\nLa dieta original del ser humano, antes del pecado, era sencilla y limpia: **frutas, cereales, legumbres, semillas, hortalizas**. Es la base de lo que hoy se llama una alimentación integral basada en plantas, que estudios científicos de todo el mundo confirman como una de las más saludables.\n\nDespués del diluvio, Dios permitió comer carne, pero separó claramente los animales limpios de los inmundos (Lv 11; Dt 14). Los adventistas del séptimo día, hasta hoy, evitan la carne de cerdo, los mariscos y las demás carnes que las Escrituras consideran inmundas.\n\nMuchos adventistas son vegetarianos. Algunos son veganos. No por obsesión, sino por amor:\n\n- Porque se acerca más al diseño original.\n- Porque es más compasivo.\n- Porque, en general, es más saludable.\n- Porque es más sostenible para el planeta que Dios nos dio para cuidar.\n\nDaniel, en el exilio en Babilonia, es el modelo:\n\n> «Daniel propuso en su corazón de no contaminarse en la ración de la comida del rey, ni en el vino de su beber.» (Dn 1:8)\n\nResultado: diez días solo con legumbres y agua. Y el texto dice que *«pareció el rostro de ellos mejor y más nutrido»* que el de los otros jóvenes, y que en toda sabiduría los halló el rey *«diez veces mejores»* que los magos del reino (Dn 1:15, 20).\n\nLa alimentación no salva. Pero una alimentación sana prepara la mente para oír mejor a Dios, el cuerpo para servir y la vida para durar. Elena G. de White insistía en que la alimentación influye de manera decisiva en la salud física, mental y moral."
+    },
+    {
+     "kind": "reflection",
+     "id": "r2",
+     "title": "Reflexiona",
+     "prompt": "¿Qué pequeño cambio en tu alimentación, durante 30 días, podrías ofrecer como un experimento de amor por el templo?"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Ejercicio",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "1tm4",
+     "title": "1 Timoteo 4:8",
+     "reference": "1 Timoteo 4:8"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev3",
+     "title": "Un cuerpo diseñado para moverse",
+     "body": "> «Porque el ejercicio corporal para poco es provechoso; mas la piedad para todo aprovecha, pues tiene promesa de esta vida presente, y de la venidera.» (1 Ti 4:8)\n\nPablo dice que el ejercicio corporal *para poco es provechoso*; pero fíjate: **para poco**, no *para nada*. El propio apóstol usa imágenes deportivas para describir la vida cristiana: *«he acabado la carrera»* (2 Ti 4:7), *«todo aquel que lucha, de todo se abstiene»* (1 Co 9:25).\n\nDios diseñó el cuerpo humano para **moverse**. Nuestros antepasados caminaban horas cada día: en el campo, al buscar agua, en el ritmo natural de la vida. Hoy, sentados frente a la computadora diez horas al día, pagamos en salud lo que ganamos en comodidad.\n\nElena G. de White, hace más de cien años, ya escribía (con palabras que la ciencia moderna ha confirmado) que la inactividad es una de las grandes causas de debilidad del cuerpo, y que el ejercicio moderado activa la circulación, fortalece los órganos y ayuda a la digestión.\n\nEl ejercicio no tiene que ser sofisticado. Los principios bíblicos de salud apuntan a cosas sencillas:\n\n- **Caminar.** La forma más natural de movimiento. Abraham caminaba. Jesús caminaba. Treinta minutos al día transforman el cuerpo y la mente.\n- **Trabajar con las manos.** Cultivar una huerta. Hacer pan. Reparar algo. El trabajo físico honesto trae equilibrio.\n- **El aire libre.** Siempre que sea posible, moverse afuera, no en un gimnasio cerrado. El sol, el viento y la naturaleza son parte de la curación.\n\nEl ejercicio no es solo para la salud física. Afecta la mente, el ánimo, el sueño, la capacidad de orar con concentración, la paciencia con los demás.\n\nPedirle a Dios que se mueva en tu corazón es bueno. Mover tu cuerpo para él también es una forma de oración."
+    },
+    {
+     "kind": "reflection",
+     "id": "r3",
+     "title": "Reflexiona",
+     "prompt": "¿Qué ejercicio sencillo y sostenible puedes incluir en tu semana, no como castigo, sino como gratitud?"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Agua y aire",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "jo7",
+     "title": "Juan 7:37-38",
+     "reference": "Juan 7:37-38"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev4",
+     "title": "Los dos dones invisibles",
+     "body": "Hay dos dones que Dios le dio a la humanidad con tanta abundancia que los olvidamos: **el agua y el aire**.\n\nEl cuerpo humano es aproximadamente un 60 % agua. Necesita aire a cada instante. No podemos sobrevivir tres días sin agua, ni tres minutos sin oxígeno. Y aun así, tomamos cafeína, jugos y refrescos, cuando lo que el cuerpo pide es agua pura. Y pasamos la vida en ambientes cerrados, sin abrir las ventanas, cuando lo que los pulmones piden es aire fresco.\n\n### El agua\n\nJesús usó el agua como imagen de sí mismo:\n\n> «El que cree en mí, como dice la Escritura, ríos de agua viva correrán de su vientre.» (Jn 7:38)\n\nY a la samaritana, junto al pozo: *«El que bebiere del agua que yo le daré, para siempre no tendrá sed»* (Jn 4:14).\n\nBeber agua es un hábito espiritual. Por la mañana, al despertar, uno o dos vasos. A lo largo del día, de seis a ocho en total. No porque sea una fórmula mágica, sino porque es la forma en que el cuerpo se limpia, transporta y regula.\n\nLa hidroterapia (el uso del agua fría y caliente) fue uno de los pilares de los primeros sanatorios adventistas. El agua es sencilla, es gratuita, y sana.\n\n### El aire\n\nGénesis 2:7 dice que Dios *«alentó en su nariz soplo de vida»*. Respirar es recibir vida de Dios en cada inspiración.\n\nElena G. de White escribió que la salud depende en gran manera de una abundante provisión de aire fresco y puro.\n\nAbre la ventana. Sal de casa. Camina por el parque. Respira hondo, con atención.\n\nEs lo más sencillo del mundo, y una de las cosas más olvidadas."
+    },
+    {
+     "kind": "reflection",
+     "id": "r4",
+     "title": "Reflexiona",
+     "prompt": "¿Cuántos vasos de agua tomaste hoy? ¿Y cuántas veces abriste la ventana? Pequeños hábitos, grandes efectos."
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Temperancia",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "1co9",
+     "title": "1 Corintios 9:25-27",
+     "reference": "1 Corintios 9:25-27"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev5",
+     "title": "Abstenerse de lo malo, moderación en lo bueno",
+     "body": "> «Y todo aquel que lucha, de todo se abstiene: y ellos, á la verdad, para recibir una corona corruptible; mas nosotros, incorruptible.» (1 Co 9:25)\n\nTemperancia es una palabra poco usada hoy, pero esencial. Significa **dominio propio**. Y tiene dos caras:\n\n**1. Abstinencia total de lo que hace daño.** Históricamente, los adventistas del séptimo día se abstienen de:\n- **El alcohol.** La Biblia es clara: *«El vino es escarnecedor, la cerveza alborotadora; y cualquiera que por ello errare, no será sabio.»* (Pr 20:1). La ciencia moderna lo confirma: no hay una dosis segura de alcohol.\n- **El tabaco.** No hay ninguna razón saludable para meter humo en el templo.\n- **Las drogas recreativas.** Alteran la mente que fue hecha para tener comunión con Dios.\n- **El exceso de cafeína.** Tradicionalmente se recomienda también moderación con el café y los tés estimulantes.\n\n**2. Moderación en lo que hace bien.** Hasta lo bueno, en exceso, hace daño:\n- Comer demasiado, aunque sea comida sana, cansa el cuerpo.\n- Trabajar demasiado le roba tiempo al descanso.\n- Dormir demasiado crea pereza.\n- Socializar demasiado puede distraernos de la comunión con Dios.\n\nLa temperancia no es una lista de *noes*. Es la **libertad de quien domina**, en lugar de ser dominado. Pablo escribe: *«Todas las cosas me son lícitas, mas no todas convienen: todas las cosas me son lícitas, mas yo no me meteré debajo de potestad de nada.»* (1 Co 6:12).\n\nSer adventista no es ser rígido. Es ser **libre**. Libre de vicios, de dependencias, de todo lo que le roba el cuerpo al Señor.\n\nElena G. de White escribió en *El ministerio de curación* que, cuando el amor de Cristo llena el corazón, domina todos los apetitos y pasiones.\n\nLa templanza es fruto del Espíritu (Gá 5:23). Es una señal de que el Señor vive en el templo."
+    },
+    {
+     "kind": "reflection",
+     "id": "r5",
+     "title": "Reflexiona",
+     "prompt": "¿En qué estás siendo dominado, en lugar de dominar? ¿Qué significaría ganar hoy, en esa área, la corona incorruptible?"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Descanso",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "mc6",
+     "title": "Marcos 6:30-31",
+     "reference": "Marcos 6:30-31"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev6",
+     "title": "Sueño cada noche, sábado cada semana",
+     "body": "Jesús, después de un día intenso con las multitudes, miró a sus discípulos agotados y les dijo:\n\n> «Venid vosotros aparte al lugar desierto, y reposad un poco.» (Mr 6:31)\n\nÉl mismo descansaba. Él mismo dormía. Él mismo guardaba el sábado. Si Cristo, lleno de gracia y de poder, descansaba, ¿quiénes somos nosotros para pensar que podemos vivir sin parar?\n\nEl descanso tiene dos ritmos bíblicos:\n\n**1. El sueño diario.** *«Por demás os es el madrugar á levantaros, el veniros tarde á reposar, el comer pan de dolores: pues que á su amado dará Dios el sueño.»* (Sal 127:2). Dormir es un acto de fe: es declarar que Dios sigue sosteniendo el mundo mientras yo me rindo a la noche. De siete a nueve horas por noche, para la mayoría de los adultos, no es un lujo; es el diseño del Creador.\n\nTodos los excesos modernos (pantallas hasta tarde, cafeína al final del día, preocupaciones no entregadas) roban el sueño. Y el cuerpo lo paga. El cerebro lo paga. El ánimo lo paga. La fe lo paga.\n\n**2. El sábado semanal.** Ya lo vimos en otros estudios, pero aquí es el pilar de la salud. Dios prescribió **uno de cada siete días** para detenerse por completo. Los estudios lo confirman hoy: quienes descansan de verdad una vez por semana viven más años, con más salud y con menos agotamiento.\n\nLos adventistas tienen este regalo como parte de su identidad: desde la puesta del sol del viernes hasta la puesta del sol del sábado, detenerse. No hablar de finanzas. No responder correos del trabajo. No correr. **Respirar, adorar, estar.**\n\nElena G. de White aconsejaba que el sábado fuera el día más agradable de la semana para los niños y los jóvenes, y que los padres lo llenaran de actividades que lo hicieran feliz.\n\nSi vives cansado de forma crónica, lo primero que hay que revisar no es la agenda. Es el sábado. Descansa al ritmo que Dios diseñó, y muchas otras cosas empezarán a ordenarse solas."
+    },
+    {
+     "kind": "reflection",
+     "id": "r6",
+     "title": "Reflexiona",
+     "prompt": "¿Duermes lo que tu cuerpo necesita? ¿Y guardas el sábado como un día de verdadero descanso? ¿Qué hay que cambiar?"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Confianza en Dios",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "pv17",
+     "title": "Proverbios 17:22 + Filipenses 4:6-8",
+     "reference": "Filipenses 4:6-8"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev7",
+     "title": "Un corazón alegre: el remedio que no se vende en la farmacia",
+     "body": "> «El corazón alegre produce buena disposición: mas el espíritu triste seca los huesos.» (Pr 17:22)\n\nSalomón ya sabía, hace tres mil años, lo que la ciencia apenas ahora estudia: la mente influye profundamente en el cuerpo. El estrés crónico inflama. La ansiedad persistente debilita. El resentimiento guardado envenena. La soledad acumulada acorta la vida.\n\nPor eso el mensaje adventista de la salud termina con el más importante de todos los principios, y el único que ningún plan secular puede ofrecer: **la confianza en Dios**.\n\nPablo, preso en Roma, escribe una carta que respira paz:\n\n> «Por nada estéis afanosos; sino sean notorias vuestras peticiones delante de Dios en toda oración y ruego, con hacimiento de gracias. Y **la paz de Dios, que sobrepuja todo entendimiento, guardará vuestros corazones y vuestros entendimientos en Cristo Jesús**.» (Fil 4:6-7)\n\nNo dice *«dejen de sentir preocupación»*. Da un camino: **convertir la preocupación en oración**. Llevar lo que pesa a Aquel que puede cargarlo.\n\nElena G. de White escribió que nada favorece tanto la salud del cuerpo y del alma como un espíritu de gratitud y alabanza.\n\nEsto no ignora el dolor. Ella misma perdió hijos, sufrió enfermedades y enfrentó ataques. Pero aprendió que **la gratitud es una elección**, no una reacción.\n\nTodos los principios de estos siete días (alimentación, ejercicio, agua, aire, temperancia, descanso) solo alcanzan su pleno potencial cuando los corona la confianza. El templo más sano del mundo, sin la presencia de Dios, sigue vacío.\n\nY lo contrario también es cierto: alguien con un sufrimiento crónico, si tiene la paz de Dios en el corazón, tiene una salud que el mundo no puede medir.\n\n> **«Torre fuerte es el nombre de Jehová: á él correrá el justo, y será levantado.»** (Pr 18:10)\n\nQue esa sea la torre de tu salud."
+    },
+    {
+     "kind": "reflection",
+     "id": "r7",
+     "title": "Reflexiona",
+     "prompt": "¿Cuál de estos principios (alimentación, ejercicio, agua, aire, temperancia, descanso, confianza) te llevas a casa como primer paso?"
+    },
+    {
+     "kind": "memory",
+     "id": "m7",
+     "title": "Versículo final",
+     "reference": "3 Juan 1:2",
+     "text": "Amado, yo deseo que tú seas prosperado en todas cosas, y que tengas salud, así como tu alma está en prosperidad."
+    }
+   ]
+  }
+ ]
+}
