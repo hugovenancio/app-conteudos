@@ -1,6 +1,7 @@
 # Conteúdos da app Adventista
 
-Daqui a app vai buscar devocionais, planos, estudos e livros novos, sem
+Daqui a app vai buscar conteúdos novos (devocionais, planos, estudos,
+livros e histórias do Espaço Kids), sem
 precisar de uma versão nova nas lojas. Quem usa a app nunca vê este
 repositório: os conteúdos aparecem nas prateleiras como os outros.
 
@@ -9,7 +10,7 @@ repositório: os conteúdos aparecem nas prateleiras como os outros.
 - `manifest.json` é a lista do que existe. A app lê-a ao abrir (no máximo
   de 30 em 30 minutos) e guarda-a para funcionar sem internet.
 - Cada conteúdo é um ficheiro JSON numa pasta (`devocionais/`, `planos/`,
-  `estudos/`, `livros/`, `biblias/`), um por língua. A app descarrega-o quando a pessoa
+  `estudos/`, `livros/`, `biblias/`, `kids/`), um por língua. A app descarrega-o quando a pessoa
   o abre pela primeira vez e guarda-o para ler sem rede.
 - As capas ficam em `capas/`.
 
@@ -39,7 +40,7 @@ para ele e sobe-se `version`. Assim nenhum telemóvel fica com texto antigo.
 | Campo | Para que serve |
 |---|---|
 | `id` | Nome único, só minúsculas, números e hífenes. Nunca muda. |
-| `kind` | `devotional`, `premium-devotional`, `plan`, `study`, `book` ou `bible` (tradução da Bíblia). |
+| `kind` | `devotional`, `premium-devotional`, `plan`, `study`, `book`, `bible` (tradução da Bíblia) ou `kids` (Espaço Kids). |
 | `tier` | `free` ou `plus` (só para assinantes do Adventista+). |
 | `files` | Ficheiro por língua (`pt`, `en`, `es`). Só aparece nas línguas que tiver. |
 | `title`, `subtitle`, `description` | Textos da capa, por língua. |
@@ -68,10 +69,11 @@ de cada tipo vai em `extra`.
 | `plan` | `{ "days": [ { "day", "passages": [ { "bookIndex", "chapterStart", "chapterEnd"? } ] } ] }` — `bookIndex` de 0 (Génesis) a 65 (Apocalipse). `subtitle` é a frase do cartão. | — |
 | `study` | Igual aos estudos da app: `{ "id", "title", "description", "coverGradient", "accent", "onAccent", "duration", "categories", "language", "days": [ { "day", "title"?, "segments": [ … ] } ] }` | `accent`, `onAccent`, `coverGradient`, `duration`, `categories`, `publisher` |
 | `book` | `{ "id", "title", "author", "abbrev", "year", "chapters": [ { "number", "title", "paragraphs": [ "…" ] } ] }` | `theme` (`cristo`, `conflito`, `familia`, `saude`, `profecia`, `testemunhos`), `accent`, `onAccent`, `credit`, `year`, `abbrev` |
+| `kids` | Um descritor: BD `{ "pages": [ … ] }`, áudio `{ "audio", "background"? }` ou desenho `{ "variants": [ … ] }`. Ver [`kids/README.md`](kids/README.md). | `medium` (obrigatório: `comic`, `audio`, `painting`), `category`, `ageBand`, `durationMinutes`, `hero`, `emoji`, `levels` |
 | `bible` | Um índice: `{ "id", "name", "abbrev", "lang", "credit", "year"?, "books": { "0": "biblias/x/0-v1.json", … "65": … } }`. Cada livro: `{ "1": ["versículo 1", "versículo 2", …], "2": […] }`. | `abbrev`, `style` (`literal`, `dynamic`, `paraphrase`), `year` |
 
 `tier: "plus"` fecha o conteúdo para quem não é assinante (devocionais,
-planos e Adventista+). Em livros e estudos ainda não há cadeado na app.
+planos, Adventista+ e Espaço Kids). Em livros e estudos ainda não há cadeado na app.
 
 Uma Bíblia aparece no seletor de traduções nas línguas em que tem ficheiro.
 Em espanhol, a primeira Bíblia em espanhol passa a ser a tradução de quem
@@ -81,6 +83,14 @@ para ler sem rede.
 Em espanhol, as prateleiras mostram só o que tem ficheiro em espanhol (os
 conteúdos da app, que estão em português, ficam só em «A ler» para quem já
 os começou). Em português e inglês fica tudo como está.
+
+## Espaço Kids
+
+BD, histórias em áudio e desenhos «Pinta a Bíblia» para o Espaço Kids:
+como se organizam, o que vai na entrada da lista, como gerar a grelha de
+um desenho e os tamanhos recomendados para imagens e áudio estão em
+[`kids/README.md`](kids/README.md). Só aparecem nas versões da app que já
+conhecem o tipo `kids`; as anteriores ignoram estas entradas.
 
 ## Publicar
 
