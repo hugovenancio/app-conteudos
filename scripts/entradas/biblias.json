@@ -4,10 +4,71 @@
     "kind": "bible",
     "tier": "free",
     "version": 1,
+    "order": 1,
     "files": { "es": "biblias/rv1909/es-v1.json" },
     "title": { "es": "Reina-Valera 1909", "pt": "Reina-Valera 1909" },
     "subtitle": { "es": "RV1909 · Dominio público" },
     "description": { "es": "La revisión de 1909 de la Biblia de Casiodoro de Reina y Cipriano de Valera. Texto de dominio público, preparado a partir de eBible.org." },
-    "extra": { "abbrev": "RV1909", "lang": "es", "credit": "Dominio público" }
+    "extra": { "abbrev": "RV1909", "lang": "es", "credit": "Dominio público", "style": "literal", "year": 1909 }
+  },
+  {
+    "id": "bes",
+    "kind": "bible",
+    "tier": "free",
+    "version": 1,
+    "order": 2,
+    "files": { "es": "biblias/bes/es-v1.json" },
+    "title": { "es": "La Biblia en Español Sencillo" },
+    "subtitle": { "es": "BES · Dominio público" },
+    "description": { "es": "Una traducción en español sencillo y actual, fácil de leer. Texto de dominio público, preparado a partir de eBible.org." },
+    "extra": { "abbrev": "BES", "lang": "es", "credit": "Dominio público", "style": "dynamic" }
+  },
+  {
+    "id": "onbv",
+    "kind": "bible",
+    "tier": "free",
+    "version": 1,
+    "order": 3,
+    "files": { "es": "biblias/onbv/es-v1.json" },
+    "title": { "es": "Nueva Biblia Viva" },
+    "subtitle": { "es": "NBV · CC BY-SA 4.0" },
+    "description": { "es": "Paráfrasis en lenguaje actual. Biblica® Open Nueva Biblia Viva, © 2006, 2008 Biblica, Inc., con licencia CC BY-SA 4.0. Original gratuito en biblica.com y open.bible; preparado a partir de eBible.org." },
+    "extra": { "abbrev": "NBV", "lang": "es", "credit": "Biblica® Open Nueva Biblia Viva · © 2006, 2008 Biblica, Inc. · CC BY-SA 4.0", "style": "paraphrase", "year": 2008 }
+  },
+  {
+    "id": "pdt",
+    "kind": "bible",
+    "tier": "free",
+    "version": 1,
+    "order": 4,
+    "files": { "es": "biblias/pdt/es-v1.json" },
+    "title": { "es": "Palabra de Dios para ti" },
+    "subtitle": { "es": "PDT · CC BY 4.0" },
+    "description": { "es": "Traducción latinoamericana cercana a los textos originales. © 2020 Asociación Bíblica Latinoamericana, con licencia CC BY 4.0; preparado a partir de eBible.org." },
+    "extra": { "abbrev": "PDT", "lang": "es", "credit": "© 2020 Asociación Bíblica Latinoamericana · CC BY 4.0", "style": "literal", "year": 2020 }
+  },
+  {
+    "id": "vbl",
+    "kind": "bible",
+    "tier": "free",
+    "version": 1,
+    "order": 5,
+    "files": { "es": "biblias/vbl/es-v1.json" },
+    "title": { "es": "Versión Biblia Libre" },
+    "subtitle": { "es": "VBL · CC BY-SA 4.0" },
+    "description": { "es": "Traducción libre en español actual. © 2025 Jonathan Gallagher, con licencia CC BY-SA 4.0; preparado a partir de eBible.org." },
+    "extra": { "abbrev": "VBL", "lang": "es", "credit": "Versión Biblia Libre · © 2025 Jonathan Gallagher · CC BY-SA 4.0", "style": "dynamic", "year": 2025 }
+  },
+  {
+    "id": "bll",
+    "kind": "bible",
+    "tier": "free",
+    "version": 1,
+    "order": 6,
+    "files": { "es": "biblias/bll/es-v1.json" },
+    "title": { "es": "Santa Biblia libre Latinoamericana" },
+    "subtitle": { "es": "BLL · Dominio público" },
+    "description": { "es": "Traducción latinoamericana moderna. Texto de dominio público, preparado a partir de eBible.org." },
+    "extra": { "abbrev": "BLL", "lang": "es", "credit": "Dominio público", "style": "literal" }
   }
 ]
