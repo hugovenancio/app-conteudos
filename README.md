@@ -9,7 +9,7 @@ repositório: os conteúdos aparecem nas prateleiras como os outros.
 - `manifest.json` é a lista do que existe. A app lê-a ao abrir (no máximo
   de 30 em 30 minutos) e guarda-a para funcionar sem internet.
 - Cada conteúdo é um ficheiro JSON numa pasta (`devocionais/`, `planos/`,
-  `estudos/`, `livros/`), um por língua. A app descarrega-o quando a pessoa
+  `estudos/`, `livros/`, `biblias/`), um por língua. A app descarrega-o quando a pessoa
   o abre pela primeira vez e guarda-o para ler sem rede.
 - As capas ficam em `capas/`.
 
@@ -39,7 +39,7 @@ para ele e sobe-se `version`. Assim nenhum telemóvel fica com texto antigo.
 | Campo | Para que serve |
 |---|---|
 | `id` | Nome único, só minúsculas, números e hífenes. Nunca muda. |
-| `kind` | `devotional`, `premium-devotional`, `plan`, `study` ou `book`. |
+| `kind` | `devotional`, `premium-devotional`, `plan`, `study`, `book` ou `bible` (tradução da Bíblia). |
 | `tier` | `free` ou `plus` (só para assinantes do Adventista+). |
 | `files` | Ficheiro por língua (`pt`, `en`, `es`). Só aparece nas línguas que tiver. |
 | `title`, `subtitle`, `description` | Textos da capa, por língua. |
@@ -53,6 +53,34 @@ para ele e sobe-se `version`. Assim nenhum telemóvel fica com texto antigo.
 `hideBundled` (no topo da lista) retira das prateleiras conteúdos que vêm
 dentro da app, pelo seu `id` (ex.: `"caminho-a-cristo"`). Quem já os estava
 a ler continua a vê-los em «A ler».
+
+## O que vai em cada ficheiro
+
+Cada ficheiro tem a mesma forma dos conteúdos que já vêm dentro da app, por
+isso os mesmos leitores os mostram. Os textos da capa (`title`, `subtitle`,
+`description`, `author`, `cover`) vêm da entrada da lista; o que é próprio
+de cada tipo vai em `extra`.
+
+| `kind` | Ficheiro de `files.<língua>` | `extra` (opcional) |
+|---|---|---|
+| `devotional` | `{ "id", "title", "abbrev", "year", "readings": { "MM-DD": { "title", "verse": { "text", "reference" }, "body" } } }` — `body` com parágrafos separados por linha em branco. | `credit`, `year`, `abbrev`, `accent`, `onAccent` |
+| `premium-devotional` | `{ "heroEyebrow", "chapterUnitLabel", "chapterUnitLabelInline", "dayUnitLabel", "dayUnitLabelInline", "daysPerChapter", "totalDays", "readings": [ { "day", "chapter", "chapterTitle", "title", "verse": { "text", "reference" }, "sections": [ { "heading"?, "body", "variant"?: "prose" \| "reflection" \| "prayer" } ] } ] }` | `fallbackBg` |
+| `plan` | `{ "days": [ { "day", "passages": [ { "bookIndex", "chapterStart", "chapterEnd"? } ] } ] }` — `bookIndex` de 0 (Génesis) a 65 (Apocalipse). `subtitle` é a frase do cartão. | — |
+| `study` | Igual aos estudos da app: `{ "id", "title", "description", "coverGradient", "accent", "onAccent", "duration", "categories", "language", "days": [ { "day", "title"?, "segments": [ … ] } ] }` | `accent`, `onAccent`, `coverGradient`, `duration`, `categories`, `publisher` |
+| `book` | `{ "id", "title", "author", "abbrev", "year", "chapters": [ { "number", "title", "paragraphs": [ "…" ] } ] }` | `theme` (`cristo`, `conflito`, `familia`, `saude`, `profecia`, `testemunhos`), `accent`, `onAccent`, `credit`, `year`, `abbrev` |
+| `bible` | Um índice: `{ "id", "name", "abbrev", "lang", "credit", "year"?, "books": { "0": "biblias/x/0-v1.json", … "65": … } }`. Cada livro: `{ "1": ["versículo 1", "versículo 2", …], "2": […] }`. | `abbrev`, `style` (`literal`, `dynamic`, `paraphrase`), `year` |
+
+`tier: "plus"` fecha o conteúdo para quem não é assinante (devocionais,
+planos e Adventista+). Em livros e estudos ainda não há cadeado na app.
+
+Uma Bíblia aparece no seletor de traduções nas línguas em que tem ficheiro.
+Em espanhol, a primeira Bíblia em espanhol passa a ser a tradução de quem
+nunca escolheu nenhuma. Os livros descarregam-se quando são abertos e ficam
+para ler sem rede.
+
+Em espanhol, as prateleiras mostram só o que tem ficheiro em espanhol (os
+conteúdos da app, que estão em português, ficam só em «A ler» para quem já
+os começou). Em português e inglês fica tudo como está.
 
 ## Publicar
 
