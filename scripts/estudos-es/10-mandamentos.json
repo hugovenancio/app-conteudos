@@ -1,0 +1,107 @@
+{
+ "id": "10-mandamentos",
+ "title": "Los 10 Mandamentos",
+ "subtitle": "La ley escrita en el corazón",
+ "description": "Diez días recorriendo la Ley que Dios entregó en el Sinaí, a la luz del Evangelio. Cada mandamiento es un espejo y una invitación: a descubrir quiénes somos y Quién nos ama.",
+ "author": "App Adventista",
+ "coverGradient": ["#6A7082", "#3D4250", "#2A2F3A"],
+ "accent": "#3D4250",
+ "onAccent": "#FFFFFF",
+ "duration": 10,
+ "categories": ["graca", "biblia"],
+ "badge": "nova",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Antes de la Ley, la liberación",
+   "segments": [
+    {"kind": "bible", "id": "ex20a", "title": "Éxodo 20:1-3", "reference": "Éxodo 20:1-3"},
+    {"kind": "devotional", "id": "dev1", "title": "«Yo soy Jehová tu Dios»: el primer mandamiento", "body": "Antes de que Dios dijera cualquier *no*, dijo un enorme **sí**.\n\n> «{{RV:Éx 20:2}}» (Éx 20:2)\n\nEsta frase no forma parte de los mandamientos: es el prefacio. Y es la clave de todo lo que viene después.\n\nDios no impuso la Ley a un pueblo cualquiera. Se la dio a un pueblo que ya había liberado. El orden importa: **primero la gracia, después la obediencia.** Primero la salvación, después la respuesta.\n\nEsto sigue siendo verdad para nosotros. Cristo *«nos ha librado de la potestad de las tinieblas»* (Col 1:13) antes de pedirnos cualquier cosa. La Ley no es el camino hacia Dios: es el camino de quien ya llegó. Como escribió Pablo: *«no estáis bajo la ley, sino bajo la gracia»* (Ro 6:14). Y en el mismo versículo dice: *«el pecado no se enseñoreará de vosotros»*. La gracia no elimina la Ley: nos capacita para vivirla.\n\nEl primer mandamiento es sencillo y absoluto: **«No tendrás dioses ajenos delante de mí»** (Éx 20:3).\n\nEn tiempos de Israel, los dioses eran estatuas, imágenes, baales. Hoy nuestros dioses son más discretos: el trabajo que nunca para, el celular que nunca se apaga, la imagen que hay que mantener, el dinero que nunca alcanza.\n\n**El primer mandamiento no trata del ateísmo: trata de prioridades.** Cualquier cosa a la que le damos el lugar central está ocupando el trono que es solo de Dios.\n\nRecuerda: él ya te sacó de Egipto. Ya pagó el precio. No necesita competir por tu tiempo: tiene derecho a él."},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "¿Qué «dios» ocupa hoy en tu vida el lugar que debería ser solo de Dios?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Ni imagen ni semejanza",
+   "segments": [
+    {"kind": "bible", "id": "ex20b", "title": "Éxodo 20:4-6", "reference": "Éxodo 20:4-6"},
+    {"kind": "devotional", "id": "dev2", "title": "El Dios que no cabe en una estatua", "body": "Dios es Espíritu (Jn 4:24). Intentar representarlo en piedra, en madera, en lienzo, siempre es reducirlo.\n\n> «No te harás imagen, ni ninguna semejanza… No te inclinarás á ellas, ni las honrarás.» (Éx 20:4-5)\n\nEste es el segundo mandamiento. Y es uno de los más delicados, porque nuestro corazón es una fábrica constante de ídolos, como dijo Calvino, y le gusta tener algo visible que adorar.\n\nLas Escrituras son claras: Dios se reserva el derecho de decidir *cómo* es adorado. En el desierto, después de ver a Dios en el monte, Israel cedió al miedo e hizo un becerro de oro. Aarón incluso intentó darle un barniz teológico: *«Mañana será fiesta á Jehová»* (Éx 32:5). Pero Dios no lo aceptó. La forma que le damos a la adoración importa.\n\nEste mandamiento nos advierte de tres peligros:\n\n1. **Ídolos visibles.** Estatuas, reliquias, imágenes a las que se ora. Ninguna tiene vida; solo Dios nos oye.\n2. **Ídolos invisibles.** Dinero, fama, placer, reputación. Pablo llama a la avaricia «idolatría» (Col 3:5).\n3. **Ídolos mentales.** La versión de Dios que construimos en nuestra cabeza (un Dios solo bondadoso, solo severo, solo «mío») que termina siendo más un reflejo de nosotros que el Dios que la Biblia revela.\n\nLa cura es sencilla: volver a la Palabra. Dejar que sea él quien nos diga quién es.\n\n> «{{RV:Jn 4:24}}» (Jn 4:24)\n\nNo necesitas una imagen para encontrar a Dios. Basta un corazón humilde, una Biblia abierta y el sábado asomándose con el sol que se pone sobre el mundo."},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Qué imagen de Dios estás adorando que puede ser más tuya que de él?"}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "El nombre que respetamos",
+   "segments": [
+    {"kind": "bible", "id": "ex20c", "title": "Éxodo 20:7", "reference": "Éxodo 20:7"},
+    {"kind": "devotional", "id": "dev3", "title": "El nombre de Jehová en vano", "body": "> «{{RV:Éx 20:7}}» (Éx 20:7)\n\nSolemos reducir este mandamiento a *«no digas malas palabras»*. Pero el idioma de hoy se queda corto para todo lo que hay aquí.\n\nTomar el nombre *en vano* significa usarlo de una forma que no lo honra. **Vaciarlo.** Convertirlo en costumbre.\n\nHay tres formas comunes de hacerlo:\n\n**1. Usar el nombre de Dios como muletilla.** «¡Dios mío!» como expresión de sorpresa o de fastidio. Es el uso más obvio, y sigue siendo el más indefendible. El nombre del Creador no es un adjetivo.\n\n**2. Hacer juramentos que no cumplimos.** Jesús volvió sobre este punto: *«{{RV:Mt 5:37}}»* (Mt 5:37). Quien usa el nombre de Dios para convencer («te lo juro por Dios…») pero miente, lo está tomando en vano.\n\n**3. Llevar el nombre de cristiano sin seguirlo.** Esta es la forma más invisible y la más seria. Cuando alguien se llama adventista, cristiano, hijo de Dios, y después actúa sin amor, sin integridad, sin bondad, **está usando el nombre de Dios en vano**. El mundo juzga a Dios por los que dicen pertenecerle. Es una responsabilidad enorme.\n\nElena G. de White escribió: *«El nombre del Señor debe pronunciarse con temor y reverencia. En actitud de oración, nunca debemos usarlo con ligereza ni descuido.»*\n\nEste mandamiento tiene un lado positivo: **cuando honramos el nombre de Aquel que nos amó, descubrimos la dignidad de ser llamados también hijos suyos** (1 Jn 3:1)."},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "¿Dónde se pronuncia el nombre de Dios en tu vida con ligereza, en palabras o en conductas?"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Acuérdate del sábado",
+   "segments": [
+    {"kind": "bible", "id": "ex20d", "title": "Éxodo 20:8-11", "reference": "Éxodo 20:8-11"},
+    {"kind": "devotional", "id": "dev4", "title": "El corazón del decálogo", "body": "El cuarto mandamiento es el más largo de los diez. Es el único que comienza con *«acuérdate»*. Y es el único que da como razón la obra de la Creación.\n\n> «{{RV:Éx 20:8}} … {{RV:Éx 20:11}}» (Éx 20:8, 11)\n\nLos otros nueve mandamientos tratan de relaciones: con Dios, con los padres, con el prójimo. **El cuarto trata del tiempo.** Dios reclama para sí una porción innegociable de nuestro calendario, no porque sea egoísta, sino porque sabe que sin ese descanso todo lo demás se derrumba.\n\nFíjate en las tres afirmaciones del versículo 11:\n- Dios **hizo** todo en seis días.\n- Dios **reposó** el séptimo.\n- Dios **bendijo y santificó** ese día.\n\nEl sábado es, por lo tanto, **memorial de la Creación**. Cada sábado que guardamos es una declaración semanal: «creo que el mundo fue creado, no que evolucionó al azar; creo que tengo un Creador al que pertenezco».\n\nEn tiempos confusos, el sábado es claridad.\n\nEste mandamiento señala el **séptimo día**, el sábado, no «un día cualquiera de la semana». La Biblia nunca autorizó el cambio. Jesús guardó el sábado. Los apóstoles guardaron el sábado. Los adventistas guardan el sábado porque el cuarto mandamiento no ha caducado.\n\nEl sábado comienza a la puesta del sol del viernes y termina a la puesta del sol del sábado (ver Gn 1: *«fué la tarde y la mañana un día»*; Lv 23:32: *«de tarde á tarde holgaréis vuestro sábado»*). En ese espacio, nos detenemos. Adoramos. Amamos. Recibimos.\n\n**El sábado no es una carga. Es el respiro que Dios planeó antes de que tuviéramos pulmones cansados.**"},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "Si el sábado es el día que Dios te pide especialmente, ¿qué te ha impedido darle ese sí completo?"}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Honra a tu padre y a tu madre",
+   "segments": [
+    {"kind": "bible", "id": "ex20e", "title": "Éxodo 20:12", "reference": "Éxodo 20:12"},
+    {"kind": "devotional", "id": "dev5", "title": "El puente entre las tablas", "body": "Los Diez Mandamientos fueron escritos en dos tablas. La primera (los cuatro primeros) habla de nuestra relación con Dios. La segunda (los seis últimos) habla de nuestra relación con el prójimo.\n\nEl quinto mandamiento es el **puente** entre las dos. Comienza con «honra», la misma palabra que se usa para Dios. Y la aplica a sus primeros representantes en nuestra vida: los padres.\n\n> «{{RV:Éx 20:12}}» (Éx 20:12)\n\nDios nos da la primera idea de quién es él a través de quienes nos criaron. Ningún padre es perfecto: ni el mío, ni el tuyo, ni el que llegaremos a ser. Y el mandamiento no pone condiciones. No dice *«hónralos si lo merecen»*. Dice: *hónralos*.\n\nHonrar puede significar cosas diferentes en distintas etapas de la vida:\n- Cuando eres **niño**, honrar es obedecer.\n- Cuando eres **adolescente**, honrar es respetar aunque no estés de acuerdo.\n- Cuando eres **adulto**, honrar es cuidarlos cuando ellos ya no pueden.\n- Cuando son **ancianos**, honrar es estar presente, aun cuando ya no te reconozcan.\n\nPablo cita este mandamiento en Efesios 6:2 y lo llama **«el primer mandamiento con promesa»**. La promesa no es solo «más años». Es una sociedad más sana. Un pueblo que honra a sus padres es un pueblo que sabe honrar al Padre.\n\nY para los que tuvieron padres ausentes, abusivos o que ya partieron: hónralos por medio del perdón. No te quedas atrapado en su pasado. Y el Dios que se llama *«Padre de huérfanos»* (Sal 68:5) restaura lo que ellos no te pudieron dar."},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "En tu etapa de la vida, ¿cómo puedes hoy, concretamente, honrar a tus padres, estén presentes o no?"}
+   ]
+  },
+  {
+   "day": 6,
+   "title": "No matarás",
+   "segments": [
+    {"kind": "bible", "id": "ex20f", "title": "Éxodo 20:13", "reference": "Éxodo 20:13"},
+    {"kind": "devotional", "id": "dev6", "title": "El valor de la vida", "body": "> «No matarás.» (Éx 20:13)\n\nDos palabras. Una revolución.\n\nEl sexto mandamiento afirma algo contracultural: la vida es de Dios. Ningún ser humano tiene autoridad para quitarle la vida a otro. Porque cada persona fue hecha «á nuestra imagen» (Gn 1:26), y atacar la imagen es atacar el original.\n\nPero Jesús lo llevó más lejos:\n\n> «{{RV:Mt 5:21-22}}» (Mt 5:21-22)\n\nCristo revela el corazón de la Ley. No se trata solo de evitar el acto físico: se trata de evitar el odio que lo alimenta.\n\nCuando guardamos por dentro un enojo que no perdona, ya estamos en el terreno de este mandamiento. Cuando hablamos mal de alguien con la intención de destruirlo, ya estamos matando su reputación. Cuando ignoramos al pobre, al enfermo, al extranjero, estamos dejando que la muerte avance donde Dios quería vida.\n\nEste mandamiento es también la razón por la que los adventistas del séptimo día han defendido históricamente la **santidad de la vida** en muchos niveles:\n- El cuidado del cuerpo (alimentación, temperancia, salud).\n- El respeto por el que aún no ha nacido.\n- La oposición a la violencia gratuita.\n- El servicio no combatiente en tiempo de guerra.\n\nVivir este mandamiento es hacer la paz: *«{{RV:Stg 3:18}}»* (Stg 3:18). Es escoger la vida, todos los días, en todas las direcciones."},
+    {"kind": "reflection", "id": "r6", "title": "Reflexiona", "prompt": "¿Dónde hay en tu vida un enojo antiguo que necesita ser confesado y entregado a Dios?"}
+   ]
+  },
+  {
+   "day": 7,
+   "title": "No cometerás adulterio",
+   "segments": [
+    {"kind": "bible", "id": "ex20g", "title": "Éxodo 20:14", "reference": "Éxodo 20:14"},
+    {"kind": "devotional", "id": "dev7", "title": "La fidelidad como forma de amor", "body": "> «No cometerás adulterio.» (Éx 20:14)\n\nEn el Sinaí, Dios escribió este mandamiento en piedra con su dedo. Y Jesús, al explicarlo, fue directo al corazón:\n\n> «{{RV:Mt 5:28}}» (Mt 5:28)\n\nEl séptimo mandamiento protege la más antigua y la más frágil de las alianzas humanas: el matrimonio. La unión entre un hombre y una mujer, inaugurada en el huerto (Gn 2:24), es una **metáfora viva** del amor de Cristo por su iglesia (Ef 5:25-32).\n\nCuando se traiciona el matrimonio, quedan heridas dos cosas: una persona concreta y una imagen sagrada de Dios.\n\nPara quien está casado, este mandamiento es una invitación constante:\n- A proteger el matrimonio como quien protege un fuego que no se puede apagar.\n- A pedir a Dios que guarde los ojos, la mente, la imaginación.\n- A vivir la sexualidad **dentro** de lo que Dios diseñó, con alegría y respeto.\n\nPara quien está soltero, el mandamiento es igualmente real:\n- La pureza no es represión: es preparación.\n- Lo que una persona hace de soltera prepara (o desprepara) lo que será de casada.\n\nY para quien hoy carga el peso de traiciones pasadas, las tuyas o las que sufriste, la palabra final es la de Cristo a la mujer sorprendida en adulterio: *«Ni yo te condeno: vete, y no peques más»* (Jn 8:11). Hay perdón. Hay un nuevo comienzo. Hay futuro.\n\nEl mundo moderno vendió la idea de que la pureza es opresión. El evangelio responde: la pureza es libertad, libertad para amar por completo sin tener que esconderte, mentir ni destruir."},
+    {"kind": "reflection", "id": "r7", "title": "Reflexiona", "prompt": "En tus relaciones (actuales o futuras), ¿dónde necesitas hoy trazar una línea más clara para honrar este mandamiento?"}
+   ]
+  },
+  {
+   "day": 8,
+   "title": "No hurtarás",
+   "segments": [
+    {"kind": "bible", "id": "ex20h", "title": "Éxodo 20:15", "reference": "Éxodo 20:15"},
+    {"kind": "devotional", "id": "dev8", "title": "La propiedad y la dignidad", "body": "> «No hurtarás.» (Éx 20:15)\n\nEl octavo mandamiento protege algo que muchas veces no vemos como sagrado: lo que le pertenece al otro.\n\nLa propiedad no es un absoluto divino, pero es un don que Dios protege. Cuando hurtamos, en grande o en pequeño, negamos que el otro tiene derecho al fruto de su trabajo.\n\nLas formas modernas de hurto hoy son muchas e invisibles:\n- **No entregar un trabajo bien hecho** por el que nos pagan.\n- **Copiar sin citar**, en la escuela, en el trabajo, en la creación.\n- **Software o contenido pirata**: películas, libros, música que consumimos sabiendo que privamos a sus autores.\n- **Pequeños fraudes** en los impuestos, en las facturas, en los gastos.\n- **Quedarnos con lo que alguien nos prestó**: libros, dinero, tiempo.\n\nY hay un hurto que la Biblia trata con especial gravedad: hurtar lo que le pertenece a Dios.\n\n> «{{RV:Mal 3:8}}» (Mal 3:8)\n\nEl principio del diezmo, devolver a Dios el primer 10 % de nuestro sustento, no es un impuesto religioso. Es la forma práctica de reconocer, semana tras semana, que no somos los dueños.\n\nPablo da el antídoto positivo de este mandamiento: *«{{RV:Ef 4:28}}»* (Ef 4:28). Lo opuesto del hurto no es solo «dejar de robar». Es trabajar para poder dar. Transformar manos que quitaban en manos que ofrecen."},
+    {"kind": "reflection", "id": "r8", "title": "Reflexiona", "prompt": "¿En qué pequeña cosa has caído en el hurto silencioso: en el trabajo, el dinero, el tiempo o lo que es de Dios?"}
+   ]
+  },
+  {
+   "day": 9,
+   "title": "No hablarás falso testimonio",
+   "segments": [
+    {"kind": "bible", "id": "ex20i", "title": "Éxodo 20:16", "reference": "Éxodo 20:16"},
+    {"kind": "devotional", "id": "dev9", "title": "La verdad que libera", "body": "> «{{RV:Éx 20:16}}» (Éx 20:16)\n\nLa formulación original es jurídica: prohibía acusar falsamente a alguien en un tribunal. Pero el principio es universal: protege la verdad en todas las relaciones humanas.\n\nA Satanás se le llama «padre de mentira» (Jn 8:44). Cristo es **«la verdad»** (Jn 14:6). Entre esos dos polos, cada palabra nuestra elige un lado.\n\nMentir parece algo pequeño hasta que vemos el daño:\n- Una mentira pequeña, para salir de un apuro.\n- Una media verdad, para quedar bien con el grupo.\n- Una exageración, para que la historia sea más graciosa.\n- Una omisión estratégica, para esconder algo.\n- Un chisme, para rebajar a quien nos molesta.\n\nEsto último es especialmente peligroso. Elena G. de White escribió: *«Quien convierte el buen nombre de otro en objeto de burla y escarnio comete un pecado tan real como el del ladrón que roba bienes.»*\n\nEl noveno mandamiento también tiene que ver con la forma en que hablamos de quien no está presente. Si tienes algo contra alguien, Jesús indicó el camino: *«ve, y redargúyele entre ti y él solo»* (Mt 18:15). No: *«ve y cuéntaselo primero a los demás»*.\n\nVivir este mandamiento es elegir ser una persona **a la que se le puede creer**. Es uno de los mejores regalos que puedes dar a tu familia, a tu iglesia, a tu trabajo.\n\n> «Sea vuestro hablar: Sí, sí; No, no.» (Mt 5:37)\n\nUna palabra verdadera, aunque incomode, vale más que mil elogios falsos."},
+    {"kind": "reflection", "id": "r9", "title": "Reflexiona", "prompt": "¿Hay alguna verdad que has postergado decir, por comodidad, miedo u orgullo, y que hoy necesitas enfrentar?"}
+   ]
+  },
+  {
+   "day": 10,
+   "title": "El amor como resumen",
+   "segments": [
+    {"kind": "bible", "id": "ex20j", "title": "Éxodo 20:17 + Mateo 22:37-40", "reference": "Éxodo 20:17"},
+    {"kind": "devotional", "id": "dev10", "title": "No codiciarás, y todo se cumple en el amor", "body": "> «{{RV:Éx 20:17}}» (Éx 20:17)\n\nEl último mandamiento es distinto de todos los demás. Los anteriores pueden ser observados por un juez humano: alguien ve si robas, si matas, si mientes. Pero la codicia ocurre **dentro** de ti, donde nadie ve.\n\nEso lo hace el más revelador. Nadie llega al final del decálogo sin encontrarse aquí con su propio corazón.\n\nCodiciar es querer lo que no se me ha dado. Es mirar la casa del vecino, el sueldo del colega, el cuerpo del otro, la paz que parece tener quien pasa, y llenarme de descontento. Santiago dice que de ahí vienen las guerras y los pleitos (Stg 4:1-3).\n\nY Jesús lo resume:\n\n> «{{RV:Mt 22:37-40}}» (Mt 22:37-40)\n\nLos Diez Mandamientos no son diez tareas separadas. Son dos grandes ideas: **ama a Dios, ama al prójimo**. Los cuatro primeros explican cómo se ama a Dios (adoración exclusiva, sin ídolos, con su nombre honrado, en el sábado). Los seis últimos explican cómo se ama al prójimo (comenzando por los padres, preservando la vida, la fidelidad, la propiedad, la verdad y el contentamiento).\n\nLa Ley de Dios es el retrato del amor. Por eso es eterna. Por eso Jesús la cumplió y, al cumplirla, nos mostró al Padre.\n\n**Obedecer la Ley no nos salva: Cristo nos salva.** Pero tener la Ley escrita en el corazón es la marca de quien ha sido salvado: *«{{RV:He 10:16}}»* (He 10:16).\n\nQue esta sea nuestra oración: que el Espíritu Santo escriba la Ley no solo en tablas de piedra, sino en tablas de carne del corazón."},
+    {"kind": "reflection", "id": "r10", "title": "Reflexiona", "prompt": "Al llegar al final de estos 10 días, ¿dónde tocó la Ley de Dios tu corazón con más fuerza, y qué quieres hacer con eso?"},
+    {"kind": "memory", "id": "m10", "title": "Versículo final", "reference": "Mateo 22:37, 39", "text": "Amarás al Señor tu Dios de todo tu corazón, y de toda tu alma, y de toda tu mente… Amarás á tu prójimo como á ti mismo."}
+   ]
+  }
+ ]
+}

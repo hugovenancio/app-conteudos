@@ -1,0 +1,198 @@
+{
+ "id": "7-igrejas-apocalipse-es",
+ "title": "Las 7 iglesias del Apocalipsis",
+ "subtitle": "Siete días en Apocalipsis 2-3",
+ "description": "Las cartas a las siete iglesias no son solo del primer siglo: son épocas de la iglesia a lo largo de la historia y un espejo del corazón de cada cristiano. Siete días, siete autorretratos.",
+ "author": "App Adventista",
+ "coverGradient": [
+  "#6E5B9F",
+  "#493B73",
+  "#2E2250"
+ ],
+ "accent": "#5B4890",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": [
+  "profecia",
+  "biblia"
+ ],
+ "badge": "recomendado",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Éfeso: la iglesia que dejó su primer amor",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ap2a",
+     "title": "Apocalipsis 2:1-7",
+     "reference": "Apocalipsis 2:1-7"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev1",
+     "title": "«Has dejado tu primer amor»",
+     "body": "Juan escribió a siete iglesias reales de Asia Menor. Pero, por inspiración del Espíritu, esas cartas también describen **siete épocas** de la iglesia a lo largo de la historia, y **siete estados espirituales** que cada cristiano puede experimentar.\n\n**Éfeso** es la primera. La iglesia del primer siglo, **apostólica** (alrededor del 31-100 d.C.). Ortodoxa, disciplinada, trabajadora, sufrida:\n\n> «Yo sé tus obras, y tu trabajo y paciencia; y que tú no puedes sufrir los malos.» (Ap 2:2)\n\nPero Cristo tiene una queja:\n\n> «Pero tengo contra ti que has dejado tu primer amor.» (Ap 2:4)\n\nEl «primer amor» es aquel fuego inicial de la conversión: cuando todo giraba en torno a **él**, cuando orar era una alegría, cuando compartir la fe salía con naturalidad. Éfeso lo tenía todo, menos eso.\n\nLa solución de Cristo es pedagógica:\n\n> «Recuerda por tanto de dónde has caído, y arrepiéntete, y haz las primeras obras; pues si no, vendré presto á ti, y quitaré tu candelero de su lugar, si no te hubieres arrepentido.» (Ap 2:5)\n\nTres verbos: **recordar** → **arrepentirse** → **volver a las primeras obras**.\n\nEsta puede ser tu carta. Tienes la doctrina, trabajas para la iglesia, eres fiel. Pero el amor se enfrió. La rutina reemplazó a la pasión. Cristo te llama a volver al primer amor: recuerda el día en que todo comenzó y repite aquellos gestos.\n\n> «Al que venciere, daré á comer del árbol de la vida.» (Ap 2:7)"
+    },
+    {
+     "kind": "reflection",
+     "id": "r1",
+     "title": "Reflexiona",
+     "prompt": "¿Recuerdas cómo era tu «primer amor» por Cristo? ¿Qué harías diferente si volvieras a ese estado?"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Esmirna: la iglesia que sufrió",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ap2b",
+     "title": "Apocalipsis 2:8-11",
+     "reference": "Apocalipsis 2:8-11"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev2",
+     "title": "«Sé fiel hasta la muerte»",
+     "body": "Esmirna es la segunda iglesia. Históricamente corresponde al **período de persecución imperial romana** (aprox. 100-313 d.C.), cuando los cristianos eran echados a los leones y quemados bajo Nerón, Domiciano y Diocleciano.\n\nEsmirna significa «mirra», la resina que solo se vuelve aromática cuando es triturada.\n\nCristo les dice:\n\n> «Yo sé tus obras, y tu tribulación, y tu pobreza (pero tú eres rico).» (Ap 2:9)\n\nFíjate: Cristo **no tiene ninguna queja** contra esta iglesia. Es la única, junto con Filadelfia, sin reprensión. Sufrían en lo material, pero eran **ricos en lo espiritual**.\n\nY el Señor los prepara para más sufrimiento:\n\n> «No tengas ningún temor de las cosas que has de padecer. He aquí, el diablo ha de enviar algunos de vosotros á la cárcel, para que seáis probados, y tendréis tribulación de diez días. Sé fiel hasta la muerte, y yo te daré la corona de la vida.» (Ap 2:10)\n\nDiez días: en la interpretación profética bíblica, diez años literales (según el principio día por año de Ez 4:6 y Nm 14:34). Coincide con la última y más feroz persecución, la de Diocleciano, entre 303 y 313.\n\nLa lección: a veces Dios permite un sufrimiento prolongado en los suyos. No porque se olvide, sino porque su pueblo, bajo presión, adquiere una pureza que la comodidad nunca produciría.\n\nSi estás atravesando un valle de aflicción por causa de la fe, recuerda: el Cristo que te dirige esta carta conoce la muerte y la resurrección. *«El primero y postrero, que fué muerto, y vivió»* (Ap 2:8).\n\nNingún sufrimiento fiel se desperdicia. La corona espera."
+    },
+    {
+     "kind": "reflection",
+     "id": "r2",
+     "title": "Reflexiona",
+     "prompt": "¿Qué prueba actual de tu vida se convertiría en mirra (fragancia) si la llevaras con fe?"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Pérgamo: la iglesia que transigió",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ap2c",
+     "title": "Apocalipsis 2:12-17",
+     "reference": "Apocalipsis 2:12-17"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev3",
+     "title": "«Donde Satanás mora»",
+     "body": "Pérgamo fue una ciudad famosa por ser centro del culto imperial y de varios dioses paganos. Allí los cristianos tenían que decir «César es Señor» o morir. Cristo la describe:\n\n> «Yo sé tus obras, y dónde moras, donde está la silla de Satanás.» (Ap 2:13)\n\nHistóricamente, esta carta señala el período de **Constantino y posterior** (313-538 d.C.), cuando el cristianismo dejó de ser perseguido y **se casó con el Imperio**. En la superficie, victoria; en realidad, una profunda transigencia.\n\nCristo elogia la fidelidad («no has negado mi fe»), pero condena la **tolerancia del error dentro de la iglesia**:\n\n> «Pero tengo unas pocas cosas contra ti: porque tú tienes ahí los que tienen la doctrina de Balaam, el cual enseñaba á Balac á poner escándalo delante de los hijos de Israel, á comer de cosas sacrificadas á los ídolos, y á cometer fornicación. Así también tú tienes á los que tienen la doctrina de los Nicolaítas, lo cual yo aborrezco.» (Ap 2:14-15)\n\nBalaam fue el profeta que, al no poder maldecir a Israel, enseñó a Balac a **seducir al pueblo a la idolatría y la inmoralidad** (Nm 25; 31:16). Los nicolaítas, según la tradición, mezclaban el cristianismo con prácticas paganas. Ambos representan el mismo pecado: **sincretismo**.\n\nEs el mismo error que ocurrió cuando el emperador Constantino unió la fe cristiana con rituales paganos del sol, en el año 321. El sábado empezó a ser cambiado por el domingo. Las imágenes comenzaron a entrar en las iglesias. Las tradiciones humanas se elevaron al nivel de la Palabra.\n\nLa cura es el arrepentimiento:\n\n> «Arrepiéntete, porque de otra manera vendré á ti presto, y pelearé contra ellos con la espada de mi boca.» (Ap 2:16)\n\nPérgamo también es un espejo personal: ¿hasta dónde dejas entrar prácticas, ídolos y modas del mundo en tu vida cristiana? ¿Dónde están tus concesiones?"
+    },
+    {
+     "kind": "reflection",
+     "id": "r3",
+     "title": "Reflexiona",
+     "prompt": "¿Qué concesión en tu fe está creciendo en tu vida y el Espíritu quiere señalarte?"
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Tiatira: la larga Edad Media",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ap2d",
+     "title": "Apocalipsis 2:18-29",
+     "reference": "Apocalipsis 2:18-29"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev4",
+     "title": "«Aquella mujer Jezabel»",
+     "body": "Tiatira es la carta más larga de las siete. Históricamente abarca el **largo período medieval** (aprox. 538-1517 d.C.): más de **mil años** de historia de la iglesia.\n\nCristo comienza con un elogio:\n\n> «Yo he conocido tus obras, y caridad, y servicio, y fe, y tu paciencia, y que tus obras postreras son más que las primeras.» (Ap 2:19)\n\nAun en la larga Edad Media hubo **cristianos fieles**: los valdenses en los valles, los albigenses en Francia, reformadores místicos, monjes piadosos. Dios nunca se quedó sin iglesia.\n\nPero creció un cáncer:\n\n> «Mas tengo unas pocas cosas contra ti: porque permites aquella mujer Jezabel (que se dice profetisa) enseñar, y engañar á mis siervos, á fornicar, y á comer cosas ofrecidas á los ídolos.» (Ap 2:20)\n\nJezabel fue la reina pagana que introdujo la adoración de Baal en Israel (1 R 16). Aquí representa un sistema religioso sincretista que, instalado en la iglesia, seduce al pueblo a la idolatría espiritual.\n\nMuchos intérpretes adventistas ven en esta carta una descripción de la **apostasía romana** consolidada en la Edad Media: indulgencias, veneración de reliquias, tradiciones humanas en lugar de la Palabra, persecución de los disidentes.\n\nPero Cristo **nunca abandona a los fieles** que viven en medio de todo eso:\n\n> «Pero yo digo á vosotros, y á los demás que estáis en Tiatira, cualesquiera que no tienen esta doctrina, y que no han conocido las profundidades de Satanás, como dicen: Yo no enviaré sobre vosotros otra carga. Empero la que tenéis, tenedla hasta que yo venga.» (Ap 2:24-25)\n\nLa Jezabel de adentro (el mundo infiltrado) es más peligrosa que el perseguidor de afuera. El cristiano sabio discierne y resiste: con amor, con firmeza, con la Palabra.\n\nAl vencedor, una promesa inesperada: *«yo le daré potestad sobre las gentes»* (Ap 2:26). El pueblo pequeño y sufrido, al final, reina con Cristo."
+    },
+    {
+     "kind": "reflection",
+     "id": "r4",
+     "title": "Reflexiona",
+     "prompt": "¿Qué «Jezabel» moderna (una enseñanza, una influencia, un hábito) acepta tu fe cuando debería confrontarla?"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Sardis: nombre de vivo, pero muerto",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ap3a",
+     "title": "Apocalipsis 3:1-6",
+     "reference": "Apocalipsis 3:1-6"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev5",
+     "title": "«Tienes nombre que vives, y estás muerto»",
+     "body": "Sardis es la carta más **dura** del libro:\n\n> «Yo conozco tus obras, que tienes nombre que vives, y estás muerto.» (Ap 3:1)\n\nHistóricamente corresponde al **período posterior a la Reforma** (aprox. 1517-1798 d.C.). La Reforma protestante fue una victoria enorme: recuperó la Biblia, la justificación por la fe, el sacerdocio de todos los creyentes. Pero después de una generación, las iglesias protestantes muchas veces **se institucionalizaron, se volvieron formales, murieron**.\n\nTenían el **nombre**: «protestantes», «evangélicos», «reformados». Pero el fuego de la Reforma se apagaba.\n\nCristo es claro:\n\n> «Sé vigilante y confirma las otras cosas que están para morir… Acuérdate pues de lo que has recibido y has oído, y guárdalo, y arrepiéntete.» (Ap 3:2-3)\n\nSardis enseña un riesgo permanente de la vida cristiana: **la ortodoxia sin vida**. Doctrina correcta, ritual correcto, disciplina externa, pero **sin el Espíritu**. Como escribió un teólogo: *«La ortodoxia fría es peor que la herejía ardiente.»*\n\nAun así, hay fieles:\n\n> «Mas tienes unas pocas personas en Sardis que no han ensuciado sus vestiduras: y andarán conmigo en vestiduras blancas; porque son dignos.» (Ap 3:4)\n\nSiempre hay un «remanente»: personas que no se conformaron, que mantuvieron el corazón ardiente aun en medio del formalismo general.\n\nPregunta personal: ¿tienes **nombre** de cristiano, pero ya no vives? ¿Vas al culto, das el diezmo, defiendes la doctrina correcta, pero el corazón está seco? La cura es **recordar**, **volver**, **renovarse**. La vida espiritual no se mantiene por inercia: se elige cada día."
+    },
+    {
+     "kind": "reflection",
+     "id": "r5",
+     "title": "Reflexiona",
+     "prompt": "¿Dónde tienes solo «nombre», pero ya no tienes vida? ¿Qué harás para resucitar esa área?"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Filadelfia: la iglesia de la puerta abierta",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ap3b",
+     "title": "Apocalipsis 3:7-13",
+     "reference": "Apocalipsis 3:7-13"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev6",
+     "title": "«He dado una puerta abierta delante de ti»",
+     "body": "Filadelfia es la segunda iglesia (junto con Esmirna) **sin reprensión**: solo elogio. Su nombre significa *«amor fraternal»*.\n\n> «Yo conozco tus obras: he aquí, he dado una puerta abierta delante de ti, la cual ninguno puede cerrar; porque tienes un poco de potencia, y has guardado mi palabra, y no has negado mi nombre.» (Ap 3:8)\n\nHistóricamente corresponde al **período del avivamiento misionero** (1798-1844 d.C., según la visión adventista), la época en que el evangelio salió de Europa hacia el mundo entero: los avivamientos de Wesley y Whitefield, William Carey, las grandes sociedades misioneras, William Miller y el naciente movimiento adventista.\n\nDios abrió puertas que parecían cerradas: **la Biblia fue traducida**, se organizaron misiones, se crearon sociedades bíblicas. Países que nunca habían oído el evangelio empezaron a oírlo.\n\nFiladelfia tenía **poca fuerza**: no era poderosa socialmente, ni rica, ni numerosa. Pero guardó la **Palabra** y el **Nombre**. Por eso Cristo promete:\n\n> «Porque has guardado la palabra de mi paciencia, yo también te guardaré de la hora de la tentación que ha de venir en todo el mundo, para probar á los que moran en la tierra. He aquí, yo vengo presto.» (Ap 3:10-11)\n\nEl espíritu de Filadelfia no es poder ni riqueza: es **fidelidad con amor fraternal**. Una comunidad pequeña pero firme. Una iglesia que ora, que acoge, que envía, que sirve.\n\nEl adventismo aspira a este espíritu: un pueblo pequeño, de poca fuerza a los ojos del mundo, pero al que Cristo envía a cada puerta abierta. Si eres fiel y amas a los hermanos, estás viviendo la espiritualidad de Filadelfia, y él te promete: *«yo vengo presto»*.\n\nAl vencedor:\n\n> «Al que venciere, yo lo haré columna en el templo de mi Dios… y escribiré sobre él el nombre de mi Dios.» (Ap 3:12)"
+    },
+    {
+     "kind": "reflection",
+     "id": "r6",
+     "title": "Reflexiona",
+     "prompt": "¿Qué «puerta abierta» de servicio o testimonio puso Dios delante de ti? ¿Estás entrando por ella?"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Laodicea: tibia, la última iglesia",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ap3c",
+     "title": "Apocalipsis 3:14-22",
+     "reference": "Apocalipsis 3:14-22"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev7",
+     "title": "«Ni frío ni caliente»",
+     "body": "Laodicea es la última iglesia y, para los adventistas, **la iglesia de los últimos días**: donde estamos ahora.\n\nEl diagnóstico de Cristo es punzante:\n\n> «Yo conozco tus obras, que ni eres frío, ni caliente. ¡Ojalá fueses frío, ó caliente! Mas porque eres tibio, y no frío ni caliente, te vomitaré de mi boca.» (Ap 3:15-16)\n\nLaodicea era una ciudad próspera con un problema curioso: el agua de la vecina Hierápolis salía caliente (para baños); la de Colosas salía fría (para beber). Pero al llegar a Laodicea por el acueducto, llegaba **tibia**, imposible de beber. La imagen es poderosa: la iglesia de los últimos días está **así: tibia, sin sabor, sin utilidad**.\n\nY tiene un autoengaño terrible:\n\n> «Porque tú dices: Yo soy rico, y estoy enriquecido, y no tengo necesidad de ninguna cosa; y no conoces que tú eres un cuitado y miserable y pobre y ciego y desnudo;» (Ap 3:17)\n\nLaodicea no ve que es pobre. Vive cómoda, tiene buena doctrina, infraestructura de iglesia, incluso riqueza material. ¿Pero espiritualmente? **Ciega.** Cree que está bien; en realidad está a un paso de ser vomitada.\n\nPero Cristo, aun en una carta tan dura, **no se da por vencido**:\n\n> «Yo te amonesto que de mí compres oro afinado en fuego, para que seas hecho rico, y seas vestido de vestiduras blancas, para que no se descubra la vergüenza de tu desnudez; y unge tus ojos con colirio, para que veas. … He aquí, yo estoy á la puerta y llamo: si alguno oyere mi voz y abriere la puerta, entraré á él, y cenaré con él, y él conmigo.» (Ap 3:18, 20)\n\nÉl está **a la puerta, llamando**. Todavía no ha entrado. Espera que abramos.\n\nSi Laodicea somos nosotros, la cura es personal:\n\n1. **Reconocer la tibieza.** Sin un autodiagnóstico honesto, no hay cura.\n2. **Comprar oro**: fe probada.\n3. **Vestir ropas blancas**: la justicia de Cristo.\n4. **Ungir los ojos**: discernimiento espiritual.\n5. **Abrir la puerta**: dejar entrar a Cristo hoy, no mañana.\n\nY al que venza, la promesa final:\n\n> «Al que venciere, yo le daré que se siente conmigo en mi trono; así como yo he vencido, y me he sentado con mi Padre en su trono.» (Ap 3:21)\n\nFin de las siete cartas. Fin de estos siete días. Pero no el fin de la historia: *«He aquí, yo estoy á la puerta y llamo.»*"
+    },
+    {
+     "kind": "reflection",
+     "id": "r7",
+     "title": "Reflexiona",
+     "prompt": "Si tuvieras que escoger una de las siete iglesias que más se parece hoy a tu corazón, ¿cuál sería? ¿Y qué harás con esa respuesta?"
+    },
+    {
+     "kind": "memory",
+     "id": "m7",
+     "title": "Versículo final",
+     "reference": "Apocalipsis 3:20",
+     "text": "He aquí, yo estoy á la puerta y llamo: si alguno oyere mi voz y abriere la puerta, entraré á él, y cenaré con él, y él conmigo."
+    }
+   ]
+  }
+ ]
+}
