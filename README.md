@@ -92,6 +92,27 @@ um desenho e os tamanhos recomendados para imagens e áudio estão em
 [`kids/README.md`](kids/README.md). Só aparecem nas versões da app que já
 conhecem o tipo `kids`; as anteriores ignoram estas entradas.
 
+## Abrir o Adventista+ a todos
+
+Um campo no topo de `manifest.json` abre o Adventista+ a todos, sem nova
+versão da app:
+
+```json
+"adventistaPlus": "aberto"
+```
+
+- **`"aberto"`**: tudo o que é `plus` fica gratuito para todos —
+  devocionais exclusivos, livros de Ellen White, planos e Espaço Kids
+  completo. Os conteúdos continuam com o distintivo «PLUS» (sem cadeado)
+  e no Kids com «✦ Plus». O cartão do Adventista+ nas Definições passa a
+  dizer «Por agora, tudo aberto para todos.» e não se vende nada.
+- **`"fechado"`** (ou sem o campo): é o normal. Ao voltar a fechar, fica
+  tudo como antes: quem tem subscrição ativa mantém o acesso, quem não tem
+  volta a ver os cadeados. O progresso de leitura fica guardado.
+
+A app guarda a lista, por isso a mudança vale também sem internet. Versões
+da app anteriores a este campo ignoram-no e ficam fechadas.
+
 ## Publicar
 
 Basta fazer commit na `main`. A app vê a mudança da próxima vez que abrir
