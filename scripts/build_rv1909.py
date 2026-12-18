@@ -136,6 +136,7 @@ def main(src, out_root, ara_dir=None):
         return lower
 
     fixes = 0
+    psalm_titles = {}
 
     def fix_dropcap(code, ch, vs, t):
         nonlocal fixes
@@ -164,6 +165,8 @@ def main(src, out_root, ara_dir=None):
         for i, w in enumerate(words):
             out.append(fix_word(w, first=(i == 0 and sentence_start)))
         fixes += 1
+        if code == "PSA" and vs == 1 and re.search(r"[.:?]\s+[¡¿]?$", prefix):
+            psalm_titles.setdefault(str(ch), prefix.rstrip())
         return t[: r.start()] + " ".join(out) + t[r.end():]
 
     os.makedirs(os.path.join(out_root, "biblias", "rv1909"), exist_ok=True)
@@ -222,6 +225,10 @@ def main(src, out_root, ara_dir=None):
         index["books"][str(b)] = rel
     with open(os.path.join(out_root, "biblias", "rv1909", "es-v1.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
+    # Títulos dos Salmos (vêm no v. 1): para quem cita o versículo sem o título.
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "rv1909-titulos-salmos.json"), "w", encoding="utf-8") as f:
+        json.dump(psalm_titles, f, ensure_ascii=False, indent=0)
+    print(f"{len(psalm_titles)} títulos de Salmos")
     print(f"{len(index['books'])} livros, {total} versículos, {fixes} capitulares corrigidas")
     for p in problems:
         print("PROBLEMA:", p)

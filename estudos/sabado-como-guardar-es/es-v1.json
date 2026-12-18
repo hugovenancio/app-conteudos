@@ -1,0 +1,197 @@
+{
+ "id": "sabado-como-guardar-es",
+ "title": "Cómo guardar el sábado",
+ "subtitle": "Siete días prácticos",
+ "description": "Un manual sencillo del sábado: la preparación del viernes, la bienvenida a la puesta del sol, el culto en casa, las comidas, qué hacer y qué no hacer. Para quien quiere vivir el sábado, no solo conocerlo.",
+ "author": "App Adventista",
+ "coverGradient": [
+  "#D6C5A0",
+  "#B29672",
+  "#6C5436"
+ ],
+ "accent": "#8E6A3E",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": [
+  "sabado"
+ ],
+ "badge": "recomendado",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Cuándo empieza y cuándo termina",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "lv23",
+     "title": "Levítico 23:32",
+     "reference": "Levítico 23:32"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev1",
+     "title": "«De tarde á tarde»",
+     "body": "Antes de aprender a **vivir** el sábado, necesitas saber **cuándo** empieza y termina.\n\nLevítico 23:32 es explícito:\n\n> «De tarde á tarde holgaréis vuestro sábado.»\n\nY Génesis 1 establece el patrón desde el principio: *«Y fué la tarde y la mañana un día»*: el día bíblico comienza **a la puesta del sol**, no a medianoche.\n\nAsí, el sábado empieza **el viernes a la puesta del sol** y termina **el sábado a la puesta del sol**.\n\nEn la práctica, ¿cómo sabes la hora?\n\n- **En esta app** tienes la hora de la puesta del sol calculada para tu ubicación cada día. La hora exacta aparece en la pantalla de inicio.\n- **En internet**, sitios como timeanddate.com te dan la puesta del sol de tu ciudad.\n- **En caso de necesidad**, mira el horizonte: cuando el sol desaparece, el sábado ha comenzado.\n\nEste patrón no es arbitrario. Tiene una **belleza pedagógica**:\n\n1. La **puesta del sol** es un momento visual, real, no arbitrario.\n2. **Todas las culturas** la reconocen: llega a la misma hora para ricos y pobres.\n3. Es una **invitación a la pausa**. Cuando el sol baja, la vida se desacelera.\n\nUn hábito importante: **prepárate antes**. En invierno, en muchas ciudades, el sábado comienza antes de las 18 h; en verano puede pasar de las 20 h. Conoce la hora de tu ciudad y organízate en función de ella.\n\nA partir de hoy, cada viernes por la tarde, mira el horizonte. Es una cita."
+    },
+    {
+     "kind": "reflection",
+     "id": "r1",
+     "title": "Reflexiona",
+     "prompt": "¿Sabes a qué hora se pone el sol mañana en tu ciudad? Prepárate para ese momento."
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "title": "La preparación: el viernes",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ex16",
+     "title": "Éxodo 16:22-26",
+     "reference": "Éxodo 16:22-26"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev2",
+     "title": "El día de la preparación",
+     "body": "En el desierto, Dios enseñó al pueblo a **prepararse** para el sábado. El maná caía todos los días, pero el **viernes** caía el doble, para que no hubiera trabajo en sábado.\n\n> «Y él les dijo: Esto es lo que ha dicho Jehová: Mañana es el santo sábado, el reposo de Jehová: lo que hubiereis de cocer, cocedlo hoy, y lo que hubiereis de cocinar, cocinadlo; y todo lo que os sobrare, guardadlo para mañana.» (Éx 16:23)\n\nAl viernes se le llama tradicionalmente **el día de la preparación** (Mr 15:42). No es un día común: es el día en que se prepara el encuentro.\n\n¿Qué preparar?\n\n**1. La casa.**\n- Barrer, ordenar, dejar todo limpio.\n- No se trata de que sea perfecto, sino de que no haya trabajo doméstico en sábado.\n- La ropa del sábado, lavada y planchada durante la semana.\n\n**2. La comida.**\n- Cocinar el viernes las comidas del sábado (o dejarlas listas para calentar).\n- Evitar platos que exijan mucho trabajo en sábado.\n- Platos especiales, distintos de los demás días: la comida del sábado es **fiesta**.\n\n**3. Compras y trámites.**\n- Hacer las compras antes, no en sábado.\n- Banco, facturas, trámites administrativos: todo antes.\n\n**4. El corazón.**\n- Por la tarde, terminar más temprano si es posible.\n- Un baño, ropa limpia, una oración.\n- Dejar a un lado las preocupaciones de la semana: el sábado pide una mente libre.\n\nElena G. de White escribió: *«El viernes debe dedicarse especial atención a la preparación para el sábado. Todos los preparativos deben estar terminados antes de la puesta del sol.»*\n\nLa preparación no es burocracia: es **anticipación**. Cuando llega el sábado, la casa y el corazón ya están listos.\n\nUna casa preparada **recibe** el sábado. Una casa desordenada es **invadida** por el sábado. La diferencia está en quién tiene el control."
+    },
+    {
+     "kind": "reflection",
+     "id": "r2",
+     "title": "Reflexiona",
+     "prompt": "¿Cuál de las cuatro áreas (casa, comida, trámites, corazón) necesita más atención en tu viernes?"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "title": "La llegada: a la puesta del sol",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "is58",
+     "title": "Isaías 58:13-14",
+     "reference": "Isaías 58:13-14"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev3",
+     "title": "Recibir el sábado",
+     "body": "Hay un momento único en la semana del cristiano adventista: **la puesta del sol del viernes**.\n\nEs cuando termina el tiempo común y comienza el **tiempo sagrado**.\n\nEn la tradición adventista, muchas familias tienen un pequeño ritual para **recibir** el sábado:\n\n**Elementos de una bienvenida hermosa:**\n\n1. **Dejar el trabajo antes de la puesta del sol**: al menos 15 minutos antes. Apagar computadoras, cerrar correos, guardar herramientas.\n\n2. **Reunir a la familia**: aunque sean solo dos, aunque estés solo. El sábado se disfruta más compartido.\n\n3. **Encender velas**: no es obligatorio, pero es una linda tradición. Crea ambiente.\n\n4. **Cantar un himno**: un himno de sábado que les guste. La música cambia la textura del tiempo.\n\n5. **Leer un versículo**: Isaías 58:13-14, Génesis 2:1-3 u otro que te toque.\n\n6. **Orar**: agradecer por la semana, pedir bendición para el sábado, entregar las preocupaciones pendientes.\n\n7. **Una comida especial**: no hace falta lujo. Hace falta intención.\n\nIsaías es claro:\n\n> «Si retrajeres del sábado tu pie, de hacer tu voluntad en mi día santo, y al sábado llamares delicias, santo, glorioso de Jehová; y lo venerares, no haciendo tus caminos, ni buscando tu voluntad, ni hablando tus palabras: Entonces te deleitarás en Jehová; y yo te haré subir sobre las alturas de la tierra, y te daré á comer la heredad de Jacob tu padre: porque la boca de Jehová lo ha hablado.» (Is 58:13-14)\n\n**Delicias**, **venerable**: estas dos palabras transforman el sábado de obligación en celebración.\n\nSi tienes familia, invítalos cada viernes. Si vives solo, invita a un amigo. Si no tienes ni un amigo cerca, invita solo al Espíritu Santo: él viene.\n\nLa llegada del sábado es el **momento más conmovedor de la semana cristiana**. Perderlo es perder tiempo con Dios."
+    },
+    {
+     "kind": "reflection",
+     "id": "r3",
+     "title": "Reflexiona",
+     "prompt": "¿Cómo vas a marcar la puesta del sol de este viernes? Elige UN elemento para empezar."
+    }
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Sábado por la mañana: adorar en comunidad",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "hb10",
+     "title": "Hebreos 10:24-25",
+     "reference": "Hebreos 10:24-25"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev4",
+     "title": "«No dejando nuestra congregación»",
+     "body": "El sábado tiene un centro: **la adoración en comunidad**. Levítico 23:3 lo llama *«convocación santa»*: una reunión santa.\n\nLos primeros cristianos mantuvieron el sábado como día de culto (Hechos 13:14, 42-44; 16:13; 17:2; 18:4). Se reunían en las sinagogas mientras pudieron; cuando fueron expulsados, formaron sus propias iglesias, siempre **en sábado**.\n\nHoy los adventistas se reúnen el sábado por la mañana en tres momentos:\n\n**1. Escuela Sabática** (generalmente de 9:30 a 10:30)\n- Estudio en grupo de la lección bíblica trimestral\n- Conversación en grupos pequeños\n- Un lugar donde se crece juntos\n\n**2. Culto de adoración** (generalmente de 11:00 a 12:30)\n- Predicación de la Palabra\n- Oración\n- Música congregacional\n- Ofrendas\n\n**3. Comunión** (almuerzo compartido, visita a enfermos, estudio bíblico por la tarde)\n\nHebreos deja una orden clara:\n\n> «Y considerémonos los unos á los otros para provocarnos al amor y á las buenas obras; No dejando nuestra congregación, como algunos tienen por costumbre, mas exhortándonos; y tanto más, cuanto veis que aquel día se acerca.» (He 10:24-25)\n\nIr a la iglesia no es opcional. Forma parte de la **vida cristiana normal**.\n\nSi no perteneces a una iglesia adventista local:\n\n1. **Busca una cerca de ti.** Abre el mapa y busca *«Iglesia Adventista»*.\n2. **Visítala.** Ve un sábado, sin presentarte. Observa.\n3. **Preséntate.** Al final, habla con alguien. Pide más información.\n4. **Hazte asiduo.** Sentirse parte lleva tiempo, pero vale la pena.\n\nNingún culto será perfecto. Habrá cantantes desafinados, predicadores apurados, incoherencias. Pero la iglesia **es una familia que Dios escogió para ti**.\n\nQuien guarda el sábado solo durante mucho tiempo se **debilita**. La iglesia existe precisamente para esto."
+    },
+    {
+     "kind": "reflection",
+     "id": "r4",
+     "title": "Reflexiona",
+     "prompt": "¿Vas a la iglesia con regularidad? Si es así, ¿cómo puedes integrarte más? Si no, ¿qué paso darás?"
+    }
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Sábado por la tarde: familia, naturaleza, servicio",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "mt12",
+     "title": "Mateo 12:10-13",
+     "reference": "Mateo 12:10-13"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev5",
+     "title": "Hacer bien, no solo descansar",
+     "body": "Muchas personas piensan que el sábado consiste solo en **no trabajar**. Pero el sábado bíblico es más que eso: es **hacer bien**.\n\nLos fariseos, en tiempos de Jesús, habían convertido el sábado en reglas interminables. Prohibían **sanar**, **arrancar una espiga**, **ayudar**. Jesús desmontó esa teología en público:\n\n> «Pues ¿cuánto más vale un hombre que una oveja? Así que, lícito es en los sábados hacer bien.» (Mt 12:12)\n\n**Hacer bien** era el punto. No solo evitar el trabajo servil, sino hacer el bien.\n\nIdeas prácticas para la tarde del sábado:\n\n**1. Naturaleza.**\n- Una caminata por un parque o por el campo.\n- Observar aves, flores, árboles: la Creación que el sábado celebra.\n- Sin pantallas, solo ojos y pulmones.\n\n**2. Familia.**\n- Un almuerzo largo, con tiempo para conversar.\n- Juegos en familia (juegos tranquilos, no competencias a los gritos).\n- Leer juntos: la Biblia, libros, historias.\n\n**3. Servicio.**\n- Visitar a un enfermo, a un anciano que está solo.\n- Llevar una comida a quien la necesita.\n- Llamar a alguien que está pasando por un momento difícil.\n\n**4. Música y lectura espiritual.**\n- Cantar en casa (solo o en familia).\n- Leer un buen libro cristiano.\n- Escuchar un sermón o un pódcast cristiano.\n\n**5. Descanso literal.**\n- Dormir la siesta no es pecado. Es sabio.\n- Subir los pies, respirar, relajarse.\n\n**6. Hospitalidad.**\n- Invitar a alguien a almorzar.\n- Un té por la tarde con los vecinos.\n- La mesa del sábado es un ministerio.\n\nLo que NO encaja:\n- Compras, trabajo remunerado, trámites administrativos.\n- Entretenimiento que compite con Dios (maratones de series, deportes de competencia reñida).\n- Conversaciones de trabajo, redes sociales a fondo.\n\nElena G. de White: *«El sábado no ha de pasarse en una inactividad inútil. La mente debe ocuparse en las cosas de Dios.»*\n\nUn sábado bien vivido te deja con **energía** para la semana, no con cansancio. Esa es la diferencia."
+    },
+    {
+     "kind": "reflection",
+     "id": "r5",
+     "title": "Reflexiona",
+     "prompt": "¿Qué actividad de sábado has estado practicando que quizás no edifica? ¿Y cuál podrías empezar?"
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Lo que no se hace en sábado",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "ne13",
+     "title": "Nehemías 13:15-22",
+     "reference": "Nehemías 13:15-22"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev6",
+     "title": "Sin rigidez, con reverencia",
+     "body": "Ayer hablamos de **hacer bien**. Hoy miramos el otro lado: lo que el sábado **no** es para hacer.\n\nNehemías, cuando regresó a Jerusalén, descubrió que el pueblo se había acomodado: *«ví en Judá algunos que pisaban en lagares el sábado, y que acarreaban haces»* (Neh 13:15). Mandó cerrar las puertas de la ciudad al oscurecer. Reprendió a los vendedores. **Defendió activamente el sábado**.\n\nHoy, algunos principios prácticos:\n\n**1. Trabajo remunerado: no.**\nEl mandamiento es claro: *«no hagas en él obra alguna»* (Éx 20:10). El trabajo por salario, las tareas obligatorias, los plazos: quedan para los otros seis días.\n\n**2. Compras: no.**\nHacer compras en sábado, aunque sean «solo lo de hoy», es participar del sistema comercial. Planificar antes es el camino.\n\n**3. Tareas domésticas pesadas: no.**\nLavar ropa, limpiar a fondo, cocinar platos elaborados: esas tareas tienen seis días. El sábado es ligero.\n\n**4. Entretenimiento mundano: evaluar.**\nCines, conciertos seculares, deportes competitivos. El principio es: *«¿sirve al sábado o compite con él?»* Si aleja el corazón de Dios, no encaja.\n\n**5. Conversaciones de trabajo y de preocupaciones: evitarlas.**\nEl sábado es para hablar de Dios, de la familia, de la alegría. No de finanzas, problemas laborales o estrés. Hay seis días para eso.\n\n**6. Redes sociales y consumo pasivo: moderar.**\nDeslizar sin fin no es descanso; es **cansancio disfrazado**. Una hora para los mensajes esenciales, y luego desconecta.\n\nPero atención: **no es rigidez farisaica**. Jesús criticó a los fariseos precisamente por convertir el sábado en una carga. Principios orientadores:\n\n- **Emergencias**: siempre atenderlas. *«Lícito es en los sábados hacer bien»* (Mt 12:12).\n- **Salud**: medicamentos, consultas urgentes: hacerlo.\n- **Necesidades básicas**: calentar la comida, beber, comer: hacerlo.\n- **Cuidar a niños pequeños**: con gracia, es obra de amor.\n\nEl sábado es un marco, no una prisión. Dentro del marco hay espacio para mucha vida buena. Fuera de él, se pierde el propósito.\n\nHacer una **lista personal**, en oración, puede ayudar: *«Lo que voy a hacer en sábado. Lo que voy a dejar para los otros días.»* Y ajustarla con los meses, a medida que aprendes."
+    },
+    {
+     "kind": "reflection",
+     "id": "r6",
+     "title": "Reflexiona",
+     "prompt": "¿Qué hábito del sábado necesitas revisar? Haz una pequeña lista personal."
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Sábado por la noche: despedirlo con bendición",
+   "segments": [
+    {
+     "kind": "bible",
+     "id": "sl92",
+     "title": "Salmos 92:1-4",
+     "reference": "Salmos 92:1-4"
+    },
+    {
+     "kind": "devotional",
+     "id": "dev7",
+     "title": "Despedir el sábado",
+     "body": "Así como entramos con intención, también **salimos** del sábado con intención.\n\nEl Salmo 92 tiene un título hebreo: *«Canción para el día del Sábado»*. La tradición judía lo canta a lo largo del sábado, especialmente al final. El texto:\n\n> «Bueno es alabar á Jehová, y cantar salmos á tu nombre, oh Altísimo; anunciar por la mañana tu misericordia, y tu verdad en las noches… Por cuanto me has alegrado, oh Jehová, con tus obras; en las obras de tus manos me gozo.» (Sal 92:1-4)\n\nUna forma de **despedir** el sábado:\n\n**1. Observar la segunda puesta del sol.**\nAsí como entramos con una, salimos con otra. Asomarse a la ventana. Mirar. Darse cuenta del peso de la semana que va a comenzar.\n\n**2. Una breve reunión familiar.**\nDiez minutos, a la luz de una vela o en un rincón tranquilo de la casa.\n\n**3. Agradecer.**\nReflexionar sobre el sábado que pasó. ¿Qué fue bendición? ¿Qué fue difícil?\n\n**4. Pedir sabiduría para la semana.**\nEl trabajo que empieza mañana, las decisiones, los desafíos. *«Señor, llévanos de la mano.»*\n\n**5. Despedirlo con un himno.**\nUn himno como *«Cuán grande es él»* ayuda.\n\n**6. Un beso, una bendición, un abrazo.**\nEn familia, despedir el sábado con cariño. Seguimos unidos.\n\n**7. Después, poco a poco, volver a la vida normal.**\nNo pasar del sábado directamente a tres horas de series. Una transición suave. Conversaciones breves. Preparar algo para el día siguiente, pero sin prisa.\n\nElena G. de White escribió: *«Hay especial necesidad de cuidarse para no perder el espíritu del sábado en las horas que le siguen inmediatamente.»*\n\nEl sábado nos dio fuerza para la semana. Despedirlo bien **conserva esa fuerza**.\n\nY de viernes a viernes, el ciclo vuelve a empezar. Siete días en los que el corazón aprende a **llevar el ritmo del cielo**.\n\n> «El sábado por causa del hombre es hecho.» (Mr 2:27)\n\nSi este estudio te dio herramientas, úsalas. Si te deja más preguntas, busca una iglesia local. Si ya guardas el sábado hace años y sientes rutina, pide al Espíritu que vuelva a encender la delicia.\n\nEl sábado no es una teoría. Es **tiempo con Dios**. Y todos los que lo prueban lo confirman: es el mejor día de la semana."
+    },
+    {
+     "kind": "reflection",
+     "id": "r7",
+     "title": "Reflexiona",
+     "prompt": "Al cerrar este estudio, ¿qué tres prácticas vas a empezar este mismo fin de semana?"
+    },
+    {
+     "kind": "memory",
+     "id": "m7",
+     "title": "Versículo final",
+     "reference": "Isaías 58:13-14",
+     "text": "Si retrajeres del sábado tu pie, de hacer tu voluntad en mi día santo, y al sábado llamares delicias, santo, glorioso de Jehová; y lo venerares, no haciendo tus caminos, ni buscando tu voluntad, ni hablando tus palabras: Entonces te deleitarás en Jehová; y yo te haré subir sobre las alturas de la tierra, y te daré á comer la heredad de Jacob tu padre: porque la boca de Jehová lo ha hablado."
+    }
+   ]
+  }
+ ]
+}

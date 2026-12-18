@@ -89,11 +89,25 @@ def parse_ref(ref):
     return b, ch, verses
 
 
+_titles = None
+
+
+def verse_text(b, ch, v):
+    global _titles
+    t = book(b)[ch][v - 1]
+    if b == 18 and v == 1:
+        # Os títulos dos Salmos vêm no v. 1; numa citação não fazem falta.
+        if _titles is None:
+            _titles = json.load(open(os.path.join(ROOT, "scripts", "rv1909-titulos-salmos.json"), encoding="utf-8"))
+        title = _titles.get(ch)
+        if title and t.startswith(title):
+            t = t[len(title):].strip()
+    return t
+
+
 def rv_text(ref):
     b, ch, verses = parse_ref(ref)
-    t = " ".join(book(b)[ch][v - 1] for v in verses)
-    # Os títulos dos Salmos vêm no v. 1; numa citação não fazem falta.
-    return t
+    return " ".join(verse_text(b, ch, v) for v in verses)
 
 
 def expand(s, where):

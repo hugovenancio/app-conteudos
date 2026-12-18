@@ -1,0 +1,80 @@
+{
+ "id": "segunda-vinda",
+ "title": "La esperanza de la segunda venida",
+ "subtitle": "Siete días en Apocalipsis",
+ "description": "El regreso de Cristo no es miedo: es esperanza. Siete días mirando al horizonte con las Escrituras en la mano, desde la promesa de Juan 14 hasta la oración final de Apocalipsis.",
+ "author": "App Adventista",
+ "coverGradient": ["#6E7EB5", "#4A5B8F", "#2F3661"],
+ "accent": "#4A5B8F",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": ["segunda-vinda", "profecia"],
+ "badge": "recomendado",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "La promesa",
+   "segments": [
+    {"kind": "bible", "id": "jo14", "title": "Juan 14:1-3", "reference": "Juan 14:1-3"},
+    {"kind": "devotional", "id": "dev1", "title": "«Vendré otra vez, y os tomaré á mí mismo»", "body": "La última noche antes de la cruz, con el corazón de los discípulos destrozado, Jesús hace la promesa más audaz que jamás salió de la boca de un hombre:\n\n> «{{RV:Jn 14:1-3}}» (Jn 14:1-3)\n\nDos frases sostienen toda nuestra esperanza:\n\n**1. «Os tomaré á mí mismo.»** No es el alma la que sube: es Cristo quien desciende a buscarnos. La dirección del movimiento importa. Nosotros lo esperamos; él viene a buscarnos.\n\n**2. «Donde yo estoy, vosotros también estéis.»** El destino final no es un paraíso geográfico: es la presencia de Cristo. El cielo es, ante todo, estar con él.\n\nLa segunda venida no es una idea secundaria en el Nuevo Testamento. Se menciona en **1 de cada 25 versículos**. Toda la fe cristiana se inclina hacia adelante, esperando el regreso del Esposo.\n\nPablo la llama *«aquella esperanza bienaventurada»* (Tit 2:13). Santiago nos pide *«paciencia hasta la venida del Señor»* (Stg 5:7). Pedro nos habla del día en que *«los cielos pasarán con grande estruendo»* (2 P 3:10). Y el propio Apocalipsis, el último libro de la Biblia, termina con una oración: *«Amén, sea así. Ven, Señor Jesús»* (Ap 22:20).\n\nEstos siete días son una mirada al horizonte. No para asustarnos, sino para afirmarnos. Porque la promesa sigue en pie: *«Vendré otra vez.»*"},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "Si creyeras literalmente que Cristo puede regresar este año, ¿qué cambiarías ya la próxima semana?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "Cómo vendrá",
+   "segments": [
+    {"kind": "bible", "id": "mt24a", "title": "Mateo 24:23-31", "reference": "Mateo 24:23-31"},
+    {"kind": "devotional", "id": "dev2", "title": "Literal. Visible. Audible. Gloriosa.", "body": "Hay muchas ideas equivocadas sobre el regreso de Cristo. Películas, libros y telepredicadores han popularizado la teoría del *«rapto secreto»*: la idea de que Cristo vendrá discretamente a buscar a los suyos, dejando que el mundo siga adelante, sin enterarse de su venida, durante siete años.\n\nLa Biblia enseña exactamente lo contrario.\n\n**Cristo vendrá literalmente.** *«{{RV:Hch 1:11}}»* (Hch 1:11). Un Jesús concreto, resucitado, visible.\n\n**Cristo vendrá de forma visible para todos.** *«He aquí que viene con las nubes, y **todo ojo** le verá»* (Ap 1:7). No hay rapto secreto: hay una llegada en gloria.\n\n**Cristo vendrá de forma audible.** *«{{RV:1 Ts 4:16}}»* (1 Ts 4:16). Nada silencioso.\n\n**Cristo vendrá gloriosamente.** *«Cuando el Hijo del hombre venga en su gloria, y todos los santos ángeles con él»* (Mt 25:31). Un acontecimiento cósmico.\n\nY el mismo Jesús nos advirtió contra las imitaciones:\n\n> «{{RV:Mt 24:26-27}}» (Mt 24:26-27)\n\nUn relámpago no puede ser secreto. Llena el cielo, ilumina todo el horizonte. Así es la segunda venida.\n\nNo necesitamos investigar teorías. Necesitamos estar listos. Si Cristo vendrá de la forma en que él mismo dijo, entonces lo que cuenta es **un corazón preparado**, no un calendario descifrado."},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Qué ideas falsas sobre la segunda venida tienes que la Escritura necesita corregir?"}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Las señales de los tiempos",
+   "segments": [
+    {"kind": "bible", "id": "mt24b", "title": "Mateo 24:3-14", "reference": "Mateo 24:3-14"},
+    {"kind": "devotional", "id": "dev3", "title": "Leer los tiempos sin fijar fechas", "body": "Los discípulos hicieron la pregunta que todos queremos hacer: *«¿qué señal habrá de tu venida?»* (Mt 24:3).\n\nJesús respondió con una larga lista (Mateo 24, Marcos 13, Lucas 21): una serie de indicios que, vistos **en conjunto y en aumento**, señalan la hora de su regreso.\n\nEntre ellos:\n\n- **Guerras y rumores de guerras** (v. 6).\n- **Hambres y terremotos en varios lugares** (v. 7).\n- **Persecución de los fieles** (v. 9-10).\n- **Aumento de la maldad y enfriamiento del amor** (v. 12).\n- **El evangelio predicado en todo el mundo por testimonio** (v. 14).\n- **Falsos cristos y falsos profetas** (v. 24).\n\nNinguna de estas cosas, por sí sola, es una señal: toda época tuvo guerras, hambres y terremotos. **Lo que es señal es el aumento.** Jesús lo compara con un parto: *«todas estas cosas, principio de dolores»* (v. 8). Las contracciones se acercan, se intensifican, hasta el momento del nacimiento.\n\nEl apóstol Pablo nos da un cuadro complementario:\n\n> «{{RV:2 Ti 3:1-5}}» (2 Ti 3:1-5)\n\nLa lista no trata solo de catástrofes visibles; trata del estado del corazón humano.\n\nAl leer estos textos, la tentación es fijar fechas. Pero Jesús es muy claro: *«{{RV:Mt 24:36}}»* (Mt 24:36). Los adventistas del séptimo día aprendieron, a lo largo de su historia, a distinguir entre **leer las señales** y **fijar fechas**. Lo primero es sabiduría; lo segundo, presunción.\n\nLa invitación es otra: *«Velad pues»* (Mt 24:42). Leer la Biblia. Guardar el corazón. Vivir la fe. Y esperar.\n\n> «{{RV:Lc 21:28}}» (Lc 21:28)"},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "¿Por qué señales vives demasiado preocupado? ¿Y qué señales del corazón estás ignorando?"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "La resurrección",
+   "segments": [
+    {"kind": "bible", "id": "1ts4", "title": "1 Tesalonicenses 4:13-18", "reference": "1 Tesalonicenses 4:13-18"},
+    {"kind": "devotional", "id": "dev4", "title": "Los muertos en Cristo", "body": "Cuando Pablo escribió a los tesalonicenses, ellos tenían una angustia muy concreta: algunos miembros de su comunidad habían muerto antes del regreso de Cristo. ¿Y si se quedaban atrás?\n\nLa respuesta del apóstol es uno de los pasajes más hermosos del Nuevo Testamento:\n\n> «{{RV:1 Ts 4:13-17}}» (1 Ts 4:13-17)\n\nFíjate en el lenguaje: *«los que duermen»*. La Biblia usa esta imagen para la muerte una y otra vez.\n\n- «David durmió con sus padres» (1 R 2:10).\n- «Muchos de los que duermen en el polvo de la tierra serán despertados, unos para vida eterna» (Dn 12:2).\n- A Lázaro, que había muerto, Jesús lo llamó dormido: *«Lázaro nuestro amigo duerme»* (Jn 11:11).\n- Esteban, apedreado, *«durmió»* (Hch 7:60).\n\nLos adventistas del séptimo día entienden que **el estado de los muertos es un descanso inconsciente** hasta la resurrección. No hay un alma separada flotando. No hay comunicación con los difuntos. La vida viene de Dios en la Creación (*«alentó en su nariz soplo de vida»*, Gn 2:7); cuando esa vida cesa, la persona «duerme» hasta la venida de Cristo.\n\nEsto nos protege de tres engaños:\n- **El espiritismo.** *«{{RV:Ec 9:5}}»* (Ec 9:5).\n- **El miedo al purgatorio.** No hay fuegos intermedios; hay esperanza en el Juez justo.\n- **La nostalgia sin esperanza.** Los que murieron en Cristo no están perdidos: están esperando el llamado del Esposo.\n\nY cuando él llegue, *«los muertos en Cristo resucitarán primero»*. Los primeros en ver a Cristo serán los que durmieron esperándolo.\n\nPara quien llora a alguien que partió en la fe, esta es la promesa: **no es un adiós, es un hasta pronto.**"},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "¿Cómo cambia esta verdad sobre la muerte la forma en que vives hoy, y la forma en que recuerdas a los tuyos que partieron?"}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "Los mensajes de los tres ángeles",
+   "segments": [
+    {"kind": "bible", "id": "ap14", "title": "Apocalipsis 14:6-12", "reference": "Apocalipsis 14:6-12"},
+    {"kind": "devotional", "id": "dev5", "title": "El último llamado al mundo", "body": "Apocalipsis 14 muestra a tres ángeles que vuelan *«por en medio del cielo»*, cada uno con un mensaje urgente para los habitantes de la tierra antes del regreso de Cristo.\n\n**Primer ángel** (v. 6-7):\n\n> «{{RV:Ap 14:6-7}}»\n\nTres llamados en uno: el evangelio eterno, la hora del juicio y la adoración al Creador. Los adventistas ven aquí un llamado a adorar al Dios que creó el mundo en seis días y reposó el séptimo: el corazón del sábado bíblico.\n\n**Segundo ángel** (v. 8):\n\n> «Ha caído, ha caído Babilonia, aquella grande ciudad.»\n\nBabilonia, a lo largo del Apocalipsis, representa un sistema religioso que mezcla verdad y error, y sustituye la Palabra pura de Dios por tradiciones humanas. La invitación es clara en 18:4: *«Salid de ella, pueblo mío.»*\n\n**Tercer ángel** (v. 9-11):\n\n> «Si alguno adora á la bestia y á su imagen, y toma la señal en su frente, ó en su mano, este también beberá del vino de la ira de Dios.»\n\nEs la advertencia más seria de toda la Escritura: cada persona terminará adorando o al Creador o a otro señor. No hay terreno neutral.\n\nY el pasaje culmina con la identidad de los fieles:\n\n> «{{RV:Ap 14:12}}» (v. 12)\n\nGuardan **los mandamientos**, todos, incluido el cuarto, el del sábado. Y tienen **la fe de Jesús**: la confianza en él como Salvador. Es la combinación perfecta del evangelio que predican los adventistas: **la gracia que salva, los mandamientos que guían, la esperanza que impulsa**.\n\nLos adventistas del séptimo día creen que Dios los levantó, como movimiento, para proclamar estos tres mensajes al mundo en los últimos días. No como un grupo superior, sino como un pueblo llamado a entregar una carta de amor de un Padre que no se ha olvidado de sus hijos."},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "Si estos tres mensajes son para el mundo de hoy, ¿qué parte de ellos necesitas escuchar tú primero, antes de compartirla?"}
+   ]
+  },
+  {
+   "day": 6,
+   "title": "Cielos nuevos y tierra nueva",
+   "segments": [
+    {"kind": "bible", "id": "ap21", "title": "Apocalipsis 21:1-7", "reference": "Apocalipsis 21:1-7"},
+    {"kind": "devotional", "id": "dev6", "title": "Todo se hace nuevo", "body": "Después de la segunda venida, la historia no termina: vuelve a empezar.\n\nApocalipsis 21 nos da el vistazo más claro de todo lo que Dios prepara:\n\n> «{{RV:Ap 21:1}} {{RV:Ap 21:3-4}}» (Ap 21:1, 3-4)\n\nNo es una eternidad de nubes. Es una **tierra nueva**: física, concreta, real. Donde se come (Is 65:21), se planta (Is 65:22), se viaja (Is 66:23), se reencuentra a los que amamos.\n\nEl plan de Dios nunca fue salvar almas sin cuerpo. Fue restaurar lo que Adán perdió, e ir todavía más lejos:\n- El **árbol de la vida**, que Adán perdió, reaparece en el centro de la ciudad (Ap 22:2).\n- La **comunión con Dios**, que era al caer la tarde en el huerto, ahora es cara a cara (Ap 22:4).\n- El **sábado**, que siempre fue memorial de la Creación, seguirá celebrándose: *«{{RV:Is 66:23}}»* (Is 66:23).\n\n¿Y qué pasó con el mal? Apocalipsis 20 describe el **milenio** (mil años) y el juicio final:\n\n- Los justos resucitados reinan con Cristo durante mil años (Ap 20:4).\n- Al final, Satanás es destruido para siempre (Ap 20:10).\n- Los impíos reciben el fin que ellos mismos escogieron (Ap 20:14-15). No hay un tormento eterno consciente: hay la **muerte segunda**, que borra el mal del universo para siempre (Mal 4:1, 3).\n\nDios no necesita un infierno eterno para vengarse. Necesita un universo limpio para empezar de nuevo. Y eso es lo que hace.\n\n> «He aquí, yo hago nuevas todas las cosas.» (Ap 21:5)"},
+    {"kind": "reflection", "id": "r6", "title": "Reflexiona", "prompt": "Si tu eternidad será una tierra nueva, concreta, con los que amas, ¿cómo cambia eso tu manera de vivir hoy?"}
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Maranata",
+   "segments": [
+    {"kind": "bible", "id": "ap22", "title": "Apocalipsis 22:6-21", "reference": "Apocalipsis 22:6-21"},
+    {"kind": "devotional", "id": "dev7", "title": "«Ven, Señor Jesús»", "body": "El último capítulo de la Biblia termina como empezó Génesis: con la promesa del árbol de la vida, de la comunión con Dios, del fin de las tinieblas.\n\nPero también termina con urgencia. Tres veces, en menos de quince versículos, Cristo dice:\n\n- *«He aquí, vengo presto»* (Ap 22:7).\n- *«He aquí, yo vengo presto»* (Ap 22:12).\n- *«Ciertamente, vengo en breve»* (Ap 22:20).\n\nY la respuesta de toda la Biblia, después de milenios de expectativa, es la oración más breve y más plena jamás escrita:\n\n> **«Amén, sea así. Ven, Señor Jesús.»** (Ap 22:20)\n\nNo es una oración de miedo. Es una oración de amor, como la de la novia que espera al novio.\n\nLa palabra que usa el apóstol Juan en griego es *«érjou»*: ven. La iglesia primitiva también usaba una palabra aramea: **Maranata**, «el Señor viene» (1 Co 16:22). Era el saludo de los primeros cristianos. Era el eco de la esperanza.\n\nPara los adventistas del séptimo día, *Maranata* sigue siendo el resumen de su identidad. Somos un movimiento profético, de espera activa. No una espera pasiva, sino preparación del corazón, servicio al prójimo, proclamación del evangelio a todo pueblo.\n\nEntonces, ¿qué significa *esperar*?\n\n- **Esperar es vivir como si hoy fuera el último día.** Perdonar. Reconciliarse. Hablar. Amar.\n- **Esperar es vivir como si todavía quedaran cien años.** Plantar. Construir. Educar. Servir.\n- **Esperar es vivir al ritmo de la puesta del sol.** Guardar el sábado. Adorar. Descansar.\n- **Esperar es confiar en la promesa.** «{{RV:Jn 14:3}}» (Jn 14:3).\n\nEstos siete días no son para dejarte ansioso, sino para afirmarte. El Esposo viene. La novia espera. Y la historia tiene un final diseñado por Dios.\n\n*Maranata. Ven, Señor Jesús.*"},
+    {"kind": "reflection", "id": "r7", "title": "Reflexiona", "prompt": "Si tuvieras que resumir en tres palabras lo que estos siete días cambiaron en ti, ¿cuáles serían?"},
+    {"kind": "memory", "id": "m7", "title": "Versículo final", "reference": "Apocalipsis 22:20", "text": "{{RV}}"}
+   ]
+  }
+ ]
+}

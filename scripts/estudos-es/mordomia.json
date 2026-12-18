@@ -1,0 +1,80 @@
+{
+ "id": "mordomia",
+ "title": "Mayordomía: diezmos y vida sencilla",
+ "subtitle": "Siete días sobre lo que es de Dios",
+ "description": "No poseemos: administramos. Siete días sobre el diezmo, las ofrendas, el tiempo, el cuerpo y los talentos. Una libertad que empieza cuando dejamos de llamarnos dueños.",
+ "author": "App Adventista",
+ "coverGradient": ["#9E9960", "#77723F", "#4A462A"],
+ "accent": "#74703E",
+ "onAccent": "#FFFFFF",
+ "duration": 7,
+ "categories": ["mordomia"],
+ "badge": "nova",
+ "language": "es",
+ "days": [
+  {
+   "day": 1,
+   "title": "Todo es del Señor",
+   "segments": [
+    {"kind": "bible", "id": "sl24", "title": "Salmos 24:1", "reference": "Salmos 24:1"},
+    {"kind": "devotional", "id": "dev1", "title": "Punto de partida: no somos dueños", "body": "> **«{{RV:Sal 24:1}}»** (Sal 24:1)\n\nLa Biblia no nos llama propietarios. Nos llama **mayordomos**: administradores de algo que pertenece a otro.\n\n> «¿Qué tienes que no hayas recibido?» (1 Co 4:7)\n\nEl dinero que ganaste vino de capacidades que Dios te dio. La casa donde vives está sobre una tierra que él creó. El cuerpo que te mueve te fue prestado. El tiempo, el talento, los hijos: todo es regalo, no propiedad.\n\nMoisés advirtió a Israel a la entrada de Canaán:\n\n> «{{RV:Dt 8:17-18}}» (Dt 8:17-18)\n\nEl corazón humano olvida rápido. Cuando todo va bien, pensamos: *«todo esto lo conseguí yo»*. La mayordomía es el ejercicio constante de recordar: **todo es suyo, y yo lo cuido en su nombre**.\n\nEsta es la base de toda mayordomía: diezmos, ofrendas, tiempo, cuerpo. Si no es mío, lo administro con fidelidad. Si es mío, lo uso como se me antoja. Todo depende de esa primera decisión.\n\nHoy, mira a tu alrededor. La vida, los bienes, el día de hoy: **¿quién es el dueño?**"},
+    {"kind": "reflection", "id": "r1", "title": "Reflexiona", "prompt": "¿Qué has estado tratando como «tuyo» que, en realidad, es de Dios, que te lo confió?"}
+   ]
+  },
+  {
+   "day": 2,
+   "title": "El diezmo: el 10% que recuerda el 100%",
+   "segments": [
+    {"kind": "bible", "id": "ml3", "title": "Malaquías 3:8-12", "reference": "Malaquías 3:8-12"},
+    {"kind": "devotional", "id": "dev2", "title": "«Traed todos los diezmos al alfolí»", "body": "El diezmo es antiguo. Abraham dio el diezmo a Melquisedec (Gn 14:20). Jacob, en Betel, prometió: *«de todo lo que me dieres, el diezmo lo he de apartar para ti»* (Gn 28:22). Mucho antes de la ley de Moisés, el principio ya estaba ahí.\n\nLa ley lo formalizó:\n\n> «{{RV:Lv 27:30}}» (Lv 27:30)\n\nY Malaquías le dio un tono fuerte:\n\n> «{{RV:Mal 3:8}}» (Mal 3:8)\n\nPero Malaquías también dio la **única promesa bíblica en la que Dios nos invita a probarlo**:\n\n> «{{RV:Mal 3:10}}» (Mal 3:10)\n\nEl diezmo (10%) no es un impuesto. Es una **liturgia económica**: una forma concreta de declarar con regularidad que Dios es primero. El otro 90% es para nosotros, pero **santificado por ese primer 10%**.\n\nEn la Iglesia Adventista, el diezmo sostiene a los pastores, la obra misionera y la enseñanza bíblica. Así es como el mensaje del evangelio llega a personas en Nepal, en Mozambique, en tu propia ciudad.\n\nSi nunca has devuelto el diezmo, empieza. No porque Dios lo necesite, sino porque tú necesitas ejercitar el corazón que dice *«es tuyo, Señor»*."},
+    {"kind": "reflection", "id": "r2", "title": "Reflexiona", "prompt": "¿Devuelves el diezmo con fidelidad? Si no, ¿qué te lo impide? Si sí, ¿lo haces con alegría y no por obligación?"}
+   ]
+  },
+  {
+   "day": 3,
+   "title": "Ofrendas: más allá del diezmo",
+   "segments": [
+    {"kind": "bible", "id": "2co9", "title": "2 Corintios 9:6-8", "reference": "2 Corintios 9:6-8"},
+    {"kind": "devotional", "id": "dev3", "title": "«Dios ama el dador alegre»", "body": "El diezmo es obligación. **Las ofrendas son libertad.**\n\nDespués del diezmo, el cristiano ofrenda según su gratitud. Una ofrenda para la construcción del templo. Una ofrenda misionera. Una ofrenda para quien pasa necesidad.\n\n> «{{RV:2 Co 9:7}}» (2 Co 9:7)\n\nFíjate: *«Dios ama el dador alegre»*. No al que da poco. No al que da mucho. **Al que da con alegría.** El tamaño de la ofrenda no importa; la **disposición del corazón**, sí.\n\nEl ejemplo más pequeño viene de Jesús:\n\n> «{{RV:Mr 12:43-44}}» (Mr 12:43-44)\n\nDos blancas. Unos centavos al valor de hoy. Y Jesús declaró: **fue la mayor ofrenda del día**.\n\nLas ofrendas tienen un secreto espiritual: **curan el corazón del amor al dinero**. Cuando das, el dinero deja de ser un dios y vuelve a su lugar de siervo. Cuanto más das, menos te domina el dinero.\n\n> «Más bienaventurada cosa es dar que recibir.» (Hch 20:35)\n\nElena G. de White: *«Dios no se complace en el corazón que suelta lo que tiene para luego arrepentirse. Él honra al que da de forma espontánea.»*\n\nEmpieza en pequeño, si lo necesitas. Una ofrenda semanal, aunque sea pequeña. Descubrirás que la libertad no está en tener; está en dar."},
+    {"kind": "reflection", "id": "r3", "title": "Reflexiona", "prompt": "¿Cuál fue la última ofrenda que diste con alegría (no por obligación)? ¿Qué sentiste después?"}
+   ]
+  },
+  {
+   "day": 4,
+   "title": "Vida sencilla: libres del apego",
+   "segments": [
+    {"kind": "bible", "id": "1tm6", "title": "1 Timoteo 6:6-10", "reference": "1 Timoteo 6:6-10"},
+    {"kind": "devotional", "id": "dev4", "title": "«Grande granjería es la piedad con contentamiento»", "body": "Pablo escribe una de las frases más subversivas del Nuevo Testamento:\n\n> «{{RV:1 Ti 6:6-8}}» (1 Ti 6:6-8)\n\nEn un mundo que nos enseña que **nunca es suficiente**, Pablo dice: *«sustento y con qué cubrirnos: eso basta.»*\n\nNo es pobreza forzada. Es **sencillez elegida**. El cristiano no anda corriendo detrás de una casa más grande, un auto mejor, más aparatos, más vacaciones exóticas. Está contento con lo suficiente, y ese «suficiente» es más de lo que mucha gente tiene en el mundo.\n\nPablo continúa con una advertencia seria:\n\n> «{{RV:1 Ti 6:9-10}}» (1 Ti 6:9-10)\n\nNo el dinero, sino el **amor** al dinero. El cristiano puede tener éxito económico. Puede tener bienes. Pero su corazón no está ahí.\n\nPrácticas de vida sencilla:\n\n- **Pregúntate antes de comprar:** «¿lo necesito, o solo lo quiero?»\n- **Evita endeudarte.** La deuda es un collar.\n- **Compra menos, pero mejor.** Una cosa buena dura diez años.\n- **Regala lo que no usas.** Ropa guardada, libros sin leer, juguetes olvidados: alguien los necesita.\n- **Celebra lo suficiente.** «Gracias porque hoy tuve qué comer.»\n\nLa vida sencilla no es triste. Es **libre**. Menos cosas que preocupan, menos cosas que guardar, menos cosas que perder. El corazón respira."},
+    {"kind": "reflection", "id": "r4", "title": "Reflexiona", "prompt": "¿Qué estás deseando que en realidad no necesitas? Si lo soltaras, ¿qué ganarías?"}
+   ]
+  },
+  {
+   "day": 5,
+   "title": "El tiempo: una moneda que no se recupera",
+   "segments": [
+    {"kind": "bible", "id": "ef5", "title": "Efesios 5:15-17", "reference": "Efesios 5:15-17"},
+    {"kind": "devotional", "id": "dev5", "title": "«Redimiendo el tiempo»", "body": "> «{{RV:Ef 5:15-16}}» (Ef 5:15-16)\n\nEl verbo «redimir» significa **rescatar, volver a comprar**. El tiempo se escapa. No vuelve. Cada hora mal usada es una hora perdida para siempre.\n\nEl tiempo es **lo único verdaderamente democrático**: el rico y el pobre tienen 24 horas, ni una más, ni una menos. Lo que hacemos con ellas lo cambia todo.\n\nCinco preguntas de mayordomía del tiempo:\n\n1. **¿Cuánto tiempo le doy a Dios cada día?** (Oración, Palabra, sábado.)\n2. **¿Cuánto tiempo le doy a mi familia?** (Sin pantallas, mirándonos a los ojos.)\n3. **¿Cuánto tiempo le doy al trabajo?** (Ni tan poco que sea irresponsable, ni tanto que mate todo lo demás.)\n4. **¿Cuánto tiempo le doy a mi cuerpo?** (Sueño, ejercicio, comidas.)\n5. **¿Cuánto tiempo le doy a lo que no sirve?** (Redes sociales, series, deslizar sin fin.)\n\nSi anotas las horas en una hoja, tendrás una radiografía de tu vida. No te sorprenderá dónde fallas.\n\n> «{{RV:Sal 90:12}}» (Sal 90:12)\n\nElena G. de White: *«El tiempo es demasiado corto para gastarlo en trivialidades. Los días que Dios nos da nos son prestados.»*\n\nEl sábado es el ancla del tiempo cristiano. Una vez por semana le rendimos el reloj a Dios: *«Este día es tuyo.»* Esa entrega orienta los otros seis.\n\nHoy, levántate 15 minutos más temprano. Dale esos minutos a Dios. Verás cómo cambia la textura de todo el día."},
+    {"kind": "reflection", "id": "r5", "title": "Reflexiona", "prompt": "¿En qué horario desperdicias más tiempo? Si «redimieras» esa hora, ¿qué harías con ella?"}
+   ]
+  },
+  {
+   "day": 6,
+   "title": "El cuerpo: un templo que es de Dios",
+   "segments": [
+    {"kind": "bible", "id": "1co6", "title": "1 Corintios 6:19-20", "reference": "1 Corintios 6:19-20"},
+    {"kind": "devotional", "id": "dev6", "title": "«Glorificad pues á Dios en vuestro cuerpo»", "body": "> «{{RV:1 Co 6:19-20}}» (1 Co 6:19-20)\n\nEl cuerpo es mayordomía. No es desechable ni secundario frente al alma. Es donde el alma **vive**, actúa, sirve y ora.\n\nLos adventistas toman en serio esta mayordomía (como vimos en el estudio *Salud y fe*):\n\n- **Alimentación** sencilla, integral, mayormente a base de plantas.\n- **Abstinencia** de alcohol, tabaco, drogas y carnes inmundas.\n- **Ejercicio** regular: el cuerpo fue hecho para moverse.\n- **Descanso**: de 7 a 9 horas de sueño, y el sábado cada semana.\n- **Agua y aire puro**: los dos dones gratuitos más olvidados.\n- **Temperancia**: moderación en lo bueno, abstinencia de lo malo.\n\nNo es ascetismo. Es **amor** al cuerpo que Cristo rescató. El cristiano que abusa de su cuerpo está deshonrando un templo.\n\nPablo recuerda: *«comprados sois por precio»*. Un precio alto: la cruz. Si Cristo pagó tanto por tu cuerpo, no puedes tratarlo como si fuera basura.\n\nTres preguntas diarias:\n\n1. **¿Qué comí hoy?** ¿Me edificó o me desgastó?\n2. **¿Me moví hoy?** ¿Una caminata, trabajo físico, algo?\n3. **¿Voy a dormir bien esta noche?** ¿O me quedaré frente a la pantalla hasta tarde?\n\nEstos pequeños cuidados, sumados durante años, marcan la diferencia entre una vejez lúcida, sirviendo a Dios, y una mediana edad cargada de medicamentos.\n\nElena G. de White escribió: *«Los principios de la verdadera reforma pro salud forman parte de la preparación del pueblo de Dios para el regreso de Cristo.»* Cuidar el cuerpo es una práctica de fe."},
+    {"kind": "reflection", "id": "r6", "title": "Reflexiona", "prompt": "¿En qué hábito del cuerpo estás fallando en la mayordomía? ¿Qué pequeño paso darás esta semana?"}
+   ]
+  },
+  {
+   "day": 7,
+   "title": "Los talentos: la parábola de la responsabilidad",
+   "segments": [
+    {"kind": "bible", "id": "mt25", "title": "Mateo 25:14-30", "reference": "Mateo 25:14-30"},
+    {"kind": "devotional", "id": "dev7", "title": "«Buen siervo y fiel»", "body": "Jesús contó una de las parábolas más directas sobre la mayordomía:\n\nUn hombre se fue de viaje y dejó sus bienes a tres siervos. A uno le dio cinco talentos, a otro dos, a otro uno: **a cada uno conforme a su facultad**. El primero los duplicó. El segundo los duplicó. El tercero enterró el suyo.\n\nCuando el señor volvió, elogió a los que los hicieron fructificar:\n\n> «{{RV:Mt 25:21}}» (Mt 25:21)\n\nPero al que lo enterró:\n\n> «Malo y negligente siervo… Quitadle pues el talento.» (Mt 25:26, 28)\n\nLa parábola tiene tres lecciones:\n\n**1. Cada uno recibe algo distinto.** Unos reciben mucho, otros poco. No tienes que ser predicador de grandes catedrales ni músico famoso. Tienes lo que Dios decidió darte.\n\n**2. La responsabilidad es la misma.** Todos tienen que **multiplicar**. No es opcional. La fe inactiva es fe enterrada.\n\n**3. La pregunta final es «¿qué hiciste con lo tuyo?»**, no «¿cuánto tenías?». El de un talento no fue castigado por tener poco; fue castigado por no usar nada.\n\nLos talentos espirituales son muchos: capacidad de enseñar, de recibir, de cantar, de organizar, de visitar, de orar, de dar, de animar, de dirigir, de crear. Cada iglesia local necesita que cada miembro ejercite el suyo.\n\nPreguntas para hoy:\n\n- **¿Cuál es tu talento?** (Si no lo sabes, pregúntale a alguien cercano.)\n- **¿Lo estás usando para Dios?** (En la iglesia, en la familia, en el trabajo.)\n- **¿O está enterrado?** (El talento que no se usa se atrofia.)\n\nEl estudio termina, pero la mayordomía empieza hoy, en cada decisión: ¿qué hiciste hoy con tu diezmo, tu tiempo, tu cuerpo, tu talento?\n\n> «Comprados sois por precio: glorificad pues á Dios en vuestro cuerpo y en vuestro espíritu, los cuales son de Dios.» (1 Co 6:20)"},
+    {"kind": "reflection", "id": "r7", "title": "Reflexiona", "prompt": "¿Qué talento espiritual te dio Dios que tienes enterrado? ¿Qué harás para desenterrarlo?"},
+    {"kind": "memory", "id": "m7", "title": "Versículo final", "reference": "Salmos 24:1", "text": "{{RV}}"}
+   ]
+  }
+ ]
+}
