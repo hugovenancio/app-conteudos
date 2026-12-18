@@ -244,9 +244,9 @@ E os campos de sempre:
 - `featured` e `order` decidem a ordem na fila (os `featured` primeiro;
   um vídeo `featured` também entra no destaque do topo, se não houver
   `kidsDestaque`).
-- `tier: "plus"` fecha o vídeo para quem não é assinante (com a barreira
-  para adultos); `hidden`, `publishAt` e `unpublishAt` funcionam como nos
-  outros conteúdos.
+- Os vídeos são sempre gratuitos: a app ignora `tier` nos vídeos (mesmo
+  com `"plus"`, ficam abertos para todos). `hidden`, `publishAt` e
+  `unpublishAt` funcionam como nos outros conteúdos.
 
 ```json
 {
