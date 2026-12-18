@@ -208,12 +208,13 @@ grelha: uma grelha nova (`grelha-v2.json`) começa do zero.
 
 | Ficheiro | Formato e tamanho |
 |---|---|
-| Páginas de BD | WebP, ~1080 px de largura, qualidade ~80 (fica ~200 KB por página). |
-| Capa | WebP, vertical 3:4, ~600×800 px. |
-| Destaque (`hero`) | WebP, largo 16:9, ~1280×720 px. |
-| Fundo do áudio | WebP, vertical, ~1080×1920 px. |
-| Áudio | MP3 mono, 64–96 kbps (uma história de 5 minutos fica com 2–3,5 MB). |
-| Ilustração para o conversor | PNG, a imagem original de onde se gera a grelha. |
+| Páginas de BD | WebP vertical, formato de telemóvel (9:19,5): **1080×2340 px**, qualidade ~80 (~200–300 KB por página). As da app têm 853×1844. A página aparece inteira, sem cortes; se a proporção for outra, sobram margens escuras. |
+| Capa | WebP vertical 2:3: **1024×1536 px** (~200 KB). O cartão é um pouco mais largo (1:1,42) e corta cerca de 3% em cima e em baixo: nada importante encostado às margens. |
+| Destaque (`hero`) | WebP horizontal 3:2: **1536×1024 px** (~200 KB). O banner corta cerca de 4% de cada lado: o essencial ao centro. |
+| Fundo do áudio | WebP vertical: **1080×2340 px** (~300 KB). Ocupa o ecrã todo e é cortado para preencher, por isso o essencial fica ao centro. |
+| Áudio | MP3 **mono, 96 kbps, 44,1 kHz** (5 minutos ≈ 3,5 MB). O de David e Golias está em estéreo a 256 kbps (8 MB): para voz, mono a 96 kbps soa igual. |
+| Capa do desenho para pintar | WebP vertical 2:3: **640×960 px** (~50–90 KB). |
+| Ilustração para o conversor | PNG com pelo menos 1024 px de largura, contornos nítidos e cores planas (sem degradês nem texturas). |
 
 Ficheiros mais pequenos descarregam mais depressa e ocupam menos espaço
 no telemóvel das famílias.
