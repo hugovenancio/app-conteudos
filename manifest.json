@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T11:11:25Z",
+  "updatedAt": "2026-12-18T11:52:29Z",
   "hideBundled": [],
   "items": [
     {
@@ -156,6 +156,1896 @@
         "lang": "es",
         "credit": "Dominio público",
         "style": "literal"
+      }
+    },
+    {
+      "id": "caminho-a-cristo-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/caminho-a-cristo-es/es-v1.json"
+      },
+      "title": {
+        "es": "El Camino a Cristo"
+      },
+      "subtitle": {
+        "es": "14 capítulos · Vida cristiana"
+      },
+      "description": {
+        "es": "El pequeño clásico sobre cómo el pecador encuentra a Cristo: arrepentimiento, confesión, consagración, fe y crecimiento. La puerta de entrada a toda la obra de Elena G. de White."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "caminho-a-cristo",
+        "credit": "© Ellen G. White Estate",
+        "year": 1892,
+        "abbrev": "CC",
+        "theme": "cristo",
+        "accent": "#7C4D3F",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "o-maior-discurso-de-cristo-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/o-maior-discurso-de-cristo-es/es-v1.json"
+      },
+      "title": {
+        "es": "El Discurso Maestro de Jesucristo"
+      },
+      "subtitle": {
+        "es": "7 capítulos · El Sermón del Monte"
+      },
+      "description": {
+        "es": "Comentario, versículo por versículo, del Sermón del Monte: las bienaventuranzas, el Padrenuestro, la ley y la gracia."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "o-maior-discurso-de-cristo",
+        "credit": "© Ellen G. White Estate",
+        "year": 1896,
+        "abbrev": "DMJ",
+        "theme": "cristo",
+        "accent": "#4A5870",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "parabolas-de-jesus-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/parabolas-de-jesus-es/es-v1.json"
+      },
+      "title": {
+        "es": "Palabras de Vida del Gran Maestro"
+      },
+      "subtitle": {
+        "es": "30 capítulos · Las parábolas de Jesús"
+      },
+      "description": {
+        "es": "Las parábolas de Cristo explicadas una por una: el sembrador, la oveja perdida, el hijo pródigo, los talentos y muchas más."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "parabolas-de-jesus",
+        "credit": "© Ellen G. White Estate",
+        "year": 1900,
+        "abbrev": "PVGM",
+        "theme": "cristo",
+        "accent": "#6B4D2F",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "historia-da-redencao-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/historia-da-redencao-es/es-v1.json"
+      },
+      "title": {
+        "es": "La Historia de la Redención"
+      },
+      "subtitle": {
+        "es": "68 capítulos · El gran plan de salvación"
+      },
+      "description": {
+        "es": "Un resumen de toda la historia de la redención, desde la caída de Lucifer hasta la tierra nueva."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "historia-da-redencao",
+        "credit": "© Ellen G. White Estate",
+        "year": 1947,
+        "abbrev": "HR",
+        "theme": "conflito",
+        "accent": "#5A3D6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "educacao-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/educacao-es/es-v1.json"
+      },
+      "title": {
+        "es": "La Educación"
+      },
+      "subtitle": {
+        "es": "10 capítulos · Educación cristiana"
+      },
+      "description": {
+        "es": "Los principios de la verdadera educación: el desarrollo armonioso de las facultades físicas, mentales y espirituales."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "educacao",
+        "credit": "© Ellen G. White Estate",
+        "year": 1903,
+        "abbrev": "Ed",
+        "theme": "familia",
+        "accent": "#3A6B4D",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "eventos-finais-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/eventos-finais-es/es-v1.json"
+      },
+      "title": {
+        "es": "Eventos de los Últimos Días"
+      },
+      "subtitle": {
+        "es": "21 capítulos · Los últimos días"
+      },
+      "description": {
+        "es": "Una compilación sobre los acontecimientos finales: las señales, el zarandeo, la ley dominical, el tiempo de angustia y la segunda venida."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "eventos-finais",
+        "credit": "© Ellen G. White Estate",
+        "year": 1992,
+        "abbrev": "EUD",
+        "theme": "profecia",
+        "accent": "#6B2D45",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "conselhos-sobre-mordomia-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/conselhos-sobre-mordomia-es/es-v1.json"
+      },
+      "title": {
+        "es": "Consejos sobre Mayordomía Cristiana"
+      },
+      "subtitle": {
+        "es": "16 capítulos · Mayordomía cristiana"
+      },
+      "description": {
+        "es": "Consejos sobre el diezmo, las ofrendas, el uso del dinero y la fidelidad a Dios en lo material."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "conselhos-sobre-mordomia",
+        "credit": "© Ellen G. White Estate",
+        "year": 1940,
+        "abbrev": "CMC",
+        "theme": "saude",
+        "accent": "#45406B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "servico-cristao-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/servico-cristao-es/es-v1.json"
+      },
+      "title": {
+        "es": "Servicio Cristiano"
+      },
+      "subtitle": {
+        "es": "28 capítulos · Testificar y servir"
+      },
+      "description": {
+        "es": "Consejos para que cada creyente participe en la obra de salvar almas, en su casa, en su barrio y en el mundo."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "servico-cristao",
+        "credit": "© Ellen G. White Estate",
+        "year": 1925,
+        "abbrev": "SC",
+        "theme": "testemunhos",
+        "accent": "#3D5A45",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "primeiros-escritos-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/primeiros-escritos-es/es-v1.json"
+      },
+      "title": {
+        "es": "Primeros Escritos"
+      },
+      "subtitle": {
+        "es": "6 capítulos · Visiones y escritos iniciales"
+      },
+      "description": {
+        "es": "Los primeros escritos de Elena G. de White: sus visiones iniciales y los comienzos del movimiento adventista."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "primeiros-escritos",
+        "credit": "© Ellen G. White Estate",
+        "year": 1882,
+        "abbrev": "PE",
+        "theme": "profecia",
+        "accent": "#3A4D6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "patriarcas-e-profetas-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/patriarcas-e-profetas-es/es-v1.json"
+      },
+      "title": {
+        "es": "Patriarcas y Profetas"
+      },
+      "subtitle": {
+        "es": "75 capítulos · El conflicto de los siglos · 1"
+      },
+      "description": {
+        "es": "De la creación al reinado de David: la historia de los patriarcas y de Israel, a la luz del gran conflicto."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "patriarcas-e-profetas",
+        "credit": "© Ellen G. White Estate",
+        "year": 1890,
+        "abbrev": "PP",
+        "theme": "conflito",
+        "accent": "#6B5A3D",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "profetas-e-reis-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/profetas-e-reis-es/es-v1.json"
+      },
+      "title": {
+        "es": "Profetas y Reyes"
+      },
+      "subtitle": {
+        "es": "62 capítulos · El conflicto de los siglos · 2"
+      },
+      "description": {
+        "es": "De Salomón al regreso del exilio: los profetas, los reyes y el plan de Dios para su pueblo."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "profetas-e-reis",
+        "credit": "© Ellen G. White Estate",
+        "year": 1917,
+        "abbrev": "PR",
+        "theme": "conflito",
+        "accent": "#4D5A6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "desejado-de-todas-as-nacoes-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/desejado-de-todas-as-nacoes-es/es-v1.json"
+      },
+      "title": {
+        "es": "El Deseado de Todas las Gentes"
+      },
+      "subtitle": {
+        "es": "89 capítulos · El conflicto de los siglos · 3"
+      },
+      "description": {
+        "es": "La vida de Jesucristo, desde Belén hasta la ascensión. Uno de los libros más leídos sobre la vida de Cristo."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "desejado-de-todas-as-nacoes",
+        "credit": "© Ellen G. White Estate",
+        "year": 1898,
+        "abbrev": "DTG",
+        "theme": "conflito",
+        "accent": "#4D6B6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "atos-dos-apostolos-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/atos-dos-apostolos-es/es-v1.json"
+      },
+      "title": {
+        "es": "Los Hechos de los Apóstoles"
+      },
+      "subtitle": {
+        "es": "59 capítulos · El conflicto de los siglos · 4"
+      },
+      "description": {
+        "es": "La historia de la iglesia primitiva: Pentecostés, Pedro, Pablo, Juan y la expansión del evangelio."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "atos-dos-apostolos",
+        "credit": "© Ellen G. White Estate",
+        "year": 1911,
+        "abbrev": "HAp",
+        "theme": "conflito",
+        "accent": "#6B4D6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "o-grande-conflito-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/o-grande-conflito-es/es-v1.json"
+      },
+      "title": {
+        "es": "El Conflicto de los Siglos"
+      },
+      "subtitle": {
+        "es": "46 capítulos · El conflicto de los siglos · 5"
+      },
+      "description": {
+        "es": "De la destrucción de Jerusalén a la tierra nueva: la historia de la iglesia y los acontecimientos finales."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "o-grande-conflito",
+        "credit": "© Ellen G. White Estate",
+        "year": 1888,
+        "abbrev": "CS",
+        "theme": "conflito",
+        "accent": "#6B3D3D",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "ciencia-do-bom-viver-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/ciencia-do-bom-viver-es/es-v1.json"
+      },
+      "title": {
+        "es": "El Ministerio de Curación"
+      },
+      "subtitle": {
+        "es": "44 capítulos · Salud y curación"
+      },
+      "description": {
+        "es": "El ministerio de curación de Cristo y los principios de la vida sana: alimentación, hogar, trabajo y confianza en Dios."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "ciencia-do-bom-viver",
+        "credit": "© Ellen G. White Estate",
+        "year": 1905,
+        "abbrev": "MC",
+        "theme": "saude",
+        "accent": "#4D6B4D",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "lar-adventista-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/lar-adventista-es/es-v1.json"
+      },
+      "title": {
+        "es": "El Hogar Cristiano"
+      },
+      "subtitle": {
+        "es": "19 capítulos · La familia"
+      },
+      "description": {
+        "es": "Consejos para el hogar cristiano: el matrimonio, la crianza de los hijos, la administración del hogar y la vida en familia."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "lar-adventista",
+        "credit": "© Ellen G. White Estate",
+        "year": 1952,
+        "abbrev": "HC",
+        "theme": "familia",
+        "accent": "#6B4D3D",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "orientacao-da-crianca-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/orientacao-da-crianca-es/es-v1.json"
+      },
+      "title": {
+        "es": "Conducción del Niño"
+      },
+      "subtitle": {
+        "es": "22 capítulos · La familia"
+      },
+      "description": {
+        "es": "Consejos para padres y educadores sobre la formación de los niños, desde la cuna hasta la juventud."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "orientacao-da-crianca",
+        "credit": "© Ellen G. White Estate",
+        "year": 1954,
+        "abbrev": "CN",
+        "theme": "familia",
+        "accent": "#6B5A4D",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "mensagens-escolhidas-1-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/mensagens-escolhidas-1-es/es-v1.json"
+      },
+      "title": {
+        "es": "Mensajes Selectos, tomo 1"
+      },
+      "subtitle": {
+        "es": "6 capítulos · Mensajes selectos · 1"
+      },
+      "description": {
+        "es": "Artículos y manuscritos sobre la inspiración, la justificación por la fe, la naturaleza de Cristo y otros temas."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "mensagens-escolhidas-1",
+        "credit": "© Ellen G. White Estate",
+        "year": 1958,
+        "abbrev": "1MS",
+        "theme": "testemunhos",
+        "accent": "#3D4D6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "mensagens-escolhidas-2-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/mensagens-escolhidas-2-es/es-v1.json"
+      },
+      "title": {
+        "es": "Mensajes Selectos, tomo 2"
+      },
+      "subtitle": {
+        "es": "13 capítulos · Mensajes selectos · 2"
+      },
+      "description": {
+        "es": "Artículos y manuscritos sobre el fanatismo, la salud, la enfermedad y la vida cristiana."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "mensagens-escolhidas-2",
+        "credit": "© Ellen G. White Estate",
+        "year": 1958,
+        "abbrev": "2MS",
+        "theme": "testemunhos",
+        "accent": "#3D6B5A",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "mensagens-escolhidas-3-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/mensagens-escolhidas-3-es/es-v1.json"
+      },
+      "title": {
+        "es": "Mensajes Selectos, tomo 3"
+      },
+      "subtitle": {
+        "es": "16 capítulos · Mensajes selectos · 3"
+      },
+      "description": {
+        "es": "Artículos y manuscritos sobre la historia de la iglesia, la obra profética y los acontecimientos finales."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "mensagens-escolhidas-3",
+        "credit": "© Ellen G. White Estate",
+        "year": 1980,
+        "abbrev": "3MS",
+        "theme": "testemunhos",
+        "accent": "#5A3D6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "mente-carater-e-personalidade-1-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/mente-carater-e-personalidade-1-es/es-v1.json"
+      },
+      "title": {
+        "es": "Mente, Carácter y Personalidad, tomo 1"
+      },
+      "subtitle": {
+        "es": "9 capítulos · Mente, carácter y personalidad · 1"
+      },
+      "description": {
+        "es": "Principios sobre la mente, las emociones y el desarrollo del carácter."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "mente-carater-e-personalidade-1",
+        "credit": "© Ellen G. White Estate",
+        "year": 1977,
+        "abbrev": "1MCP",
+        "theme": "familia",
+        "accent": "#4D3D6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "mente-carater-e-personalidade-2-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/mente-carater-e-personalidade-2-es/es-v1.json"
+      },
+      "title": {
+        "es": "Mente, Carácter y Personalidad, tomo 2"
+      },
+      "subtitle": {
+        "es": "10 capítulos · Mente, carácter y personalidad · 2"
+      },
+      "description": {
+        "es": "Principios sobre la salud mental, las relaciones y la vida espiritual."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "mente-carater-e-personalidade-2",
+        "credit": "© Ellen G. White Estate",
+        "year": 1977,
+        "abbrev": "2MCP",
+        "theme": "familia",
+        "accent": "#6B3D5A",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "mensagens-aos-jovens-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/mensagens-aos-jovens-es/es-v1.json"
+      },
+      "title": {
+        "es": "Mensajes para los Jóvenes"
+      },
+      "subtitle": {
+        "es": "16 capítulos · Para los jóvenes"
+      },
+      "description": {
+        "es": "Consejos a los jóvenes sobre la fe, la educación, las amistades, la diversión y el servicio."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "mensagens-aos-jovens",
+        "credit": "© Ellen G. White Estate",
+        "year": 1930,
+        "abbrev": "MJ",
+        "theme": "familia",
+        "accent": "#5A6B3D",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "conselhos-sobre-saude-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/conselhos-sobre-saude-es/es-v1.json"
+      },
+      "title": {
+        "es": "Consejos sobre la Salud"
+      },
+      "subtitle": {
+        "es": "14 capítulos · Salud"
+      },
+      "description": {
+        "es": "Consejos sobre la salud, la obra médica y los principios de vida sana."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "conselhos-sobre-saude",
+        "credit": "© Ellen G. White Estate",
+        "year": 1923,
+        "abbrev": "CSS",
+        "theme": "saude",
+        "accent": "#4D6B45",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "testemunhos-seletos-1-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/testemunhos-seletos-1-es/es-v1.json"
+      },
+      "title": {
+        "es": "Joyas de los Testimonios, tomo 1"
+      },
+      "subtitle": {
+        "es": "113 capítulos · Joyas de los testimonios · 1"
+      },
+      "description": {
+        "es": "Selección de los Testimonios para la iglesia."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "testemunhos-seletos-1",
+        "credit": "© Ellen G. White Estate",
+        "year": 1957,
+        "abbrev": "1JT",
+        "theme": "testemunhos",
+        "accent": "#3D5A6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "testemunhos-seletos-2-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/testemunhos-seletos-2-es/es-v1.json"
+      },
+      "title": {
+        "es": "Joyas de los Testimonios, tomo 2"
+      },
+      "subtitle": {
+        "es": "81 capítulos · Joyas de los testimonios · 2"
+      },
+      "description": {
+        "es": "Selección de los Testimonios para la iglesia."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "testemunhos-seletos-2",
+        "credit": "© Ellen G. White Estate",
+        "year": 1958,
+        "abbrev": "2JT",
+        "theme": "testemunhos",
+        "accent": "#5A3D5A",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "testemunhos-seletos-3-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/testemunhos-seletos-3-es/es-v1.json"
+      },
+      "title": {
+        "es": "Joyas de los Testimonios, tomo 3"
+      },
+      "subtitle": {
+        "es": "81 capítulos · Joyas de los testimonios · 3"
+      },
+      "description": {
+        "es": "Selección de los Testimonios para la iglesia."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "testemunhos-seletos-3",
+        "credit": "© Ellen G. White Estate",
+        "year": 1949,
+        "abbrev": "3JT",
+        "theme": "testemunhos",
+        "accent": "#3D6B45",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "evangelismo-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/evangelismo-es/es-v1.json"
+      },
+      "title": {
+        "es": "El Evangelismo"
+      },
+      "subtitle": {
+        "es": "21 capítulos · Evangelismo"
+      },
+      "description": {
+        "es": "Consejos sobre la predicación pública, el trabajo personal y los métodos de evangelización."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "evangelismo",
+        "credit": "© Ellen G. White Estate",
+        "year": 1946,
+        "abbrev": "Ev",
+        "theme": "testemunhos",
+        "accent": "#6B4D45",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "lideranca-crista-es",
+      "kind": "book",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "livros/lideranca-crista-es/es-v1.json"
+      },
+      "title": {
+        "es": "Liderazgo Cristiano"
+      },
+      "subtitle": {
+        "es": "4 capítulos · Liderazgo cristiano"
+      },
+      "description": {
+        "es": "Consejos para quienes dirigen en la iglesia: humildad, consejo, unidad y servicio."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "lideranca-crista",
+        "credit": "© Ellen G. White Estate",
+        "year": 2000,
+        "abbrev": "LC",
+        "theme": "testemunhos",
+        "accent": "#3D4D5A",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "filhos-filhas-deus-es",
+      "kind": "devotional",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "devocionais/filhos-filhas-deus-es/es-v1.json"
+      },
+      "title": {
+        "es": "Hijos e Hijas de Dios"
+      },
+      "subtitle": {
+        "es": "Matutina · 366 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias sobre lo que significa ser hijo o hija de Dios."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "filhos-filhas-deus",
+        "credit": "© Ellen G. White Estate",
+        "year": 1956,
+        "abbrev": "HHD",
+        "accent": "#1F4750",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "maranata-es",
+      "kind": "devotional",
+      "tier": "plus",
+      "version": 1,
+      "files": {
+        "es": "devocionais/maranata-es/es-v1.json"
+      },
+      "title": {
+        "es": "¡Maranata: el Señor viene!"
+      },
+      "subtitle": {
+        "es": "Matutina · 365 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias sobre la segunda venida y la preparación para el encuentro con Cristo."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "maranata",
+        "credit": "© Ellen G. White Estate",
+        "year": 1976,
+        "abbrev": "MSV",
+        "accent": "#3F2F4F",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "refletindo-cristo-es",
+      "kind": "devotional",
+      "tier": "plus",
+      "version": 1,
+      "files": {
+        "es": "devocionais/refletindo-cristo-es/es-v1.json"
+      },
+      "title": {
+        "es": "Reflejemos a Jesús"
+      },
+      "subtitle": {
+        "es": "Matutina · 365 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias sobre reflejar el carácter de Cristo en la vida diaria."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "refletindo-cristo",
+        "credit": "© Ellen G. White Estate",
+        "year": 1986,
+        "abbrev": "RJ",
+        "accent": "#8E5234",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "este-dia-com-deus-es",
+      "kind": "devotional",
+      "tier": "plus",
+      "version": 1,
+      "files": {
+        "es": "devocionais/este-dia-com-deus-es/es-v1.json"
+      },
+      "title": {
+        "es": "Cada día con Dios"
+      },
+      "subtitle": {
+        "es": "Matutina · 366 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias tomadas de los diarios y cartas de Elena G. de White, con su experiencia día a día."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "este-dia-com-deus",
+        "credit": "© Ellen G. White Estate",
+        "year": 1979,
+        "abbrev": "CDCD",
+        "accent": "#A8693A",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "para-conhece-lo-es",
+      "kind": "devotional",
+      "tier": "plus",
+      "version": 1,
+      "files": {
+        "es": "devocionais/para-conhece-lo-es/es-v1.json"
+      },
+      "title": {
+        "es": "A fin de conocerle"
+      },
+      "subtitle": {
+        "es": "Matutina · 365 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias para conocer mejor a Jesús: su vida, su obra y su amor."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "para-conhece-lo",
+        "credit": "© Ellen G. White Estate",
+        "year": 1964,
+        "abbrev": "AFC",
+        "accent": "#3F5A7C",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "nos-lugares-celestiais-es",
+      "kind": "devotional",
+      "tier": "plus",
+      "version": 1,
+      "files": {
+        "es": "devocionais/nos-lugares-celestiais-es/es-v1.json"
+      },
+      "title": {
+        "es": "En los lugares celestiales"
+      },
+      "subtitle": {
+        "es": "Matutina · 366 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias sobre la vida cristiana vivida en comunión con Cristo."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "nos-lugares-celestiais",
+        "credit": "© Ellen G. White Estate",
+        "year": 1967,
+        "abbrev": "ELC",
+        "accent": "#4D6B8A",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "cristo-triunfante-es",
+      "kind": "devotional",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "devocionais/cristo-triunfante-es/es-v1.json"
+      },
+      "title": {
+        "es": "Cristo triunfante"
+      },
+      "subtitle": {
+        "es": "Matutina · 366 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias que recorren el gran conflicto, de la creación a la victoria final de Cristo."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "cristo-triunfante",
+        "credit": "© Ellen G. White Estate",
+        "year": 2001,
+        "abbrev": "CT",
+        "accent": "#7C3F4D",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "maravilhosa-graca-de-deus-es",
+      "kind": "devotional",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "devocionais/maravilhosa-graca-de-deus-es/es-v1.json"
+      },
+      "title": {
+        "es": "La maravillosa gracia de Dios"
+      },
+      "subtitle": {
+        "es": "Matutina · 365 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias sobre la gracia de Dios que salva y transforma."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "maravilhosa-graca-de-deus",
+        "credit": "© Ellen G. White Estate",
+        "year": 1973,
+        "abbrev": "MGD",
+        "accent": "#7A4D6B",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "fe-pela-qual-eu-vivo-es",
+      "kind": "devotional",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "devocionais/fe-pela-qual-eu-vivo-es/es-v1.json"
+      },
+      "title": {
+        "es": "La fe por la cual vivo"
+      },
+      "subtitle": {
+        "es": "Matutina · 365 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias sobre las grandes verdades de la fe adventista."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "fe-pela-qual-eu-vivo",
+        "credit": "© Ellen G. White Estate",
+        "year": 1958,
+        "abbrev": "FV",
+        "accent": "#5A6B3F",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "recebereis-poder-es",
+      "kind": "devotional",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "devocionais/recebereis-poder-es/es-v1.json"
+      },
+      "title": {
+        "es": "Recibiréis poder"
+      },
+      "subtitle": {
+        "es": "Matutina · 366 lecturas"
+      },
+      "description": {
+        "es": "Lecturas diarias sobre el Espíritu Santo y su obra en la vida del creyente."
+      },
+      "author": "Elena G. de White",
+      "extra": {
+        "editionOf": "recebereis-poder",
+        "credit": "© Ellen G. White Estate",
+        "year": 1955,
+        "abbrev": "RP",
+        "accent": "#2F6B78",
+        "onAccent": "#FFFFFF"
+      }
+    },
+    {
+      "id": "10-mandamentos-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/10-mandamentos-es/es-v1.json"
+      },
+      "title": {
+        "es": "Los 10 Mandamentos"
+      },
+      "description": {
+        "es": "Diez días recorriendo la Ley que Dios entregó en el Sinaí, a la luz del Evangelio. Cada mandamiento es un espejo y una invitación: a descubrir quiénes somos y Quién nos ama."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "10-mandamentos",
+        "accent": "#3D4250",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#6A7082",
+          "#3D4250",
+          "#2A2F3A"
+        ],
+        "duration": 10,
+        "categories": [
+          "graca",
+          "biblia"
+        ]
+      },
+      "subtitle": {
+        "es": "La ley escrita en el corazón"
+      }
+    },
+    {
+      "id": "7-igrejas-apocalipse-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/7-igrejas-apocalipse-es/es-v1.json"
+      },
+      "title": {
+        "es": "Las 7 iglesias del Apocalipsis"
+      },
+      "description": {
+        "es": "Las cartas a las siete iglesias no son solo del primer siglo: son épocas de la iglesia a lo largo de la historia y un espejo del corazón de cada cristiano. Siete días, siete autorretratos."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "7-igrejas-apocalipse",
+        "accent": "#5B4890",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#6E5B9F",
+          "#493B73",
+          "#2E2250"
+        ],
+        "duration": 7,
+        "categories": [
+          "profecia",
+          "biblia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días en Apocalipsis 2-3"
+      }
+    },
+    {
+      "id": "baptismo-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/baptismo-es/es-v1.json"
+      },
+      "title": {
+        "es": "Bautismo: morir para vivir"
+      },
+      "description": {
+        "es": "El bautismo no es un final, es un comienzo. Cinco días para redescubrir por qué el agua es tumba y vientre a la vez: muere un yo, nace otro, y el Espíritu Santo escribe la segunda historia."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "baptismo",
+        "accent": "#2F7EA8",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#6BA5C7",
+          "#3E8CB5",
+          "#1F5878"
+        ],
+        "duration": 5,
+        "categories": [
+          "mordomia",
+          "graca"
+        ]
+      },
+      "subtitle": {
+        "es": "Cinco días sobre la nueva vida en Cristo"
+      }
+    },
+    {
+      "id": "casamento-cristao-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/casamento-cristao-es/es-v1.json"
+      },
+      "title": {
+        "es": "Matrimonio cristiano"
+      },
+      "description": {
+        "es": "Edificar la casa sobre la roca. Siete días dedicados a las parejas sobre comunicación, conflicto, intimidad, finanzas, liderazgo espiritual y afecto diario, a la luz de la Palabra."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "casamento-cristao",
+        "accent": "#A95C38",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#E8B28F",
+          "#C97654",
+          "#7F3A1E"
+        ],
+        "duration": 7,
+        "categories": [
+          "familia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días para parejas"
+      }
+    },
+    {
+      "id": "daniel-profecias-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/daniel-profecias-es/es-v1.json"
+      },
+      "title": {
+        "es": "Daniel: reinos, bestias y profecía"
+      },
+      "description": {
+        "es": "La estatua de Nabucodonosor, las cuatro bestias, los 2300 días, las 70 semanas, el rey del norte. Doce días en el libro que abrió la ventana de la profecía bíblica para los últimos días."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "daniel-profecias",
+        "accent": "#7A6934",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#8A7B45",
+          "#5A4A22",
+          "#2E2210"
+        ],
+        "duration": 12,
+        "categories": [
+          "profecia",
+          "biblia"
+        ]
+      },
+      "subtitle": {
+        "es": "Doce días en Daniel"
+      }
+    },
+    {
+      "id": "deus-calado-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/deus-calado-es/es-v1.json"
+      },
+      "title": {
+        "es": "Cuando Dios parece callar"
+      },
+      "description": {
+        "es": "Job sin respuesta. Jeremías ante un pueblo que no escucha. Habacuc preguntando por qué. Pablo con un aguijón que no se va. Jesús en Getsemaní. Siete días sobre perseverar cuando Dios parece lejano."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "deus-calado",
+        "accent": "#4E5968",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#8A95A3",
+          "#5A6474",
+          "#2E3744"
+        ],
+        "duration": 7,
+        "categories": [
+          "oracao"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días en el silencio"
+      }
+    },
+    {
+      "id": "dom-profetico-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/dom-profetico-es/es-v1.json"
+      },
+      "title": {
+        "es": "El don profético: Elena G. de White"
+      },
+      "description": {
+        "es": "La Biblia anuncia el don profético para los últimos días. Siete días para entender su base bíblica, quién fue Elena G. de White y cómo leer sus obras manteniendo la Biblia como la luz mayor."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "dom-profetico",
+        "accent": "#5D556E",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#766F88",
+          "#4E4860",
+          "#2B2538"
+        ],
+        "duration": 7,
+        "categories": [
+          "egw",
+          "biblia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días sobre un don bíblico"
+      }
+    },
+    {
+      "id": "educar-filhos-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/educar-filhos-es/es-v1.json"
+      },
+      "title": {
+        "es": "Educar a los hijos para Cristo"
+      },
+      "description": {
+        "es": "Desde el primer día de la infancia hasta la decisión adulta de la fe. Siete días para padres: formación espiritual, disciplina con gracia, pantallas, adolescencia, oración por los hijos y la transmisión de la fe a las generaciones."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "educar-filhos",
+        "accent": "#B27420",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#F0C48F",
+          "#D48A28",
+          "#8E5512"
+        ],
+        "duration": 7,
+        "categories": [
+          "familia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días para padres"
+      }
+    },
+    {
+      "id": "espirito-santo-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/espirito-santo-es/es-v1.json"
+      },
+      "title": {
+        "es": "El Espíritu Santo: presencia y poder"
+      },
+      "description": {
+        "es": "No una fuerza impersonal, no una influencia: una Persona. Siete días para conocer al Espíritu Santo que Cristo prometió: el que convence, enseña, consuela y capacita."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "espirito-santo",
+        "accent": "#C97B2E",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#E8A55B",
+          "#C97B2E",
+          "#8C4D10"
+        ],
+        "duration": 7,
+        "categories": [
+          "espirito-santo"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días con el Consolador"
+      }
+    },
+    {
+      "id": "familia-segundo-deus-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/familia-segundo-deus-es/es-v1.json"
+      },
+      "title": {
+        "es": "La familia según Dios"
+      },
+      "description": {
+        "es": "Antes de que existiera la iglesia, había un huerto y una pareja. Siete días para reconstruir el hogar cristiano: el matrimonio, los hijos, los padres, la casa como santuario de lo cotidiano."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "familia-segundo-deus",
+        "accent": "#B27420",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#F0C48F",
+          "#D48A28",
+          "#8E5512"
+        ],
+        "duration": 7,
+        "categories": [
+          "familia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días sobre el primer santuario"
+      }
+    },
+    {
+      "id": "grande-conflito-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/grande-conflito-es/es-v1.json"
+      },
+      "title": {
+        "es": "El gran conflicto: Cristo y Satanás"
+      },
+      "description": {
+        "es": "Desde la rebelión en el cielo hasta los cielos nuevos y la tierra nueva. Diez días leyendo la historia del mundo a través del lente del conflicto cósmico, y descubriendo que el desenlace ya está escrito."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "grande-conflito",
+        "accent": "#7B2C34",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#8E3B3F",
+          "#5A1F28",
+          "#2D0C12"
+        ],
+        "duration": 10,
+        "categories": [
+          "profecia",
+          "egw"
+        ],
+        "publisher": "Inspirado en El conflicto de los siglos (Elena G. de White)"
+      },
+      "subtitle": {
+        "es": "Diez días en la gran historia"
+      }
+    },
+    {
+      "id": "milenio-nova-terra-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/milenio-nova-terra-es/es-v1.json"
+      },
+      "title": {
+        "es": "El milenio y la tierra nueva"
+      },
+      "description": {
+        "es": "¿Qué sucede después de que Cristo vuelva? Los mil años (Ap 20), el juicio final, la destrucción del pecado y, por fin, una tierra nueva. Siete días mirando más allá del horizonte."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "milenio-nova-terra",
+        "accent": "#3F74A0",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#7BB0D4",
+          "#4A85B0",
+          "#24517E"
+        ],
+        "duration": 7,
+        "categories": [
+          "segunda-vinda",
+          "profecia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días después de la segunda venida"
+      }
+    },
+    {
+      "id": "mordomia-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/mordomia-es/es-v1.json"
+      },
+      "title": {
+        "es": "Mayordomía: diezmos y vida sencilla"
+      },
+      "description": {
+        "es": "No poseemos: administramos. Siete días sobre el diezmo, las ofrendas, el tiempo, el cuerpo y los talentos. Una libertad que empieza cuando dejamos de llamarnos dueños."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "mordomia",
+        "accent": "#74703E",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#9E9960",
+          "#77723F",
+          "#4A462A"
+        ],
+        "duration": 7,
+        "categories": [
+          "mordomia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días sobre lo que es de Dios"
+      }
+    },
+    {
+      "id": "oracao-move-ceu-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/oracao-move-ceu-es/es-v1.json"
+      },
+      "title": {
+        "es": "La oración que mueve el cielo"
+      },
+      "description": {
+        "es": "El Padrenuestro como mapa, la intercesión como arma, el silencio como encuentro. Cinco días breves que devuelven a la oración su lugar de respiración del alma."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "oracao-move-ceu",
+        "accent": "#2E8F82",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#BCE3DF",
+          "#99D8D2",
+          "#62B4AB"
+        ],
+        "duration": 5,
+        "categories": [
+          "oracao"
+        ]
+      },
+      "subtitle": {
+        "es": "Cinco días de conversación con el Padre"
+      }
+    },
+    {
+      "id": "orar-com-salmos-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/orar-com-salmos-es/es-v1.json"
+      },
+      "title": {
+        "es": "Orar con los Salmos"
+      },
+      "description": {
+        "es": "Los Salmos son el libro de oración que Dios mismo nos dio. Diez días orando con David: lamento, confesión, confianza, angustia, alabanza. Tu voz en la voz de él."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "orar-com-salmos",
+        "accent": "#2E8F82",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#BCE3DF",
+          "#62B4AB",
+          "#2E8F82"
+        ],
+        "duration": 10,
+        "categories": [
+          "oracao",
+          "biblia"
+        ]
+      },
+      "subtitle": {
+        "es": "Diez salmos como oraciones personales"
+      }
+    },
+    {
+      "id": "passos-para-cristo-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/passos-para-cristo-es/es-v1.json"
+      },
+      "title": {
+        "es": "El camino a Cristo"
+      },
+      "description": {
+        "es": "El clásico que abrió el camino de la fe a millones. Trece capítulos breves que acompañan al alma desde el descubrimiento del amor de Dios hasta la alegría de vivir en Cristo."
+      },
+      "author": "Ellen G. White",
+      "extra": {
+        "editionOf": "passos-para-cristo",
+        "accent": "#7A5A14",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#E0BA7A",
+          "#C9A05C",
+          "#7A5A14"
+        ],
+        "duration": 13,
+        "categories": [
+          "graca",
+          "egw"
+        ],
+        "publisher": "Adaptación condensada en español a partir del original en inglés (1892), de dominio público."
+      },
+      "subtitle": {
+        "es": "Elena G. de White"
+      }
+    },
+    {
+      "id": "proverbios-30d-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/proverbios-30d-es/es-v1.json"
+      },
+      "title": {
+        "es": "30 días en Proverbios"
+      },
+      "description": {
+        "es": "La sabiduría del libro más práctico de la Biblia, repartida en 30 días de lectura. Sin devocional: solo el texto, una pregunta y tiempo para meditar."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "proverbios-30d",
+        "accent": "#8E5234",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#EDC4AC",
+          "#DBAA91",
+          "#A67658"
+        ],
+        "duration": 30,
+        "categories": [
+          "biblia"
+        ]
+      },
+      "subtitle": {
+        "es": "Un capítulo por día"
+      }
+    },
+    {
+      "id": "sabado-como-guardar-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/sabado-como-guardar-es/es-v1.json"
+      },
+      "title": {
+        "es": "Cómo guardar el sábado"
+      },
+      "description": {
+        "es": "Un manual sencillo del sábado: la preparación del viernes, la bienvenida a la puesta del sol, el culto en casa, las comidas, qué hacer y qué no hacer. Para quien quiere vivir el sábado, no solo conocerlo."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "sabado-como-guardar",
+        "accent": "#8E6A3E",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#D6C5A0",
+          "#B29672",
+          "#6C5436"
+        ],
+        "duration": 7,
+        "categories": [
+          "sabado"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días prácticos"
+      }
+    },
+    {
+      "id": "sabado-criacao-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/sabado-criacao-es/es-v1.json"
+      },
+      "title": {
+        "es": "El sábado en la Creación"
+      },
+      "description": {
+        "es": "Antes de que existiera Israel, había un huerto. Siete días para redescubrir el sábado como memorial de la Creación literal en seis días, y por qué eso lo cambia todo frente al evolucionismo, en la identidad y en la fe."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "sabado-criacao",
+        "accent": "#1F4750",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#3F7A86",
+          "#1F4750",
+          "#0E2A33"
+        ],
+        "duration": 7,
+        "categories": [
+          "sabado",
+          "biblia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días en Génesis 1 y 2"
+      }
+    },
+    {
+      "id": "sabado-deleite-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/sabado-deleite-es/es-v1.json"
+      },
+      "title": {
+        "es": "El sábado como delicia"
+      },
+      "description": {
+        "es": "Cinco días para redescubrir el sábado, desde la Creación hasta la eternidad. Una pausa que Dios nos ofreció, no para limitarnos, sino para liberarnos."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "sabado-deleite",
+        "accent": "#1F4750",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#3F7A86",
+          "#1F4750",
+          "#0E2A33"
+        ],
+        "duration": 5,
+        "categories": [
+          "sabado"
+        ]
+      },
+      "subtitle": {
+        "es": "El corazón del cuarto mandamiento"
+      }
+    },
+    {
+      "id": "santuario-celestial-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/santuario-celestial-es/es-v1.json"
+      },
+      "title": {
+        "es": "El santuario celestial"
+      },
+      "description": {
+        "es": "Del tabernáculo del desierto al santuario en los cielos: un solo plan de salvación. Nueve días sobre el ministerio de Cristo como Sumo Sacerdote, el juicio investigador y el día de la expiación."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "santuario-celestial",
+        "accent": "#4B4075",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#5E5489",
+          "#3E3564",
+          "#1F1A3D"
+        ],
+        "duration": 9,
+        "categories": [
+          "profecia",
+          "graca"
+        ]
+      },
+      "subtitle": {
+        "es": "Nueve días en el corazón de la profecía"
+      }
+    },
+    {
+      "id": "saude-fe-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/saude-fe-es/es-v1.json"
+      },
+      "title": {
+        "es": "Salud y fe"
+      },
+      "description": {
+        "es": "Siete días sobre el mensaje adventista de la salud. De la alimentación al descanso, del agua a la confianza: principios sencillos que Dios diseñó para nuestra vida."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "saude-fe",
+        "accent": "#2E9588",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#4FB2A4",
+          "#2E9588",
+          "#1E6B5E"
+        ],
+        "duration": 7,
+        "categories": [
+          "saude"
+        ],
+        "publisher": "Incluye ideas de El ministerio de curación (Elena G. de White)"
+      },
+      "subtitle": {
+        "es": "El cuerpo como templo"
+      }
+    },
+    {
+      "id": "segunda-vinda-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/segunda-vinda-es/es-v1.json"
+      },
+      "title": {
+        "es": "La esperanza de la segunda venida"
+      },
+      "description": {
+        "es": "El regreso de Cristo no es miedo: es esperanza. Siete días mirando al horizonte con las Escrituras en la mano, desde la promesa de Juan 14 hasta la oración final de Apocalipsis."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "segunda-vinda",
+        "accent": "#4A5B8F",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#6E7EB5",
+          "#4A5B8F",
+          "#2F3661"
+        ],
+        "duration": 7,
+        "categories": [
+          "segunda-vinda",
+          "profecia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días en Apocalipsis"
+      }
+    },
+    {
+      "id": "sinais-tempos-es",
+      "kind": "study",
+      "tier": "free",
+      "version": 1,
+      "files": {
+        "es": "estudos/sinais-tempos-es/es-v1.json"
+      },
+      "title": {
+        "es": "Señales de los tiempos"
+      },
+      "description": {
+        "es": "Guerras, apostasía, crisis moral, predicación a todas las naciones. Siete días leyendo Mateo 24, Lucas 21 y 2 Pedro 3 con el periódico en la mano: sin fijar fechas, pero sin cerrar los ojos."
+      },
+      "author": "App Adventista",
+      "extra": {
+        "editionOf": "sinais-tempos",
+        "accent": "#3F5382",
+        "onAccent": "#FFFFFF",
+        "coverGradient": [
+          "#4A5E8C",
+          "#2E3D5E",
+          "#151E32"
+        ],
+        "duration": 7,
+        "categories": [
+          "segunda-vinda",
+          "profecia"
+        ]
+      },
+      "subtitle": {
+        "es": "Siete días leyendo el reloj profético"
       }
     }
   ]

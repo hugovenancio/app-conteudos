@@ -1,0 +1,814 @@
+[
+  {
+    "id": "caminho-a-cristo-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/caminho-a-cristo-es/es-v1.json"
+    },
+    "title": {
+      "es": "El Camino a Cristo"
+    },
+    "subtitle": {
+      "es": "14 capítulos · Vida cristiana"
+    },
+    "description": {
+      "es": "El pequeño clásico sobre cómo el pecador encuentra a Cristo: arrepentimiento, confesión, consagración, fe y crecimiento. La puerta de entrada a toda la obra de Elena G. de White."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "caminho-a-cristo",
+      "credit": "© Ellen G. White Estate",
+      "year": 1892,
+      "abbrev": "CC",
+      "theme": "cristo",
+      "accent": "#7C4D3F",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "o-maior-discurso-de-cristo-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/o-maior-discurso-de-cristo-es/es-v1.json"
+    },
+    "title": {
+      "es": "El Discurso Maestro de Jesucristo"
+    },
+    "subtitle": {
+      "es": "7 capítulos · El Sermón del Monte"
+    },
+    "description": {
+      "es": "Comentario, versículo por versículo, del Sermón del Monte: las bienaventuranzas, el Padrenuestro, la ley y la gracia."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "o-maior-discurso-de-cristo",
+      "credit": "© Ellen G. White Estate",
+      "year": 1896,
+      "abbrev": "DMJ",
+      "theme": "cristo",
+      "accent": "#4A5870",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "parabolas-de-jesus-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/parabolas-de-jesus-es/es-v1.json"
+    },
+    "title": {
+      "es": "Palabras de Vida del Gran Maestro"
+    },
+    "subtitle": {
+      "es": "30 capítulos · Las parábolas de Jesús"
+    },
+    "description": {
+      "es": "Las parábolas de Cristo explicadas una por una: el sembrador, la oveja perdida, el hijo pródigo, los talentos y muchas más."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "parabolas-de-jesus",
+      "credit": "© Ellen G. White Estate",
+      "year": 1900,
+      "abbrev": "PVGM",
+      "theme": "cristo",
+      "accent": "#6B4D2F",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "historia-da-redencao-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/historia-da-redencao-es/es-v1.json"
+    },
+    "title": {
+      "es": "La Historia de la Redención"
+    },
+    "subtitle": {
+      "es": "68 capítulos · El gran plan de salvación"
+    },
+    "description": {
+      "es": "Un resumen de toda la historia de la redención, desde la caída de Lucifer hasta la tierra nueva."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "historia-da-redencao",
+      "credit": "© Ellen G. White Estate",
+      "year": 1947,
+      "abbrev": "HR",
+      "theme": "conflito",
+      "accent": "#5A3D6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "educacao-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/educacao-es/es-v1.json"
+    },
+    "title": {
+      "es": "La Educación"
+    },
+    "subtitle": {
+      "es": "10 capítulos · Educación cristiana"
+    },
+    "description": {
+      "es": "Los principios de la verdadera educación: el desarrollo armonioso de las facultades físicas, mentales y espirituales."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "educacao",
+      "credit": "© Ellen G. White Estate",
+      "year": 1903,
+      "abbrev": "Ed",
+      "theme": "familia",
+      "accent": "#3A6B4D",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "eventos-finais-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/eventos-finais-es/es-v1.json"
+    },
+    "title": {
+      "es": "Eventos de los Últimos Días"
+    },
+    "subtitle": {
+      "es": "21 capítulos · Los últimos días"
+    },
+    "description": {
+      "es": "Una compilación sobre los acontecimientos finales: las señales, el zarandeo, la ley dominical, el tiempo de angustia y la segunda venida."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "eventos-finais",
+      "credit": "© Ellen G. White Estate",
+      "year": 1992,
+      "abbrev": "EUD",
+      "theme": "profecia",
+      "accent": "#6B2D45",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "conselhos-sobre-mordomia-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/conselhos-sobre-mordomia-es/es-v1.json"
+    },
+    "title": {
+      "es": "Consejos sobre Mayordomía Cristiana"
+    },
+    "subtitle": {
+      "es": "16 capítulos · Mayordomía cristiana"
+    },
+    "description": {
+      "es": "Consejos sobre el diezmo, las ofrendas, el uso del dinero y la fidelidad a Dios en lo material."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "conselhos-sobre-mordomia",
+      "credit": "© Ellen G. White Estate",
+      "year": 1940,
+      "abbrev": "CMC",
+      "theme": "saude",
+      "accent": "#45406B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "servico-cristao-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/servico-cristao-es/es-v1.json"
+    },
+    "title": {
+      "es": "Servicio Cristiano"
+    },
+    "subtitle": {
+      "es": "28 capítulos · Testificar y servir"
+    },
+    "description": {
+      "es": "Consejos para que cada creyente participe en la obra de salvar almas, en su casa, en su barrio y en el mundo."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "servico-cristao",
+      "credit": "© Ellen G. White Estate",
+      "year": 1925,
+      "abbrev": "SC",
+      "theme": "testemunhos",
+      "accent": "#3D5A45",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "primeiros-escritos-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/primeiros-escritos-es/es-v1.json"
+    },
+    "title": {
+      "es": "Primeros Escritos"
+    },
+    "subtitle": {
+      "es": "6 capítulos · Visiones y escritos iniciales"
+    },
+    "description": {
+      "es": "Los primeros escritos de Elena G. de White: sus visiones iniciales y los comienzos del movimiento adventista."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "primeiros-escritos",
+      "credit": "© Ellen G. White Estate",
+      "year": 1882,
+      "abbrev": "PE",
+      "theme": "profecia",
+      "accent": "#3A4D6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "patriarcas-e-profetas-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/patriarcas-e-profetas-es/es-v1.json"
+    },
+    "title": {
+      "es": "Patriarcas y Profetas"
+    },
+    "subtitle": {
+      "es": "75 capítulos · El conflicto de los siglos · 1"
+    },
+    "description": {
+      "es": "De la creación al reinado de David: la historia de los patriarcas y de Israel, a la luz del gran conflicto."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "patriarcas-e-profetas",
+      "credit": "© Ellen G. White Estate",
+      "year": 1890,
+      "abbrev": "PP",
+      "theme": "conflito",
+      "accent": "#6B5A3D",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "profetas-e-reis-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/profetas-e-reis-es/es-v1.json"
+    },
+    "title": {
+      "es": "Profetas y Reyes"
+    },
+    "subtitle": {
+      "es": "62 capítulos · El conflicto de los siglos · 2"
+    },
+    "description": {
+      "es": "De Salomón al regreso del exilio: los profetas, los reyes y el plan de Dios para su pueblo."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "profetas-e-reis",
+      "credit": "© Ellen G. White Estate",
+      "year": 1917,
+      "abbrev": "PR",
+      "theme": "conflito",
+      "accent": "#4D5A6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "desejado-de-todas-as-nacoes-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/desejado-de-todas-as-nacoes-es/es-v1.json"
+    },
+    "title": {
+      "es": "El Deseado de Todas las Gentes"
+    },
+    "subtitle": {
+      "es": "89 capítulos · El conflicto de los siglos · 3"
+    },
+    "description": {
+      "es": "La vida de Jesucristo, desde Belén hasta la ascensión. Uno de los libros más leídos sobre la vida de Cristo."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "desejado-de-todas-as-nacoes",
+      "credit": "© Ellen G. White Estate",
+      "year": 1898,
+      "abbrev": "DTG",
+      "theme": "conflito",
+      "accent": "#4D6B6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "atos-dos-apostolos-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/atos-dos-apostolos-es/es-v1.json"
+    },
+    "title": {
+      "es": "Los Hechos de los Apóstoles"
+    },
+    "subtitle": {
+      "es": "59 capítulos · El conflicto de los siglos · 4"
+    },
+    "description": {
+      "es": "La historia de la iglesia primitiva: Pentecostés, Pedro, Pablo, Juan y la expansión del evangelio."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "atos-dos-apostolos",
+      "credit": "© Ellen G. White Estate",
+      "year": 1911,
+      "abbrev": "HAp",
+      "theme": "conflito",
+      "accent": "#6B4D6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "o-grande-conflito-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/o-grande-conflito-es/es-v1.json"
+    },
+    "title": {
+      "es": "El Conflicto de los Siglos"
+    },
+    "subtitle": {
+      "es": "46 capítulos · El conflicto de los siglos · 5"
+    },
+    "description": {
+      "es": "De la destrucción de Jerusalén a la tierra nueva: la historia de la iglesia y los acontecimientos finales."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "o-grande-conflito",
+      "credit": "© Ellen G. White Estate",
+      "year": 1888,
+      "abbrev": "CS",
+      "theme": "conflito",
+      "accent": "#6B3D3D",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "ciencia-do-bom-viver-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/ciencia-do-bom-viver-es/es-v1.json"
+    },
+    "title": {
+      "es": "El Ministerio de Curación"
+    },
+    "subtitle": {
+      "es": "44 capítulos · Salud y curación"
+    },
+    "description": {
+      "es": "El ministerio de curación de Cristo y los principios de la vida sana: alimentación, hogar, trabajo y confianza en Dios."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "ciencia-do-bom-viver",
+      "credit": "© Ellen G. White Estate",
+      "year": 1905,
+      "abbrev": "MC",
+      "theme": "saude",
+      "accent": "#4D6B4D",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "lar-adventista-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/lar-adventista-es/es-v1.json"
+    },
+    "title": {
+      "es": "El Hogar Cristiano"
+    },
+    "subtitle": {
+      "es": "19 capítulos · La familia"
+    },
+    "description": {
+      "es": "Consejos para el hogar cristiano: el matrimonio, la crianza de los hijos, la administración del hogar y la vida en familia."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "lar-adventista",
+      "credit": "© Ellen G. White Estate",
+      "year": 1952,
+      "abbrev": "HC",
+      "theme": "familia",
+      "accent": "#6B4D3D",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "orientacao-da-crianca-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/orientacao-da-crianca-es/es-v1.json"
+    },
+    "title": {
+      "es": "Conducción del Niño"
+    },
+    "subtitle": {
+      "es": "22 capítulos · La familia"
+    },
+    "description": {
+      "es": "Consejos para padres y educadores sobre la formación de los niños, desde la cuna hasta la juventud."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "orientacao-da-crianca",
+      "credit": "© Ellen G. White Estate",
+      "year": 1954,
+      "abbrev": "CN",
+      "theme": "familia",
+      "accent": "#6B5A4D",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "mensagens-escolhidas-1-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/mensagens-escolhidas-1-es/es-v1.json"
+    },
+    "title": {
+      "es": "Mensajes Selectos, tomo 1"
+    },
+    "subtitle": {
+      "es": "6 capítulos · Mensajes selectos · 1"
+    },
+    "description": {
+      "es": "Artículos y manuscritos sobre la inspiración, la justificación por la fe, la naturaleza de Cristo y otros temas."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "mensagens-escolhidas-1",
+      "credit": "© Ellen G. White Estate",
+      "year": 1958,
+      "abbrev": "1MS",
+      "theme": "testemunhos",
+      "accent": "#3D4D6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "mensagens-escolhidas-2-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/mensagens-escolhidas-2-es/es-v1.json"
+    },
+    "title": {
+      "es": "Mensajes Selectos, tomo 2"
+    },
+    "subtitle": {
+      "es": "13 capítulos · Mensajes selectos · 2"
+    },
+    "description": {
+      "es": "Artículos y manuscritos sobre el fanatismo, la salud, la enfermedad y la vida cristiana."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "mensagens-escolhidas-2",
+      "credit": "© Ellen G. White Estate",
+      "year": 1958,
+      "abbrev": "2MS",
+      "theme": "testemunhos",
+      "accent": "#3D6B5A",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "mensagens-escolhidas-3-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/mensagens-escolhidas-3-es/es-v1.json"
+    },
+    "title": {
+      "es": "Mensajes Selectos, tomo 3"
+    },
+    "subtitle": {
+      "es": "16 capítulos · Mensajes selectos · 3"
+    },
+    "description": {
+      "es": "Artículos y manuscritos sobre la historia de la iglesia, la obra profética y los acontecimientos finales."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "mensagens-escolhidas-3",
+      "credit": "© Ellen G. White Estate",
+      "year": 1980,
+      "abbrev": "3MS",
+      "theme": "testemunhos",
+      "accent": "#5A3D6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "mente-carater-e-personalidade-1-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/mente-carater-e-personalidade-1-es/es-v1.json"
+    },
+    "title": {
+      "es": "Mente, Carácter y Personalidad, tomo 1"
+    },
+    "subtitle": {
+      "es": "9 capítulos · Mente, carácter y personalidad · 1"
+    },
+    "description": {
+      "es": "Principios sobre la mente, las emociones y el desarrollo del carácter."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "mente-carater-e-personalidade-1",
+      "credit": "© Ellen G. White Estate",
+      "year": 1977,
+      "abbrev": "1MCP",
+      "theme": "familia",
+      "accent": "#4D3D6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "mente-carater-e-personalidade-2-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/mente-carater-e-personalidade-2-es/es-v1.json"
+    },
+    "title": {
+      "es": "Mente, Carácter y Personalidad, tomo 2"
+    },
+    "subtitle": {
+      "es": "10 capítulos · Mente, carácter y personalidad · 2"
+    },
+    "description": {
+      "es": "Principios sobre la salud mental, las relaciones y la vida espiritual."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "mente-carater-e-personalidade-2",
+      "credit": "© Ellen G. White Estate",
+      "year": 1977,
+      "abbrev": "2MCP",
+      "theme": "familia",
+      "accent": "#6B3D5A",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "mensagens-aos-jovens-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/mensagens-aos-jovens-es/es-v1.json"
+    },
+    "title": {
+      "es": "Mensajes para los Jóvenes"
+    },
+    "subtitle": {
+      "es": "16 capítulos · Para los jóvenes"
+    },
+    "description": {
+      "es": "Consejos a los jóvenes sobre la fe, la educación, las amistades, la diversión y el servicio."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "mensagens-aos-jovens",
+      "credit": "© Ellen G. White Estate",
+      "year": 1930,
+      "abbrev": "MJ",
+      "theme": "familia",
+      "accent": "#5A6B3D",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "conselhos-sobre-saude-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/conselhos-sobre-saude-es/es-v1.json"
+    },
+    "title": {
+      "es": "Consejos sobre la Salud"
+    },
+    "subtitle": {
+      "es": "14 capítulos · Salud"
+    },
+    "description": {
+      "es": "Consejos sobre la salud, la obra médica y los principios de vida sana."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "conselhos-sobre-saude",
+      "credit": "© Ellen G. White Estate",
+      "year": 1923,
+      "abbrev": "CSS",
+      "theme": "saude",
+      "accent": "#4D6B45",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "testemunhos-seletos-1-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/testemunhos-seletos-1-es/es-v1.json"
+    },
+    "title": {
+      "es": "Joyas de los Testimonios, tomo 1"
+    },
+    "subtitle": {
+      "es": "113 capítulos · Joyas de los testimonios · 1"
+    },
+    "description": {
+      "es": "Selección de los Testimonios para la iglesia."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "testemunhos-seletos-1",
+      "credit": "© Ellen G. White Estate",
+      "year": 1957,
+      "abbrev": "1JT",
+      "theme": "testemunhos",
+      "accent": "#3D5A6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "testemunhos-seletos-2-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/testemunhos-seletos-2-es/es-v1.json"
+    },
+    "title": {
+      "es": "Joyas de los Testimonios, tomo 2"
+    },
+    "subtitle": {
+      "es": "81 capítulos · Joyas de los testimonios · 2"
+    },
+    "description": {
+      "es": "Selección de los Testimonios para la iglesia."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "testemunhos-seletos-2",
+      "credit": "© Ellen G. White Estate",
+      "year": 1958,
+      "abbrev": "2JT",
+      "theme": "testemunhos",
+      "accent": "#5A3D5A",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "testemunhos-seletos-3-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/testemunhos-seletos-3-es/es-v1.json"
+    },
+    "title": {
+      "es": "Joyas de los Testimonios, tomo 3"
+    },
+    "subtitle": {
+      "es": "81 capítulos · Joyas de los testimonios · 3"
+    },
+    "description": {
+      "es": "Selección de los Testimonios para la iglesia."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "testemunhos-seletos-3",
+      "credit": "© Ellen G. White Estate",
+      "year": 1949,
+      "abbrev": "3JT",
+      "theme": "testemunhos",
+      "accent": "#3D6B45",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "evangelismo-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/evangelismo-es/es-v1.json"
+    },
+    "title": {
+      "es": "El Evangelismo"
+    },
+    "subtitle": {
+      "es": "21 capítulos · Evangelismo"
+    },
+    "description": {
+      "es": "Consejos sobre la predicación pública, el trabajo personal y los métodos de evangelización."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "evangelismo",
+      "credit": "© Ellen G. White Estate",
+      "year": 1946,
+      "abbrev": "Ev",
+      "theme": "testemunhos",
+      "accent": "#6B4D45",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "lideranca-crista-es",
+    "kind": "book",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "livros/lideranca-crista-es/es-v1.json"
+    },
+    "title": {
+      "es": "Liderazgo Cristiano"
+    },
+    "subtitle": {
+      "es": "4 capítulos · Liderazgo cristiano"
+    },
+    "description": {
+      "es": "Consejos para quienes dirigen en la iglesia: humildad, consejo, unidad y servicio."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "lideranca-crista",
+      "credit": "© Ellen G. White Estate",
+      "year": 2000,
+      "abbrev": "LC",
+      "theme": "testemunhos",
+      "accent": "#3D4D5A",
+      "onAccent": "#FFFFFF"
+    }
+  }
+]

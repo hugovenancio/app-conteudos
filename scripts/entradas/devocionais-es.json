@@ -1,0 +1,272 @@
+[
+  {
+    "id": "filhos-filhas-deus-es",
+    "kind": "devotional",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "devocionais/filhos-filhas-deus-es/es-v1.json"
+    },
+    "title": {
+      "es": "Hijos e Hijas de Dios"
+    },
+    "subtitle": {
+      "es": "Matutina · 366 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias sobre lo que significa ser hijo o hija de Dios."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "filhos-filhas-deus",
+      "credit": "© Ellen G. White Estate",
+      "year": 1956,
+      "abbrev": "HHD",
+      "accent": "#1F4750",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "maranata-es",
+    "kind": "devotional",
+    "tier": "plus",
+    "version": 1,
+    "files": {
+      "es": "devocionais/maranata-es/es-v1.json"
+    },
+    "title": {
+      "es": "¡Maranata: el Señor viene!"
+    },
+    "subtitle": {
+      "es": "Matutina · 365 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias sobre la segunda venida y la preparación para el encuentro con Cristo."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "maranata",
+      "credit": "© Ellen G. White Estate",
+      "year": 1976,
+      "abbrev": "MSV",
+      "accent": "#3F2F4F",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "refletindo-cristo-es",
+    "kind": "devotional",
+    "tier": "plus",
+    "version": 1,
+    "files": {
+      "es": "devocionais/refletindo-cristo-es/es-v1.json"
+    },
+    "title": {
+      "es": "Reflejemos a Jesús"
+    },
+    "subtitle": {
+      "es": "Matutina · 365 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias sobre reflejar el carácter de Cristo en la vida diaria."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "refletindo-cristo",
+      "credit": "© Ellen G. White Estate",
+      "year": 1986,
+      "abbrev": "RJ",
+      "accent": "#8E5234",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "este-dia-com-deus-es",
+    "kind": "devotional",
+    "tier": "plus",
+    "version": 1,
+    "files": {
+      "es": "devocionais/este-dia-com-deus-es/es-v1.json"
+    },
+    "title": {
+      "es": "Cada día con Dios"
+    },
+    "subtitle": {
+      "es": "Matutina · 366 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias tomadas de los diarios y cartas de Elena G. de White, con su experiencia día a día."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "este-dia-com-deus",
+      "credit": "© Ellen G. White Estate",
+      "year": 1979,
+      "abbrev": "CDCD",
+      "accent": "#A8693A",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "para-conhece-lo-es",
+    "kind": "devotional",
+    "tier": "plus",
+    "version": 1,
+    "files": {
+      "es": "devocionais/para-conhece-lo-es/es-v1.json"
+    },
+    "title": {
+      "es": "A fin de conocerle"
+    },
+    "subtitle": {
+      "es": "Matutina · 365 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias para conocer mejor a Jesús: su vida, su obra y su amor."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "para-conhece-lo",
+      "credit": "© Ellen G. White Estate",
+      "year": 1964,
+      "abbrev": "AFC",
+      "accent": "#3F5A7C",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "nos-lugares-celestiais-es",
+    "kind": "devotional",
+    "tier": "plus",
+    "version": 1,
+    "files": {
+      "es": "devocionais/nos-lugares-celestiais-es/es-v1.json"
+    },
+    "title": {
+      "es": "En los lugares celestiales"
+    },
+    "subtitle": {
+      "es": "Matutina · 366 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias sobre la vida cristiana vivida en comunión con Cristo."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "nos-lugares-celestiais",
+      "credit": "© Ellen G. White Estate",
+      "year": 1967,
+      "abbrev": "ELC",
+      "accent": "#4D6B8A",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "cristo-triunfante-es",
+    "kind": "devotional",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "devocionais/cristo-triunfante-es/es-v1.json"
+    },
+    "title": {
+      "es": "Cristo triunfante"
+    },
+    "subtitle": {
+      "es": "Matutina · 366 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias que recorren el gran conflicto, de la creación a la victoria final de Cristo."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "cristo-triunfante",
+      "credit": "© Ellen G. White Estate",
+      "year": 2001,
+      "abbrev": "CT",
+      "accent": "#7C3F4D",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "maravilhosa-graca-de-deus-es",
+    "kind": "devotional",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "devocionais/maravilhosa-graca-de-deus-es/es-v1.json"
+    },
+    "title": {
+      "es": "La maravillosa gracia de Dios"
+    },
+    "subtitle": {
+      "es": "Matutina · 365 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias sobre la gracia de Dios que salva y transforma."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "maravilhosa-graca-de-deus",
+      "credit": "© Ellen G. White Estate",
+      "year": 1973,
+      "abbrev": "MGD",
+      "accent": "#7A4D6B",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "fe-pela-qual-eu-vivo-es",
+    "kind": "devotional",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "devocionais/fe-pela-qual-eu-vivo-es/es-v1.json"
+    },
+    "title": {
+      "es": "La fe por la cual vivo"
+    },
+    "subtitle": {
+      "es": "Matutina · 365 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias sobre las grandes verdades de la fe adventista."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "fe-pela-qual-eu-vivo",
+      "credit": "© Ellen G. White Estate",
+      "year": 1958,
+      "abbrev": "FV",
+      "accent": "#5A6B3F",
+      "onAccent": "#FFFFFF"
+    }
+  },
+  {
+    "id": "recebereis-poder-es",
+    "kind": "devotional",
+    "tier": "free",
+    "version": 1,
+    "files": {
+      "es": "devocionais/recebereis-poder-es/es-v1.json"
+    },
+    "title": {
+      "es": "Recibiréis poder"
+    },
+    "subtitle": {
+      "es": "Matutina · 366 lecturas"
+    },
+    "description": {
+      "es": "Lecturas diarias sobre el Espíritu Santo y su obra en la vida del creyente."
+    },
+    "author": "Elena G. de White",
+    "extra": {
+      "editionOf": "recebereis-poder",
+      "credit": "© Ellen G. White Estate",
+      "year": 1955,
+      "abbrev": "RP",
+      "accent": "#2F6B78",
+      "onAccent": "#FFFFFF"
+    }
+  }
+]
