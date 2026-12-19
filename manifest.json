@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T08:59:41Z",
+  "updatedAt": "2026-12-19T09:08:16Z",
   "hideBundled": [],
   "adventistaPlus": "aberto",
   "items": [
@@ -2100,7 +2100,8 @@
         "youtube": {
           "pt": "https://youtu.be/nd3_LEw5YEw"
         },
-        "ageBand": "4-10 anos"
+        "ageBand": "4-10 anos",
+        "hero": "kids/nascimento-jesus-video/destaque.webp"
       }
     }
   ]
