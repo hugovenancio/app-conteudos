@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-18T18:13:36Z",
+  "updatedAt": "2026-12-19T08:58:01Z",
   "hideBundled": [],
   "items": [
     {
@@ -2074,6 +2074,32 @@
         "ageBand": "4-10 anos",
         "durationMinutes": 8,
         "hero": "kids/estrela-belem/hero.webp"
+      }
+    },
+    {
+      "id": "nascimento-jesus-video",
+      "kind": "kids",
+      "tier": "free",
+      "version": 1,
+      "featured": true,
+      "order": 0,
+      "title": {
+        "pt": "O Nascimento de Jesus"
+      },
+      "subtitle": {
+        "pt": "A história do Natal"
+      },
+      "description": {
+        "pt": "Maria, José, os pastores, os anjos e os sábios do Oriente: a história do Natal em animação, para ver em família."
+      },
+      "cover": "kids/nascimento-jesus-video/capa.webp",
+      "newUntil": "2027-01-15T00:00:00Z",
+      "extra": {
+        "medium": "video",
+        "youtube": {
+          "pt": "https://youtu.be/nd3_LEw5YEw"
+        },
+        "ageBand": "4-10 anos"
       }
     }
   ]

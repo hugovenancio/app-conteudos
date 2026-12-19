@@ -22,7 +22,7 @@ def main(path):
     by_id = {it["id"]: i for i, it in enumerate(mf["items"])}
     for e in new:
         assert re.fullmatch(r"[a-z0-9][a-z0-9-]{0,80}", e["id"]), e["id"]
-        for lang, rel in e["files"].items():
+        for lang, rel in (e.get("files") or {}).items():
             assert os.path.exists(os.path.join(ROOT, rel)), rel
         if e.get("cover") and not e["cover"].startswith("http"):
             assert os.path.exists(os.path.join(ROOT, e["cover"])), e["cover"]
