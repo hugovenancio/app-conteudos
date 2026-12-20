@@ -1,0 +1,3624 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-20T00:00:00Z",
+  "churches": [
+    {
+      "id": "abrantes-igreja-adventista-de-abrantes",
+      "name": "Igreja Adventista de Abrantes",
+      "address": "Av. Defensores de Chaves, 23, 2200-301",
+      "city": "Abrantes",
+      "district": "Santarém",
+      "postalCode": "2200-301",
+      "lat": 39.4641715,
+      "lon": -8.2023638,
+      "phone": null,
+      "email": "yadalzine.lima@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/abrantes",
+      "pastor": "Yadalzine Lima",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça Feira 20:00",
+      "source": "celp",
+      "externalIds": {
+        "directory": null,
+        "celp": 4124,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Centro"
+    },
+    {
+      "id": "albufeira-igreja-adventista-de-albufeira",
+      "name": "Igreja Adventista de Albufeira",
+      "address": "Urb. Noémia Brito da Mana, B, 8200-639",
+      "city": "Albufeira",
+      "district": "Faro",
+      "postalCode": "8200-639",
+      "lat": 37.0909926,
+      "lon": -8.2220486,
+      "phone": null,
+      "email": "samuel.cabrito@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/albufeira",
+      "pastor": "Samuel Cabrito",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta-Feira 20:00 | Domingo 20:00",
+      "source": "celp",
+      "externalIds": {
+        "directory": null,
+        "celp": 4123,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC66dHBSAGXflk8Oy0_nUkGw",
+      "facebook": "https://www.facebook.com/iasd.albufeira/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/albufeira.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UC66dHBSAGXflk8Oy0_nUkGw",
+      "region": "Região Alentejo & Algarve",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lJ7hCE7AGB1C4MLK3GjyshtTyNRd9pW8skpipPpWcFKPI=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "alcanena-igreja-adventista-do-setimo-dia-de-alcanena",
+      "name": "Igreja Adventista do Sétimo Dia de Alcanena",
+      "address": "Rua do Monte Branco 33",
+      "city": "Alcanena",
+      "district": "Santarém",
+      "postalCode": "2380-057",
+      "lat": 39.4594391,
+      "lon": -8.6589245,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/alcanena",
+      "pastor": "Carlos Batista",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 15:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Centro"
+    },
+    {
+      "id": "almada-igreja-adventista-de-almada",
+      "name": "Igreja Adventista de Almada",
+      "address": "Rua da Liberdade, 33A, 2800-155",
+      "city": "Almada",
+      "district": "Lisboa",
+      "postalCode": "2800-155",
+      "lat": 38.6752694,
+      "lon": -9.1618604,
+      "phone": null,
+      "email": "jorge.duarte@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/almada",
+      "pastor": "Jorge Duarte",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta-Feira 20:00",
+      "source": "celp+osm",
+      "externalIds": {
+        "directory": null,
+        "celp": 4122,
+        "osm": "node/11119665635"
+      },
+      "lastVerified": "2026-04-24",
+      "facebook": "https://www.facebook.com/IasdAlmada",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/almada.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "almeirim-igreja-adventista-de-almeirim",
+      "name": "Igreja Adventista de Almeirim",
+      "address": "R. Augusto do Carmo Ribeiro 13, 2080-049",
+      "city": "Almeirim",
+      "district": "Santarém",
+      "postalCode": "2080-049",
+      "lat": 39.2055563,
+      "lon": -8.6223335,
+      "phone": null,
+      "email": "ines.sasu@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/almeirim",
+      "pastor": "Inês Sasu",
+      "members": null,
+      "services": {
+        "worship": "10:00"
+      },
+      "servicesRaw": "Sábado 10:00",
+      "source": "celp",
+      "externalIds": {
+        "directory": null,
+        "celp": 4121,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Almeirim.jpeg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "alpendurada-igreja-adventista-de-alpendurada",
+      "name": "Igreja Adventista de Alpendurada",
+      "address": "Rua de Lamas,160, 4575-028",
+      "city": "Alpendurada",
+      "district": "Porto",
+      "postalCode": "4575-028",
+      "lat": 41.0866803,
+      "lon": -8.2483748,
+      "phone": "925005669",
+      "email": "enoque.nunes@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/alpendurada",
+      "pastor": "Enoque Nunes",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "mon",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Segunda-Feira 20:00 (horário Inverno) 20:30 (horário Verão)",
+      "source": "celp",
+      "externalIds": {
+        "directory": null,
+        "celp": 4120,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Norte"
+    },
+    {
+      "id": "amadora-igreja-adventista-de-amadora",
+      "name": "Igreja Adventista de Amadora",
+      "address": "Rua 1º de Maio 27A 2700-677",
+      "city": "Amadora",
+      "district": "Lisboa",
+      "postalCode": "2700-677",
+      "lat": 38.7570869,
+      "lon": -9.2400534,
+      "phone": null,
+      "email": "antonio.rodrigues@adventistas.org.pt",
+      "website": "https://www.iasdamadora.org",
+      "pastor": "António Rodrigues / Ruben dos Santos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "16:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta-Feira 16:00 e 20:30",
+      "source": "celp",
+      "externalIds": {
+        "directory": null,
+        "celp": 4092,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCMztW5m6XwJqqvKoNBWi6Cw",
+      "facebook": "https://www.facebook.com/adventistas.amadora",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/amadora.jpg",
+      "youtubeUrl": "https://www.youtube.com/c/IASDAmadora",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/3-3yfN81e92UaJeBg-HZQFVKk6qukVhLMOVYMA50S8Pdvb2CEN7uNm_sAHpNkERJEdSg5COsOg=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "angra-do-heroismo-igreja-adventista-de-agra-do-heroismo",
+      "name": "Igreja Adventista de Agra do Heroísmo",
+      "address": "R. da Guarita 41, 9700-011",
+      "city": "Angra do Heroísmo",
+      "district": "Açores",
+      "postalCode": "9700-011",
+      "lat": 38.6576728,
+      "lon": -27.2138939,
+      "phone": "+351932889795",
+      "email": "nuno.venancio@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/angradoheroismo",
+      "pastor": "Nuno Venâncio",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta-Feira 20:00 (na ig da Praia da Vitória)",
+      "source": "celp",
+      "externalIds": {
+        "directory": null,
+        "celp": 4091,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC22n-YqskBw5cg9Non-2v5Q",
+      "whatsAppPhone": "932889795",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Angra-do-Heroismo.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UC22n-YqskBw5cg9Non-2v5Q",
+      "region": "Região Madeira & Açores",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/2AUoSPyMLE-jw4o3l38xsFtDDDfMkv7IeV5aiqpxXPhhv3Wg-2287ObRXukKWB_MAyYr6PeIEQ=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "arcos-de-valdevez-igreja-adventista-do-setimo-dia-de-arcos-de-valdevez",
+      "name": "Igreja Adventista do Sétimo Dia de Arcos de Valdevez",
+      "address": "Edifício de S. Bento, R/C, Largo de S. Bento",
+      "city": "Arcos de Valdevez",
+      "district": "Viana do Castelo",
+      "postalCode": "4970-435",
+      "lat": 41.8471981,
+      "lon": -8.417882,
+      "phone": null,
+      "email": "luis.ferreira@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/arcosdevaldevez",
+      "pastor": "Luís Ferreira",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Terça 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Norte"
+    },
+    {
+      "id": "arganil-igreja-adventista-do-setimo-dia-de-arganil",
+      "name": "Igreja Adventista do Sétimo Dia de Arganil",
+      "address": "Rua Armando Nogueira de Carvalho 3",
+      "city": "Arganil",
+      "district": "Coimbra",
+      "postalCode": "3300-030",
+      "lat": 40.21685,
+      "lon": -8.05392,
+      "phone": null,
+      "email": "ronaldo.nascimento@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/arganil",
+      "pastor": "Ronaldo Nascimento",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "19:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 19:30 (inverno) 20:30 (verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/arganil.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "atalaia-do-campo-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia",
+      "address": "Rua da Igreja Adventista",
+      "city": "Atalaia do Campo",
+      "district": "Castelo Branco",
+      "postalCode": "6230-130 Atalaia do Campo",
+      "lat": 40.0530709,
+      "lon": -7.442935,
+      "phone": null,
+      "email": "carlos.aires@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/atalaiadocampo",
+      "pastor": "Carlos Aires",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/355572466"
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/atalaia_do_campo.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "esgueira-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia de Aveiro",
+      "address": "Praceta Mário Nascimento",
+      "city": "Aveiro",
+      "district": "Aveiro",
+      "postalCode": "3800-395",
+      "lat": 40.642872,
+      "lon": -8.6139428,
+      "phone": null,
+      "email": "depcomunicacao@igrejaadventistaaveiro.net",
+      "website": "https://www.adventistas.org.pt/",
+      "pastor": "Luís Fonseca",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 9:45 | Terça 20:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/355323958"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCOxUt9p1iuk2-AJlTN9RIBw",
+      "facebook": "https://www.facebook.com/igrejaadventistaaveiro/",
+      "instagram": "https://www.instagram.com/iasd.aveiro/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/aveiro.jpg",
+      "youtubeUrl": "https://www.youtube.com/c/IASDAveiro",
+      "region": "Região Centro",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lW218pXtKjvt4S6MRAwaqSmPpcYHWTrhD5nCG51Rnr3Is=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "porto-igreja-adventista-de-avintes",
+      "name": "Igreja Adventista de Avintes",
+      "address": "Rua de Agras, 133",
+      "city": "Avintes",
+      "district": "Porto",
+      "postalCode": "4430-759",
+      "lat": 41.10064401,
+      "lon": -8.55012142,
+      "phone": "7832909",
+      "email": "edgar.justino@adventistas.org.pt",
+      "website": "http://www.tagnet.org/avintes",
+      "pastor": "Edgar Justino",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:30",
+      "source": "directory",
+      "externalIds": {
+        "directory": "24178",
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC48rt1EbdHF2fVDk1yZg1cw",
+      "facebook": "https://www.facebook.com/IASDAVINTES/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IMG_2767-2.jpg",
+      "youtubeUrl": "https://www.youtube.com/user/vivavozvideos",
+      "region": "Região Norte",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/W2tdnuqqa0K-z8MguMSLl3ZFU_9hyqsZbplxDhVz_hYB5thNZV3lhmxrtiyVaGPC_WjM3f9RGg=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "baixa-da-banheira-igreja-adventista-do-setimo-dia-de-baixa-da-banheira-vila-cha",
+      "name": "Igreja Adventista do Sétimo Dia de Baixa da Banheira - Vila Chã",
+      "address": "Rua Augusto Gil 26-A",
+      "city": "Baixa da Banheira",
+      "district": "Setúbal",
+      "postalCode": "2835-123",
+      "lat": 38.6595642,
+      "lon": -9.044345,
+      "phone": null,
+      "email": "augusto.fernandes@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/baixadabanheiravilacha",
+      "pastor": "Augusto Fernandes",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 9:30 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Baixa-da-Banheira.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "lisboa-igreja-adventista-do-setimo-dia-do-barreiro",
+      "name": "Igreja Adventista do Sétimo Dia do Barreiro",
+      "address": "Rua Júlio Diniz, 16 – Verderena",
+      "city": "Barreiro",
+      "district": "Lisboa",
+      "postalCode": "2830-287",
+      "lat": 38.65603779,
+      "lon": -9.07328069,
+      "phone": "+351 212074138",
+      "email": "pastor@iasdbarreiro.org",
+      "website": "http://www.iasdbarreiro.org",
+      "pastor": "Jorge Duarte",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 9:45 | Terça 20:00",
+      "source": "directory",
+      "externalIds": {
+        "directory": "30779",
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCC-2fkmzdxtjqg6MYjhl1Kg",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/barreiro.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UCC-2fkmzdxtjqg6MYjhl1Kg",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/v26kWmnxie8OW-sz8bAJg6WE8J5jsWKDkb5cN_FIChaFwOnKEO7xne2-RP9Ta5Q428_TujZJMrc=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "beja-igreja-adventista-do-setimo-dia-de-beja",
+      "name": "Igreja Adventista do Sétimo Dia de Beja",
+      "address": "Rua do Canal, 29",
+      "city": "Beja",
+      "district": "Beja",
+      "postalCode": "7800-475",
+      "lat": 38.0118663,
+      "lon": -7.8617482,
+      "phone": null,
+      "email": "alin.barreto@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/beja",
+      "pastor": "Alin Barreto",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "node/8084487316"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCO9N2bbZXTqOx1-OiOpZtVg",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/beja-scaled.jpg",
+      "youtubeUrl": "https://www.youtube.com/@IASDBEJA",
+      "region": "Região Alentejo & Algarve",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/mFiIYN91-TS2eOxpNS_FoFiShSodfaUqIskfxvy5eb1iBysdDztryqdh_XnTWNiqW1ekI6wliFk=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "benavente-igreja-adventista-do-setimo-dia-de-benavente",
+      "name": "Igreja Adventista do Sétimo Dia de Benavente",
+      "address": "Rua do Pinheiro 2",
+      "city": "Benavente",
+      "district": "Santarém",
+      "postalCode": "2130-045",
+      "lat": 38.9854189,
+      "lon": -8.8160587,
+      "phone": null,
+      "email": "augusto.fernandes@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/benavente",
+      "pastor": "Augusto Fernandes",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 09:30 | Quarta 19:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/benavente.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "braga-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia",
+      "address": "Rua da Cruz Vermelha, 6",
+      "city": "Braga",
+      "district": "Braga",
+      "postalCode": "4715-176",
+      "lat": 41.5348398,
+      "lon": -8.4159141,
+      "phone": null,
+      "email": "ruben.martins@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/braga",
+      "pastor": "Rúben Martins",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "osm+osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/355333953"
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/braga.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "braganca-igreja-adventista-do-setimo-dia-de-braganca",
+      "name": "Igreja Adventista do Sétimo Dia de Bragança",
+      "address": "Alameda Santa Apolónia 54, R/C Dtº",
+      "city": "Bragança",
+      "district": "Bragança",
+      "postalCode": "5300-114",
+      "lat": 41.7954721,
+      "lon": -6.7669076,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/braganca",
+      "pastor": "David Mano",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/WhatsApp-Image-2023-04-16-at-17.37.46.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "brandoa-igreja-adventista-do-setimo-dia-de-brandoa",
+      "name": "Igreja Adventista do Sétimo Dia de Brandoa",
+      "address": "Rua Doutora Madalena Perdigão 23, Serra da Mira",
+      "city": "Brandoa",
+      "district": "Lisboa",
+      "postalCode": "2650-284",
+      "lat": 38.7676069,
+      "lon": -9.2146272,
+      "phone": null,
+      "email": "antonio.rodrigues@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/brandoa",
+      "pastor": "António Rodrigues",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00 | Domingo 18:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "cacem-igreja-adventista-do-setimo-dia-de-cacem",
+      "name": "Igreja Adventista do Sétimo Dia de Cacém",
+      "address": "Praceta Rui das Neves Machado 2, Loja 3",
+      "city": "Cacém",
+      "district": "Lisboa",
+      "postalCode": "2735-190",
+      "lat": 38.7773622,
+      "lon": -9.2813833,
+      "phone": null,
+      "email": "antonio.carvalho@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/cacem",
+      "pastor": "António Carvalho",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Terça 20:00 | Domingo 19:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "cadaval-igreja-adventista-do-setimo-dia-do-cadaval",
+      "name": "Igreja Adventista do Sétimo Dia do Cadaval",
+      "address": "R. Padre José Inácio Pereira 52",
+      "city": "Cadaval",
+      "district": "Lisboa",
+      "postalCode": null,
+      "lat": 39.2484087,
+      "lon": -9.100594,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "pastor": null,
+      "members": null,
+      "services": null,
+      "servicesRaw": null,
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24"
+    },
+    {
+      "id": "caldas-da-rainha-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia das Caldas da Rainha",
+      "address": "R. Carlos Garrido 1",
+      "city": "Caldas da Rainha",
+      "district": "Santarém",
+      "postalCode": "2500-071",
+      "lat": 39.3993645,
+      "lon": -9.1446611,
+      "phone": "926745527",
+      "email": "isaac.almeida@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/caldasdarainha",
+      "pastor": "Isaac Almeida",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 09:45 |Quarta 20:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "node/3609239849"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC5HZQ4w9KlLUGE0bKEv32Qw",
+      "whatsAppPhone": "926745527",
+      "facebook": "https://www.facebook.com/iasd.caldasrainha",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/caldas_rainha.jpeg",
+      "youtubeUrl": "https://www.youtube.com/channel/UC5HZQ4w9KlLUGE0bKEv32Qw",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/MJrvzxI6h2kkvFdZvuGgcGQEsNBrhrRyAkY4yerqqZIY6pjpy6VUcmGzJcVt14LmuwDGyGT6ag=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "camarate-igreja-adventista-do-setimo-dia-de-camarate",
+      "name": "Igreja Adventista do Sétimo Dia de Camarate",
+      "address": "Praceta dos Palmares, Lote 1, r/c frente, Bairro de Fetais",
+      "city": "Camarate",
+      "district": "Lisboa",
+      "postalCode": "2680-158",
+      "lat": 38.8021501,
+      "lon": -9.1444704,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/camarate",
+      "pastor": "Rúben dos Santos",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10h30 | Terça 20h00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "canelas-igreja-adventista-do-setimo-dia-de-canelas",
+      "name": "Igreja Adventista do Sétimo Dia de Canelas",
+      "address": "R. Santo António 32",
+      "city": "Canelas",
+      "district": "Porto",
+      "postalCode": "4410-242",
+      "lat": 41.0810459,
+      "lon": -8.5998806,
+      "phone": null,
+      "email": "edgar.justino@adventistas.org.pt",
+      "website": "https://www.iasdcanelas.org",
+      "pastor": "Edgar Justino",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 09:45 | Quarta 21:00 (verão) 20:30 (inverno)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC3YCaviHmiP-VI7vVpAv-gA",
+      "facebook": "https://www.facebook.com/iasd7canelas",
+      "instagram": "https://www.instagram.com/iasdcanelas/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/canelas.jpg",
+      "youtubeUrl": "https://www.youtube.com/c/tviasdcanelas",
+      "region": "Região Norte",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/lE-waWaAPsAWrYfFJu31tsrsQNa52DLK198MBV__sU4yOZOWP4OwL06VgOYoJtmMo2oP8AdsiUE=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "canico-igreja-adventista-do-setimo-dia-do-canico",
+      "name": "Igreja Adventista do Sétimo Dia do Caniço",
+      "address": "Rua Pedreira 2 – Assomada",
+      "city": "Caniço",
+      "district": "Madeira",
+      "postalCode": "9125-132",
+      "lat": 32.65861,
+      "lon": -16.82422,
+      "phone": "966718767",
+      "email": null,
+      "website": "https://www.adventistas.org.pt/canico",
+      "pastor": "Tiago Albino",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "youtubeChannelId": "UCc4efDZKO7hL2fNxruofGmg",
+      "whatsAppPhone": "966718767",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/canico_.png",
+      "youtubeUrl": "https://www.youtube.com/channel/UCc4efDZKO7hL2fNxruofGmg",
+      "facebook": "https://www.facebook.com/IASDCanico",
+      "instagram": "https://www.instagram.com/iasdcanico",
+      "region": "Região Madeira & Açores"
+    },
+    {
+      "id": "carregal-do-sal-igreja-adventista-do-setimo-dia-de-carregal-do-sal",
+      "name": "Igreja Adventista do Sétimo Dia de Carregal do Sal",
+      "address": "Rua Dr. Francisco Sá Carneiro 11-C",
+      "city": "Carregal do Sal",
+      "district": "Viseu",
+      "postalCode": "3430-048",
+      "lat": 40.4299833,
+      "lon": -8.0038353,
+      "phone": null,
+      "email": "iasd.carregal@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/carregaldosal",
+      "pastor": "Luís Paulo Vasconcelos",
+      "members": null,
+      "services": {
+        "worship": "09:45",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 09:45 | Terça 20:00 (inverno) 20:30 (verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Centro"
+    },
+    {
+      "id": "casal-de-cambra-igreja-adventista-do-setimo-dia-de-casal-de-cambra",
+      "name": "Igreja Adventista do Sétimo Dia de Casal de Cambra",
+      "address": "Av. de Timor 5-A",
+      "city": "Casal de Cambra",
+      "district": "Lisboa",
+      "postalCode": "2605-874",
+      "lat": 38.8044297,
+      "lon": -9.2337427,
+      "phone": null,
+      "email": "ana.dossantos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/casaldecambra",
+      "pastor": "Ana dos Santos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00 | Domingo 19:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "cascais-igreja-adventista-do-setimo-dia-de-cascais",
+      "name": "Igreja Adventista do Sétimo Dia de Cascais",
+      "address": "Rua Marquês das Minas 3",
+      "city": "Cascais",
+      "district": "Lisboa",
+      "postalCode": "2750-433",
+      "lat": 38.6963176,
+      "lon": -9.4264749,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/cascais",
+      "pastor": "Rúben dos Santos",
+      "members": null,
+      "services": {
+        "sabbathSchool": "09:30",
+        "worship": "12:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 9:30 e 12:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC92-XHF7ZF6ltMRdajBQxXw",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/cascais.png",
+      "youtubeUrl": "https://www.youtube.com/channel/UC92-XHF7ZF6ltMRdajBQxXw",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_ns-qxcNSVXePq_ZMiLDzPLp9XfVaGnPBf3SF5_OIQsi6Y=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "castelo-branco-igreja-adventista-do-setimo-dia-de-castelo-branco",
+      "name": "Igreja Adventista do Sétimo Dia de Castelo Branco",
+      "address": "Quinta Amieiro de Cima, Lt. 40 R/C Esq.",
+      "city": "Castelo Branco",
+      "district": "Castelo Branco",
+      "postalCode": "6000-130",
+      "lat": 39.9767583,
+      "lon": -7.4460599,
+      "phone": null,
+      "email": "carlos.aires@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/castelobranco",
+      "pastor": "Carlos Aires",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "19:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 19:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/castelobranco.png",
+      "region": "Região Centro"
+    },
+    {
+      "id": "chaves-igreja-adventista-do-setimo-dia-de-chaves",
+      "name": "Igreja Adventista do Sétimo dia de Chaves",
+      "address": "Rua Alferes João Batista, 35",
+      "city": "Chaves",
+      "district": "Vila Real",
+      "postalCode": "5400-317",
+      "lat": 41.7433636,
+      "lon": -7.4742424,
+      "phone": null,
+      "email": "elias.godoy@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/chaves",
+      "pastor": "Elias Godoy",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "node/8084539841"
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Norte"
+    },
+    {
+      "id": "coimbra-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia",
+      "address": "Rua Teixeira de Carvalho, 22",
+      "city": "Coimbra",
+      "district": "Coimbra",
+      "postalCode": "3000-396",
+      "lat": 40.2089108,
+      "lon": -8.4137054,
+      "phone": null,
+      "email": "paulo.magalhaes@adventistas.org.pt",
+      "website": "https://www.iasdcoimbra.tv/",
+      "pastor": "Paulo Magalhães",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 09:30 | Quarta 20:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/312645245"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCaOcAmRix1GSgc89qXa5oWg",
+      "facebook": "https://www.facebook.com/iasdcoimbra",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/coimbra.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UCaOcAmRix1GSgc89qXa5oWg",
+      "region": "Região Centro",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_loWn9hOExyNXj5P3lM4G4OxTujDPNvh31gl1oN1CVI3A=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "coimbra-igreja-adventista-do-setimo-dia-de-touregas",
+      "name": "Igreja Adventista do Sétimo Dia de Touregas",
+      "address": "Tv. Nossa Sra. da Memória 5",
+      "city": "Coimbra",
+      "district": "Coimbra",
+      "postalCode": "3045-098",
+      "lat": 40.1859669,
+      "lon": -8.4708387,
+      "phone": null,
+      "email": "paulo.magalhaes@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/touregas",
+      "pastor": "Paulo Magalhães",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quinta 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Touregas-1.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "comenda-igreja-adventista-do-setimo-dia-de-comenda",
+      "name": "Igreja Adventista do Sétimo Dia de Comenda",
+      "address": "Rua da Fonte Velha",
+      "city": "Comenda",
+      "district": "Portalegre",
+      "postalCode": "6040-041",
+      "lat": 39.399583,
+      "lon": -7.7833969,
+      "phone": null,
+      "email": "eurico.vidro@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/comenda",
+      "pastor": "Eurico Vidro",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "19:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 19:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/comenda.jpg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "corroios-igreja-adventista-do-setimo-dia-de-corroios",
+      "name": "Igreja Adventista do Sétimo Dia de Corroios",
+      "address": "Rua Cidade Porto de Amélia 8, Quinta de S. Nicolau",
+      "city": "Corroios",
+      "district": "Setúbal",
+      "postalCode": "2855-069",
+      "lat": 38.6433225,
+      "lon": -9.1593873,
+      "phone": null,
+      "email": "jorge.duarte@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/corroios",
+      "pastor": "Jorge Duarte",
+      "members": null,
+      "services": {
+        "worship": "09:30",
+        "prayerMeeting": {
+          "day": "mon",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 09:30 | Segunda 20:30 | Quarta 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCeygUMQqgVs2VxAio167D_A",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/98665C53-6375-4CB7-B7F8-E79B83850DE3-scaled.jpeg",
+      "youtubeUrl": "https://www.youtube.com/@IASDCorroios",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/X_QSS-BKnQV5Mhvk0j7-p1zEQgdCi4b84eA7Eq5vV3qvuIpsm77FNF4JMN3R6mbuCPZnGxSmIg=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "elvas-igreja-adventista-do-setimo-dia-de-elvas",
+      "name": "Igreja Adventista do Sétimo Dia de Elvas",
+      "address": "Cidade Jardim, Torre 2, Praceta dos Descobrimentos",
+      "city": "Elvas",
+      "district": "Portalegre",
+      "postalCode": "7350-110",
+      "lat": 38.8806123,
+      "lon": -7.1637237,
+      "phone": null,
+      "email": "antonio.domingues@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/elvas",
+      "pastor": "António Domingues",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/elvas-scaled.jpg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "entroncamento-igreja-adventista-do-setimo-dia-de-entroncamento",
+      "name": "Igreja Adventista do Sétimo Dia de Entroncamento",
+      "address": "Rua 5 de Outubro 73",
+      "city": "Entroncamento",
+      "district": "Santarém",
+      "postalCode": "2330-095",
+      "lat": 39.46419,
+      "lon": -8.46657,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/entroncamento",
+      "pastor": "Carlos Batista",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Centro"
+    },
+    {
+      "id": "ermesinde-igreja-adventista-do-setimo-dia-de-ermesinde",
+      "name": "Igreja Adventista do Sétimo Dia de Ermesinde",
+      "address": "R. Rodrigues de Freitas 74",
+      "city": "Ermesinde",
+      "district": "Porto",
+      "postalCode": "4445-416",
+      "lat": 41.2146021,
+      "lon": -8.5539002,
+      "phone": null,
+      "email": "rui.bastos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/ermesinde",
+      "pastor": "Rui Bastos",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/ermesinde.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "espinho-igreja-adventista-de-espinho",
+      "name": "Igreja Adventista de Espinho",
+      "address": "Rua 26, nº 1035",
+      "city": "Espinho",
+      "district": "Porto",
+      "postalCode": "4500-285",
+      "lat": 41.00407063,
+      "lon": -8.63711263,
+      "phone": "920099710",
+      "email": "iasdespinho@adventistas.org.pt",
+      "website": "https://www.iasdespinho.pt",
+      "pastor": "Claudnei Ferreira",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:30 | Domingo 18:00",
+      "source": "directory+osm+osm",
+      "externalIds": {
+        "directory": "24179",
+        "celp": null,
+        "osm": "way/355327479"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC9mzx1jk6wqkzTBVVYWWpAw",
+      "whatsAppPhone": "920099710",
+      "facebook": "https://www.facebook.com/iasdespinho/",
+      "instagram": "https://www.instagram.com/iasdespinho/",
+      "youtubeUrl": "https://www.youtube.com/c/IASDEspinho",
+      "region": "Região Norte",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_mHy0S6ilOSTVvvXcqpB8YK4zgkXRXMSRrj7h-vOSis3VM=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "evora-igreja-adventista-do-setimo-dia-de-evora",
+      "name": "Igreja Adventista do Sétimo Dia de Évora",
+      "address": "R. da Cortiça 18",
+      "city": "Évora",
+      "district": "Évora",
+      "postalCode": "7005-353",
+      "lat": 38.5707742,
+      "lon": -7.9092808,
+      "phone": null,
+      "email": "antonio.domingues@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/vora",
+      "pastor": "António Domingues",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 9:30-11:30 | Quarta 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Captura-de-ecrã-2022-12-04-às-19.20.34.png",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "fafe-igreja-adventista-do-setimo-dia-de-fafe",
+      "name": "Igreja Adventista do Sétimo Dia de Fafe",
+      "address": "R. António Sérgio 47",
+      "city": "Fafe",
+      "district": "Braga",
+      "postalCode": "4820-256",
+      "lat": 41.4530701,
+      "lon": -8.1646607,
+      "phone": null,
+      "email": "rute.silva@adventistas.org.pt",
+      "website": null,
+      "pastor": "Rute Mesquita",
+      "members": null,
+      "services": null,
+      "servicesRaw": null,
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Fafe.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "faro-igreja-adventista-do-setimo-dia-de-faro",
+      "name": "Igreja Adventista do Sétimo Dia de Faro",
+      "address": "Av. Calouste Gulbenkian",
+      "city": "Faro",
+      "district": "Faro",
+      "postalCode": "8000-257",
+      "lat": 37.0255069,
+      "lon": -7.9374613,
+      "phone": null,
+      "email": "samuel.cabrito@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/faro",
+      "pastor": "Samuel Cabrito",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 09h45 | Quarta 20h00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Faro.jpeg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "figueira-da-foz-igreja-adventista-do-setimo-dia-da-figueira-da-foz",
+      "name": "Igreja Adventista do Sétimo Dia da Figueira da Foz",
+      "address": "R. Bartolomeu Dias 95",
+      "city": "Figueira da Foz",
+      "district": "Coimbra",
+      "postalCode": "3080-046",
+      "lat": 40.1503456,
+      "lon": -8.8494065,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/figueiradafoz",
+      "pastor": "Steven Couto",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCv4tsbzuHPnK490wOnJ0nIQ",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/figueira_da_foz.jpg",
+      "youtubeUrl": "https://youtube.com/channel/UCv4tsbzuHPnK490wOnJ0nIQ",
+      "region": "Região Centro",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_m-VSn1CoCTESIDXQweCRiY-4_D9VQ0DDCHuut8iGvx3g=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "funchal-igreja-adventista-do-setimo-dia-de-funchal",
+      "name": "Igreja Adventista do Sétimo Dia de Funchal",
+      "address": "Rua Conde Carvalhal 6-A",
+      "city": "Funchal",
+      "district": "Madeira",
+      "postalCode": "9060-011",
+      "lat": 32.6466629,
+      "lon": -16.8659718,
+      "phone": "910718548",
+      "email": "enrique.rodriguez@adventistas.org.pt",
+      "website": "https://iasdfunchal.xadow.info",
+      "pastor": "Enrique Cea Rodriguez",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC53fHuECM5YlEzTyFCNReFQ",
+      "whatsAppPhone": "910718548",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/funchal.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UC53fHuECM5YlEzTyFCNReFQ",
+      "region": "Região Madeira & Açores",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/1d5cxM_oZdcm7Qx6UMG9r6T2HH7BWsOZScdOKB_H9zgknLXYsp9MjCKMqDBhicOWXqmg44XtuA=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "fundao-igreja-adventista-do-setimo-dia-de-fundao",
+      "name": "Igreja Adventista do Sétimo Dia de Fundão",
+      "address": "Av. Monsenhor Santos Carreto, Lt. 27 R/C",
+      "city": "Fundão",
+      "district": "Castelo Branco",
+      "postalCode": "6230-292",
+      "lat": 40.137382,
+      "lon": -7.505266,
+      "phone": null,
+      "email": "rita.mano@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/fundao",
+      "pastor": "Rita Mano",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "19:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 19:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/fund_o.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "guarda-igreja-adventista-do-setimo-dia-de-guarda",
+      "name": "Igreja Adventista do Sétimo Dia de Guarda",
+      "address": "Rua do Pina 24 R/C, Guarda Gare",
+      "city": "Guarda",
+      "district": "Guarda",
+      "postalCode": "6300-847",
+      "lat": 40.7046066,
+      "lon": -7.1951392,
+      "phone": null,
+      "email": "rita.mano@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/guarda",
+      "pastor": "Rita Mano",
+      "members": null,
+      "services": {
+        "worship": "10:00"
+      },
+      "servicesRaw": "Sábado 10:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/guarda.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "guimaraes-igreja-adventista-do-setimo-dia-de-guimaraes",
+      "name": "Igreja Adventista do Sétimo Dia de Guimarães",
+      "address": "Rua Paulo VI 221, Urgezes",
+      "city": "Guimarães",
+      "district": "Braga",
+      "postalCode": "4810-508",
+      "lat": 41.4362589,
+      "lon": -8.2946213,
+      "phone": "915766966",
+      "email": "rute.silva@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/guimaraes",
+      "pastor": "Rute Mesquita",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCWffwqbct31iMPTLVsG8yPw",
+      "whatsAppPhone": "915766966",
+      "facebook": "https://www.facebook.com/iasd.guimaraes",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/guimar_es.jpg",
+      "youtubeUrl": "https://youtube.com/channel/UCWffwqbct31iMPTLVsG8yPw",
+      "region": "Região Norte",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/dbGNvvYWn1S602MdTTjzAL0kk19pcLaIh8bIFAHzm8mBwBBnqTwPwAGohFSjNaEfqzYhMham6w=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "horta-igreja-adventista-do-setimo-dia-de-horta",
+      "name": "Igreja Adventista do Sétimo Dia de Horta",
+      "address": "Rua Dr. Melo e Simas 5",
+      "city": "Horta",
+      "district": "Açores",
+      "postalCode": "9900-127",
+      "lat": 38.53541,
+      "lon": -28.62758,
+      "phone": null,
+      "email": "valdinei.costa@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/horta",
+      "pastor": "Valdinei Costa",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Horta.png",
+      "region": "Região Madeira & Açores"
+    },
+    {
+      "id": "lagoa-igreja-adventista-do-setimo-dia-de-lagoa",
+      "name": "Igreja Adventista do Sétimo Dia de Lagoa",
+      "address": "R. Carlos da Maia, 4",
+      "city": "Lagoa",
+      "district": "Faro",
+      "postalCode": "8400-380",
+      "lat": 37.1356468,
+      "lon": -8.448473,
+      "phone": null,
+      "email": "everaldo.carlos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/lagoa",
+      "pastor": "Everaldo Carlos",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "node/8082351384"
+      },
+      "lastVerified": "2026-04-24",
+      "facebook": "https://www.facebook.com/iasdlagoa",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/photo_2025-02-25_11-35-12.jpg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "lagos-igreja-adventista-do-setimo-dia-de-lagos",
+      "name": "Igreja Adventista do Sétimo Dia de Lagos",
+      "address": "Rua dos Camachinhos 5-A",
+      "city": "Lagos",
+      "district": "Faro",
+      "postalCode": "8600-725",
+      "lat": 37.1033944,
+      "lon": -8.6744032,
+      "phone": null,
+      "email": "valdinei.costa@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/lagos",
+      "pastor": "Valdinei Costa",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "19:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 19:00 (Inverno) 20:00 (Verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "lajes-do-pico-igreja-adventista-do-setimo-dia-de-fetais",
+      "name": "Igreja Adventista do Sétimo Dia de Fetais",
+      "address": "Estrada Regional – Fetais da Calheta de Nesquim",
+      "city": "Lajes do Pico",
+      "district": "Açores",
+      "postalCode": "9930-053",
+      "lat": 38.41166692,
+      "lon": -28.07193736,
+      "phone": null,
+      "email": "valdinei.costa@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/fetais",
+      "pastor": "Valdinei Costa",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/fetais.jpg",
+      "region": "Região Madeira & Açores"
+    },
+    {
+      "id": "leiria-igreja-adventista-do-setimo-dia-da-gandara-dos-olivais",
+      "name": "Igreja Adventista do Sétimo Dia da Gândara dos Olivais",
+      "address": "Urbanização do Brejo 7",
+      "city": "Leiria",
+      "district": "Leiria",
+      "postalCode": "2415-650",
+      "lat": 39.7644806,
+      "lon": -8.8234078,
+      "phone": "+351 21 351 0910",
+      "email": "moises.silva@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/gandaradosolivais",
+      "pastor": "Moisés Silva",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Terça 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/g_ndara_dos_olivais.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "leiria-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia de Leiria",
+      "address": "R. Padre Lino António, Lt. 42 R/C, Cruz da Areia, Ap. 1063",
+      "city": "Leiria",
+      "district": "Leiria",
+      "postalCode": "2410-055",
+      "lat": 39.7437902,
+      "lon": -8.8071119,
+      "phone": null,
+      "email": "moises.silva@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/leiria",
+      "pastor": "Moisés Silva",
+      "members": null,
+      "services": {
+        "worship": "09:45",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 09:45 | Quarta 20:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "node/5908243007"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCaBq4GbpPcrlfGbFsBtMD9A",
+      "facebook": "https://www.facebook.com/iasdleiria/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/leiria.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UCaBq4GbpPcrlfGbFsBtMD9A",
+      "region": "Região Centro",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/1GwTwo6IdYyZ94SvGtMrwKe63cHSkqp3pnX8RzoYU690teEDEKmaeaHod5YcBKm2Sa1XYsqxwA=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "lisboa-igreja-adventista-do-setimo-dia-de-alvalade",
+      "name": "Igreja Adventista do Sétimo Dia de Alvalade",
+      "address": "Rua Acácio Paiva, 29;35",
+      "city": "Lisboa",
+      "district": "Lisboa",
+      "postalCode": "1700-011",
+      "lat": 38.7559314,
+      "lon": -9.1435494,
+      "phone": null,
+      "email": "antonio.amorim@adventistas.org.pt",
+      "website": "https://iasdalvalade.pt/",
+      "pastor": "António Amorim",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 1º culto 09:00 2º culto 12:00 | Terça 15:00 e 19:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/277526675"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCPd1Lr_xYtl_M67yJGXpScA",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/lisboa_alvalade-scaled.jpg",
+      "youtubeUrl": "https://www.youtube.com/c/IASDAlvalade",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/DW-kjKAzaSwYHXnrf6b5npdqT6nhsNHZ7BgYGx3ZNRVyACHYHOdwlbi9wkES75hPcOlnautqFKE=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "lisboa-igreja-adventista-do-setimo-dia-general-rocadas",
+      "name": "Igreja Adventista do Sétimo Dia General Roçadas",
+      "address": "Av. Gen. Roçadas 36",
+      "city": "Lisboa",
+      "district": "Lisboa",
+      "postalCode": "1170-163",
+      "lat": 38.7260613,
+      "lon": -9.1280417,
+      "phone": null,
+      "email": "paula.amorim@adventistas.org.pt",
+      "website": "https://iasdlxrocadas.pt/",
+      "pastor": "Irene Paula Amorim",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCeKa18mnCMkXOe5wbMtLbpg",
+      "instagram": "https://www.instagram.com/iasdlisboarocadas/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/20221029_174523-scaled.jpg",
+      "youtubeUrl": "https://www.youtube.com/@iasdlisboarocadas",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/9uYpWSgG06P-9Iv7wdBVBPfg8ZkGlBbEpH32dhATlqzvPZ7718cJtgJXWryaYl4zvVGGnloi=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "lisboa-igreja-central-de-lisboa",
+      "name": "Igreja Central de Lisboa",
+      "address": "R. Joaquim Bonifácio, 17",
+      "city": "Lisboa",
+      "district": "Lisboa",
+      "postalCode": "1169-150",
+      "lat": 38.72760248,
+      "lon": -9.14130084,
+      "phone": "+351 21 353 81 77",
+      "email": "comunicacoes.lxcentral@adventistas.org.pt",
+      "website": "http://www.iasdcentral.pt",
+      "pastor": "António Amorim",
+      "members": 500,
+      "services": {
+        "sabbathSchool": "09:45",
+        "worship": "11:00",
+        "prayerMeeting": {
+          "day": "sun",
+          "time": "18:30"
+        }
+      },
+      "servicesRaw": "Saturday: 9:45 am Sabbath School, 11 am Worship Sunday 6:30 pm Public Meeting Wednesday: 3:00 pm Prayer Meeting, 7:30",
+      "source": "directory+osm",
+      "externalIds": {
+        "directory": "54895",
+        "celp": null,
+        "osm": "way/99804283"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCfQB270x4OCF0_C8KYvFCBA",
+      "instagram": "https://www.instagram.com/iasd.lxcentral",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Lisboa_Central_2024.png",
+      "youtubeUrl": "https://www.youtube.com/user/IASDLisboaCentral",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/9BZQzn2e2-OfTcPCFuEgNLwlvlnOUkr_INSGd7ynvDna1JQ7ggmmTT-fS2TVxTEJ3tZBOkUrDvU=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "loule-igreja-adventista-do-setimo-dia-de-loule",
+      "name": "Igreja Adventista do Sétimo Dia de Loulé",
+      "address": "Praceta Estanco Louro 9A R/C",
+      "city": "Loulé",
+      "district": "Faro",
+      "postalCode": "8100-231",
+      "lat": 37.13271393,
+      "lon": -8.00407072,
+      "phone": null,
+      "email": "everaldo.carlos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/loule",
+      "pastor": "Everaldo Carlos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Loule.jpeg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "marinha-grande-igreja-adventista-do-setimo-dia-de-marinha-grande",
+      "name": "Igreja Adventista do Sétimo Dia de Marinha Grande",
+      "address": "Rua das Flores 13-C",
+      "city": "Marinha Grande",
+      "district": "Leiria",
+      "postalCode": "2430-269",
+      "lat": 39.7247431,
+      "lon": -8.9671171,
+      "phone": null,
+      "email": "moises.silva@adventistas.org.pt",
+      "website": null,
+      "pastor": "Moisés Silva",
+      "members": null,
+      "services": null,
+      "servicesRaw": null,
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Centro"
+    },
+    {
+      "id": "porto-igreja-adventista-do-setimo-dia-de-matosinhos",
+      "name": "Igreja Adventista do Sétimo Dia de Matosinhos",
+      "address": "Rua D. João I 130",
+      "city": "Matosinhos",
+      "district": "Porto",
+      "postalCode": "4450-161",
+      "lat": 41.181095,
+      "lon": -8.6877299,
+      "phone": null,
+      "email": "milu.cordeiro@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/matosinhos",
+      "pastor": "Maria da Luz Cordeiro",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "node/11413690770"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCWjttp9VapBF_BQ9mS8V_Cg",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/De-Grupo-a-IASD-Mirandela-13-scaled.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UCWjttp9VapBF_BQ9mS8V_Cg",
+      "region": "Região Norte",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/rMZLNs7fE6mI8sGhqySx2pR_fDiHFdXbxE7uLt5LddOEOxSH18ruGny4CaVIxSXTizYXhplcGA=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "mirandela-igreja-adventista-do-setimo-dia-de-mirandela",
+      "name": "Igreja Adventista do Sétimo Dia de Mirandela",
+      "address": "Rua Professor Pintor Gil Teixeira Lopes 36",
+      "city": "Mirandela",
+      "district": "Bragança",
+      "postalCode": "5370-474",
+      "lat": 41.489615,
+      "lon": -7.1774792,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/mirandela",
+      "pastor": "David Mano",
+      "members": null,
+      "services": {
+        "worship": "09:30",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 09:30 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Mirandela-scaled.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "moinho-do-torrao-igreja-adventista-do-setimo-dia-de-moinho-do-torrao",
+      "name": "Igreja Adventista do Sétimo Dia de Moinho do Torrão",
+      "address": "Monte dos Pereiros",
+      "city": "Moinho do Torrão",
+      "district": "Évora",
+      "postalCode": null,
+      "lat": 38.2955098,
+      "lon": -8.2176967,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "pastor": "Eurico Vidro",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "15:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 15:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24"
+    },
+    {
+      "id": "moura-igreja-adventista-do-setimo-dia-de-moura",
+      "name": "Igreja Adventista do Sétimo Dia de Moura",
+      "address": "Rua Roque Antunes 10 R/C Esq.",
+      "city": "Moura",
+      "district": "Beja",
+      "postalCode": "7860-183",
+      "lat": 38.1393456,
+      "lon": -7.4549616,
+      "phone": null,
+      "email": "alin.barreto@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/moura",
+      "pastor": "Alin Barreto",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "nisa-igreja-adventista-do-setimo-dia-de-nisa",
+      "name": "Igreja Adventista do Sétimo Dia de Nisa",
+      "address": "Rua Júlio Basso 1",
+      "city": "Nisa",
+      "district": "Portalegre",
+      "postalCode": "6050-315",
+      "lat": 39.5151844,
+      "lon": -7.6482171,
+      "phone": null,
+      "email": "antonio.domingues@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/nisa",
+      "pastor": "António Domingues",
+      "members": null,
+      "services": {
+        "worship": "10:00"
+      },
+      "servicesRaw": "Sábado 10:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "odivelas-igreja-adventista-do-setimo-dia-em-odivelas",
+      "name": "Igreja Adventista do Sétimo Dia de Odivelas",
+      "address": "Rua José Malhoa 16-A (à R. Egas Moniz)",
+      "city": "Odivelas",
+      "district": "Lisboa",
+      "postalCode": "2675-396",
+      "lat": 38.8080466,
+      "lon": -9.1686708,
+      "phone": "968577645",
+      "email": "artur.machado@adventistas.org.pt",
+      "website": "http://iasdodivelas.weebly.com",
+      "pastor": "Artur Machado",
+      "members": null,
+      "services": {
+        "worship": "09:30",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 09:30 | Sábado 11:30 | Quarta 20:00",
+      "source": "directory+osm",
+      "externalIds": {
+        "directory": "52791",
+        "celp": null,
+        "osm": "node/4732034357"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC5oYAggABhnNLRVukR4g_lg",
+      "whatsAppPhone": "968577645",
+      "facebook": "https://www.facebook.com/adventistasodivelas/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Odivelas.jpg",
+      "youtubeUrl": "https://www.youtube.com/@IASDOdivelas",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/XDa_XSd3EmsnjFY00v4ns_9kVbdkOBtuqQwTe_U_pl4kYRO3PAtoXWoNs9y4EUlbCS3OUEY2Pg=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "oliveira-de-azemeis-igreja-adventista-do-setimo-dia-de-oliveira-de-azemeis",
+      "name": "Igreja Adventista do Sétimo Dia de Oliveira de Azeméis",
+      "address": "Rua Manuel Brandão 110",
+      "city": "Oliveira de Azeméis",
+      "district": "Aveiro",
+      "postalCode": "3720-252",
+      "lat": 40.836556,
+      "lon": -8.4800257,
+      "phone": null,
+      "email": "luis.rosa@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/oliveiradeazemeis",
+      "pastor": "Luís Rosa",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "19:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 19:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Norte"
+    },
+    {
+      "id": "oliveira-do-douro-igreja-adventista-do-setimo-dia-de-oliveira-do-douro",
+      "name": "Igreja Adventista do Sétimo Dia de Oliveira do Douro",
+      "address": "Rua Dr. Gaspar da Costa Leite 395",
+      "city": "Oliveira do Douro",
+      "district": "Porto",
+      "postalCode": "4430-387",
+      "lat": 41.122296,
+      "lon": -8.5819411,
+      "phone": "925005669",
+      "email": "enoque.nunes@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/oliveiradodouro",
+      "pastor": "Enoque Nunes",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC28hdbeuxg9I78AXf9lYXvQ",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/oliveira_do_douro.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UC28hdbeuxg9I78AXf9lYXvQ",
+      "region": "Região Norte",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kcUBFwrdGKFlC0um-pYLsBqqSnzHEzJv75JyiDWqFMRw=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "oliveira-do-douro-igreja-adventista-do-setimo-dia-caod",
+      "name": "Igreja Adventista do Sétimo Dia CAOD",
+      "address": "Rua do Jorgim 166",
+      "city": "Oliveira do Douro",
+      "district": "Porto",
+      "postalCode": "4430-436",
+      "lat": 41.12031,
+      "lon": -8.57978,
+      "phone": null,
+      "email": "milu.cordeiro@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/caod",
+      "pastor": "Maria da Luz Cordeiro",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 19:30 (crianças) 20:00 (igreja/adultos)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/caod.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "oliveira-do-hospital-igreja-adventista-do-setimo-dia-de-oliveira-do-hospital",
+      "name": "Igreja Adventista do Sétimo Dia de Oliveira do Hospital",
+      "address": "Av. Calouste Gulbenkian 7-B R/C",
+      "city": "Oliveira do Hospital",
+      "district": "Coimbra",
+      "postalCode": "3400-161",
+      "lat": 40.3791857,
+      "lon": -7.8572148,
+      "phone": null,
+      "email": "ronaldo.nascimento@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/oliveiradohospital",
+      "pastor": "Ronaldo Nascimento",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/oliveira_do_hospital.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "ourem-igreja-adventista-do-setimo-dia-de-ourem",
+      "name": "Igreja Adventista do Sétimo Dia de Ourém",
+      "address": "Av. Dom Nuno Álvares Pereira 235, Cave Loja B",
+      "city": "Ourém",
+      "district": "Santarém",
+      "postalCode": "2490-486",
+      "lat": 39.6570917,
+      "lon": -8.5838649,
+      "phone": null,
+      "email": "iasd.ourem@adventistas.org.pt",
+      "website": "https://adventistas.org.pt/ourem",
+      "pastor": "Carlos Batista",
+      "members": null,
+      "services": {
+        "worship": "10:00"
+      },
+      "servicesRaw": "Sábado 10:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "instagram": "https://www.instagram.com/iasdourem",
+      "region": "Região Centro"
+    },
+    {
+      "id": "paivas-igreja-adventista-do-setimo-dia-de-paivas",
+      "name": "Igreja Adventista do Sétimo Dia de Paivas",
+      "address": "Praça Eça de Queiroz 7 R/C",
+      "city": "Paivas",
+      "district": "Setúbal",
+      "postalCode": "2845-344",
+      "lat": 38.6196695,
+      "lon": -9.1163991,
+      "phone": null,
+      "email": "jorge.duarte@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/paivas",
+      "pastor": "Jorge Duarte",
+      "members": null,
+      "services": {
+        "worship": "09:45",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 09:45 | Terça 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/paivas.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "porto-igreja-adventista-de-pedroso",
+      "name": "Igreja Adventista de Pedroso",
+      "address": null,
+      "city": null,
+      "district": "Porto",
+      "postalCode": null,
+      "lat": 41.06259,
+      "lon": -8.55706,
+      "phone": "+351916212762",
+      "email": "iasdpedroso@gmail.com",
+      "website": "http://iasd-pedroso.blogspot.com",
+      "pastor": null,
+      "members": 61,
+      "services": {
+        "sabbathSchool": "09:45",
+        "worship": "11:30",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Saturday 9:45 am Sabbath School, 11:30 am Worship Wednesday 8:30 pm Prayer Service",
+      "source": "directory",
+      "externalIds": {
+        "directory": "31167",
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24"
+    },
+    {
+      "id": "penafiel-igreja-adventista-do-setimo-dia-de-penafiel",
+      "name": "Igreja Adventista do Sétimo Dia de Penafiel",
+      "address": "Avenida Soares de Moura 80",
+      "city": "Penafiel",
+      "district": "Porto",
+      "postalCode": "4560-493",
+      "lat": 41.2073235,
+      "lon": -8.2808237,
+      "phone": "925005669",
+      "email": "enoque.nunes@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/penafiel",
+      "pastor": "Enoque Nunes",
+      "members": null,
+      "services": {
+        "worship": "15:30"
+      },
+      "servicesRaw": "Sábado 15:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "whatsAppPhone": "925005669",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Penafiel.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "penela-igreja-adventista-do-setimo-dia-de-penela",
+      "name": "Igreja Adventista do Sétimo Dia de Penela",
+      "address": "Serra de Santa Maria",
+      "city": "Penela",
+      "district": "Coimbra",
+      "postalCode": null,
+      "lat": 40.029442,
+      "lon": -8.3902395,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "pastor": "Daniel Bastos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "19:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 19:30 | Sexta 19:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24"
+    },
+    {
+      "id": "peniche-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia",
+      "address": "Rua do Vale Verde, 1",
+      "city": "Peniche",
+      "district": "Santarém",
+      "postalCode": "2520-491",
+      "lat": 39.3582304,
+      "lon": -9.3846912,
+      "phone": null,
+      "email": "isaac.almeida@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/peniche",
+      "pastor": "Isaac Almeida",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00 (via zoom)",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/355296974"
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/F05753CD-D461-4F57-891B-A5BBE1148720-scaled.jpeg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "pinhal-novo-igreja-adventista-do-setimo-dia-de-pinhal-novo",
+      "name": "Igreja Adventista do Sétimo Dia de Pinhal Novo",
+      "address": "Rua Mouzinho de Albuquerque 35-B",
+      "city": "Pinhal Novo",
+      "district": "Setúbal",
+      "postalCode": "2955-210",
+      "lat": 38.6285171,
+      "lon": -8.9147775,
+      "phone": null,
+      "email": "dario.santos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/pinhalnovo",
+      "pastor": "Dário Santos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/pinhal_novo.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "pombal-igreja-adventista-do-setimo-dia-de-pombal",
+      "name": "Igreja Adventista do Sétimo Dia de Pombal",
+      "address": "Rua Albergaria dos Doze 39 R/C Esq.",
+      "city": "Pombal",
+      "district": "Leiria",
+      "postalCode": "3100-320",
+      "lat": 39.8833444,
+      "lon": -8.6182495,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/pombal",
+      "pastor": "Steven Couto",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:00 (inverno) 20:30 (verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Centro"
+    },
+    {
+      "id": "ponta-delgada-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia",
+      "address": "Rua de Sant'Anna, 72",
+      "city": "Ponta Delgada",
+      "district": "Açores",
+      "postalCode": "9500-108",
+      "lat": 37.7452572,
+      "lon": -25.6697086,
+      "phone": "928121691",
+      "email": "eduardo.teixeira@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/pontadelgada",
+      "pastor": "José Eduardo Teixeira",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Terça 19:15",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/355300782"
+      },
+      "lastVerified": "2026-04-24",
+      "whatsAppPhone": "928121691",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/DSC01162-scaled.jpg",
+      "region": "Região Madeira & Açores"
+    },
+    {
+      "id": "ponte-de-sor-igreja-adventista-do-setimo-dia-de-ponte-de-sor",
+      "name": "Igreja Adventista do Sétimo Dia de Ponte de Sor",
+      "address": "Rua João Pedro de Andrade 6",
+      "city": "Ponte de Sor",
+      "district": "Portalegre",
+      "postalCode": "7400-264",
+      "lat": 39.2528731,
+      "lon": -8.0117856,
+      "phone": null,
+      "email": "eurico.vidro@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/pontedesor",
+      "pastor": "Eurico Vidro",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "19:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 19:00 (inverno) 20:00 (verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/ponte_de_sor.jpg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "portalegre-igreja-adventista-do-setimo-dia-de-portalegre",
+      "name": "Igreja Adventista do Sétimo Dia de Portalegre",
+      "address": "Rua 1.º de Maio 103",
+      "city": "Portalegre",
+      "district": "Portalegre",
+      "postalCode": "7300-205",
+      "lat": 39.2888605,
+      "lon": -7.6455588,
+      "phone": null,
+      "email": "hernani.moura@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/portalegre",
+      "pastor": "Hernani Moura",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/portalegre.jpg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "portimao-igreja-adventista-do-setimo-dia-de-portimao",
+      "name": "Igreja Adventista do Sétimo Dia de Portimão",
+      "address": "Rua das Oliveiras 49, Bairro do Pontal",
+      "city": "Portimão",
+      "district": "Faro",
+      "postalCode": "8500-601",
+      "lat": 37.1296932,
+      "lon": -8.5392203,
+      "phone": null,
+      "email": "everaldo.carlos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/portimao",
+      "pastor": "Everaldo Carlos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/portim_o.jpg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "portimao-igreja-adventista-do-setimo-dia-de-portimao-leste",
+      "name": "Igreja Adventista do Sétimo Dia de Portimão Leste",
+      "address": "Tv. dos Bairros 23",
+      "city": "Portimão",
+      "district": "Faro",
+      "postalCode": "8500-426",
+      "lat": 37.1488734,
+      "lon": -8.5468083,
+      "phone": null,
+      "email": "valdinei.costa@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/portimaoleste",
+      "pastor": "Valdinei Costa",
+      "members": null,
+      "services": null,
+      "servicesRaw": null,
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "porto-igreja-adventista-do-setimo-dia-do-porto",
+      "name": "Igreja Adventista do Sétimo Dia do Porto",
+      "address": "Rua Ferreira Cardoso, 103",
+      "city": "Porto",
+      "district": "Porto",
+      "postalCode": "4300-198 PORTO",
+      "lat": 41.1470737,
+      "lon": -8.5970411,
+      "phone": null,
+      "email": "rui.bastos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/porto",
+      "pastor": "Rui Bastos",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 09:45 | Terça 15:00 e 20:30",
+      "source": "osm+merged",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/355278402"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCmZ0gLYpHrkgKH6-rRD6vsA",
+      "facebook": "https://www.facebook.com/IgrejaAdventistaDoPorto.Portugal",
+      "instagram": "https://www.instagram.com/adventistasporto",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/porto.jpg",
+      "youtubeUrl": "https://www.youtube.com/@AdventistasPorto",
+      "region": "Região Norte",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/H1yhh2AkNr2ddtiNwfDxdnXf_5ogXUhTDaFOQNTrH06k8b434yX-xbN1n-o1BThtPuQBckW2zQ=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "porto-santo-igreja-adventista-do-setimo-dia-de-porto-santo",
+      "name": "Igreja Adventista do Sétimo Dia de Porto Santo",
+      "address": "Sítio da Vila, Rua Dr. Pedro Lomelino 3-B",
+      "city": "Porto Santo",
+      "district": "Madeira",
+      "postalCode": "9400-163",
+      "lat": 33.0615131,
+      "lon": -16.3342787,
+      "phone": "966718767",
+      "email": null,
+      "website": "https://www.adventistas.org.pt/portosanto",
+      "pastor": "Tiago Albino",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "whatsAppPhone": "966718767",
+      "region": "Região Madeira & Açores"
+    },
+    {
+      "id": "povoa-de-santa-iria-igreja-adventista-do-setimo-dia-da-povoa-de-santa-iria",
+      "name": "Igreja Adventista do Sétimo Dia da Póvoa de Santa Iria",
+      "address": "Praceta Jaime Cortesão 1",
+      "city": "Póvoa de Santa Iria",
+      "district": "Lisboa",
+      "postalCode": "2625-170",
+      "lat": 38.8567625,
+      "lon": -9.0705813,
+      "phone": null,
+      "email": "paula.amorim@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/povoadestiria",
+      "pastor": "Irene Paula Amorim",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 09:45 | Quarta 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/p_voa_de_st___iria.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "povoa-de-santo-adriao-igreja-adventista-do-setimo-dia-de-povoa-de-santo-adriao",
+      "name": "Igreja Adventista do Sétimo Dia de Póvoa de Santo Adrião",
+      "address": "Rua dos Malmequeres 27 C/V, Casal do Privilégio",
+      "city": "Póvoa de Santo Adrião",
+      "district": "Lisboa",
+      "postalCode": "2620-406",
+      "lat": 38.8018813,
+      "lon": -9.1667026,
+      "phone": null,
+      "email": "ana.dossantos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/povoadestadriao",
+      "pastor": "Ana dos Santos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCsLQ89__YQwXPx-hGnAwE-w",
+      "instagram": "https://www.instagram.com/iasdpsadriao",
+      "youtubeUrl": "https://www.youtube.com/channel/UCsLQ89__YQwXPx-hGnAwE-w",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/KLnG2bUV2-H_34xWPZbQDxlfhXLMuEB4ZIxmOlXAR225oLbMANXXJAueyj63tm7_3fjvXI73bA=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "quarteira-igreja-adventista-do-setimo-dia-de-quarteira",
+      "name": "Igreja Adventista do Sétimo Dia de Quarteira",
+      "address": "Rua Gil Eanes 13",
+      "city": "Quarteira",
+      "district": "Faro",
+      "postalCode": "8125-220",
+      "lat": 37.0690047,
+      "lon": -8.1057966,
+      "phone": null,
+      "email": "everaldo.carlos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/quarteira",
+      "pastor": "Everaldo Carlos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Quarteira.jpeg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "queluz-igreja-adventista-do-setimo-dia-de-queluz",
+      "name": "Igreja Adventista do Sétimo Dia de Queluz",
+      "address": "Av. General Humberto Delgado 19, Monte Abraão",
+      "city": "Queluz",
+      "district": "Lisboa",
+      "postalCode": "2745-280",
+      "lat": 38.7645728,
+      "lon": -9.2582691,
+      "phone": null,
+      "email": "artur.machado@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/queluz",
+      "pastor": "Artur Machado",
+      "members": null,
+      "services": {
+        "worship": "10:00"
+      },
+      "servicesRaw": "Sábado 10:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCf9ajy0-cCcJvvj_hLwd_vQ",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Queluz.jpeg",
+      "youtubeUrl": "https://youtube.com/channel/UCf9ajy0-cCcJvvj_hLwd_vQ",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/Sr4-m6V4c0vgcWx1FDZkerUBDaHOwVGtPjT9N6AUgaDzyTaePCTzCWqclXAQvs2hVMO-xyKFhg=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "reboleira-igreja-adventista-do-setimo-dia-de-reboleira",
+      "name": "Igreja Adventista do Sétimo Dia de Reboleira",
+      "address": "Rua Dona Filipa de Lencastre 53-A",
+      "city": "Reboleira",
+      "district": "Lisboa",
+      "postalCode": "2700-263",
+      "lat": 38.755599,
+      "lon": -9.2424441,
+      "phone": null,
+      "email": "antonio.rodrigues@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/reboleira",
+      "pastor": "António Rodrigues",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00 | Domingo 19:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "ribeira-de-nisa-igreja-adventista-do-setimo-dia-de-ribeira-de-nisa",
+      "name": "Igreja Adventista do Sétimo Dia de Ribeira de Nisa",
+      "address": "Av. do Estacal 34, Monte Carvalho",
+      "city": "Ribeira de Nisa",
+      "district": "Portalegre",
+      "postalCode": "7300-430",
+      "lat": 39.327478,
+      "lon": -7.4206254,
+      "phone": null,
+      "email": "hernani.moura@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/ribeiradenisa",
+      "pastor": "Hernani Moura",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/WhatsApp-Image-2023-02-04-at-08.23.28.jpeg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "rio-maior-igreja-adventista-do-setimo-dia-de-rio-maior",
+      "name": "Igreja Adventista do Sétimo Dia de Rio Maior",
+      "address": "Zona Industrial Lt 17",
+      "city": "Rio Maior",
+      "district": "Santarém",
+      "postalCode": "2040-357",
+      "lat": 39.3188502,
+      "lon": -8.9122988,
+      "phone": null,
+      "email": "isaac.almeida@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/riomaior",
+      "pastor": "Isaac Almeida",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Domingo 19:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/rio-maior.jpeg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "sacavem-igreja-adventista-do-setimo-dia-de-sacavem",
+      "name": "Igreja Adventista do Sétimo Dia de Sacavém",
+      "address": "Urbanização Terraços da Ponte, Quinta do Mocho, Lt. 42",
+      "city": "Sacavém",
+      "district": "Lisboa",
+      "postalCode": "2685-119",
+      "lat": 38.7997918,
+      "lon": -9.1166905,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/sacavem",
+      "pastor": "Rúben dos Santos",
+      "members": null,
+      "services": {
+        "worship": "09:30",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 09:30 | Quarta 20:00 | Domingo 8:00 | Sexta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCAqF059wJ_idhk7cqpuqW3Q",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/sacav_m.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UCAqF059wJ_idhk7cqpuqW3Q",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/NN49_1rO61RvVWi0sMNKEqeSBjNDsmi7vnvhHj1eZ0tQOTgV6zhfxpxqbKerBRirOBmxFzcUww=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "salvaterra-de-magos-igreja-adventista-do-setimo-dia-de-salvaterra-de-magos",
+      "name": "Igreja Adventista do Sétimo Dia de Salvaterra de Magos",
+      "address": "Estr. do Tejo 117",
+      "city": "Salvaterra de Magos",
+      "district": "Santarém",
+      "postalCode": "2120-051",
+      "lat": 39.0249942,
+      "lon": -8.7929278,
+      "phone": null,
+      "email": "augusto.fernandes@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/salvaterrademagos",
+      "pastor": "Augusto Fernandes",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/salvaterra_de_magos.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "sangalhos-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia de Sangalhos",
+      "address": "Rua da Corredoura",
+      "city": "Sangalhos",
+      "district": "Aveiro",
+      "postalCode": "3780-125",
+      "lat": 40.4902884,
+      "lon": -8.4710639,
+      "phone": null,
+      "email": "luis.fonseca@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/sangalhos",
+      "pastor": "Luís Fonseca",
+      "members": null,
+      "services": {
+        "sabbathSchool": "09:45",
+        "worship": "11:00"
+      },
+      "servicesRaw": "Saturday: 9:45 am Sabbath School, 11 am Worship",
+      "source": "directory+osm",
+      "externalIds": {
+        "directory": "52790",
+        "celp": null,
+        "osm": "way/355795078"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCXEeCyKS7I69JMuPhLSQ15A",
+      "facebook": "https://www.facebook.com/iasdsangalhos",
+      "instagram": "https://www.instagram.com/iasd.sangalhos/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Sangalhos.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UCXEeCyKS7I69JMuPhLSQ15A",
+      "region": "Região Centro",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/Go_g36FInAmIKS6qcIzs5XfFIl8QozOCt4kmrycaOhZiqyVEzcDfitYFVPK6KtZVSI7FzDDYB2I=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "santa-maria-da-feira-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia",
+      "address": "Rua da Circunvalação",
+      "city": "Santa Maria da Feira",
+      "district": "Porto",
+      "postalCode": "4520-196",
+      "lat": 40.9323562,
+      "lon": -8.5338033,
+      "phone": null,
+      "email": "claudnei.ferreira@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/santamariadafeira",
+      "pastor": "Claudnei Ferreira",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Terça 20:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/355571391"
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/santa_maria_da_feira.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "santana-igreja-adventista-do-setimo-dia-de-santana",
+      "name": "Igreja Adventista do Sétimo Dia de Santana",
+      "address": "R. Casal das Oliveiras 7",
+      "city": "Santana",
+      "district": "Coimbra",
+      "postalCode": "3090-771",
+      "lat": 40.2177751,
+      "lon": -8.7543708,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/santana",
+      "pastor": "Steven Couto",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quinta 21:00 (verão) 20:30 (inverno)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/santana.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "santarem-igreja-adventista-do-setimo-dia-de-santarem",
+      "name": "Igreja Adventista do Sétimo Dia de Santarém",
+      "address": "R. 1.º de Julho 3",
+      "city": "Santarém",
+      "district": "Santarém",
+      "postalCode": "2005-496",
+      "lat": 39.257411,
+      "lon": -8.6894271,
+      "phone": null,
+      "email": "ines.sasu@adventistas.org.pt",
+      "website": "https://www.iasdsantarem.pt/",
+      "pastor": "Inês Sasu",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Terça 20:00 (zoom)",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/1174570080"
+      },
+      "lastVerified": "2026-04-24",
+      "instagram": "https://www.instagram.com/iasd.santarem/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Santarem.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "santo-andre-igreja-adventista-do-setimo-dia-de-santo-andre",
+      "name": "Igreja Adventista do Sétimo Dia de Santo André",
+      "address": "Bairro das Panteras Cor de Rosa, Bl. C, 3/2 R/C Dtº B",
+      "city": "Santo André",
+      "district": "Setúbal",
+      "postalCode": "7500-140",
+      "lat": 38.0619858,
+      "lon": -8.7855011,
+      "phone": null,
+      "email": "dario.santos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/santoandre",
+      "pastor": "Dário Santos",
+      "members": null,
+      "services": {
+        "worship": "10:00"
+      },
+      "servicesRaw": "Sábado 10:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "sao-joao-da-ribeira-igreja-adventista-do-setimo-dia-de-sao-joao-da-ribeira",
+      "name": "Igreja Adventista do Sétimo Dia de São João da Ribeira",
+      "address": "R. da Igreja 11",
+      "city": "São João da Ribeira",
+      "district": "Santarém",
+      "postalCode": "2040-452",
+      "lat": 39.2806079,
+      "lon": -8.8615609,
+      "phone": null,
+      "email": "ines.sasu@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/saojoaodaribeira",
+      "pastor": "Inês Sasu",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Terça 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/são-joão-da-ribeira.jpeg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "leiria-igreja-adventista-do-7-dia-de-sao-jorge",
+      "name": "Igreja Adventista do 7º Dia de São Jorge",
+      "address": "Rua das Faínhas, 8 - Cabeceiras - S. Jorge",
+      "city": "São Jorge",
+      "district": "Leiria",
+      "postalCode": "2480-054",
+      "lat": 39.6203205,
+      "lon": -8.8530545,
+      "phone": null,
+      "email": "moises.silva@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/saojorge",
+      "pastor": "Moisés Silva",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/979431006"
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/s_o_jorge.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "sao-mateus-igreja-adventista-do-setimo-dia-de-sao-mateus",
+      "name": "Igreja Adventista do Sétimo Dia de São Mateus",
+      "address": "Rua de Pocinhos 151",
+      "city": "São Mateus",
+      "district": "Braga",
+      "postalCode": "4765-703",
+      "lat": 41.3903533,
+      "lon": -8.4084863,
+      "phone": null,
+      "email": "rute.silva@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/saomateus",
+      "pastor": "Rute Mesquita",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/s_o_mateus.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "sao-roque-do-pico-igreja-adventista-do-setimo-dia-de-sao-roque-do-pico",
+      "name": "Igreja Adventista do Sétimo Dia de São Roque do Pico",
+      "address": "Rua do Poço 34, Cais do Pico",
+      "city": "São Roque do Pico",
+      "district": "Açores",
+      "postalCode": "9940-361",
+      "lat": 38.52985104,
+      "lon": -28.32430317,
+      "phone": null,
+      "email": "valdinei.costa@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/saoroquedopico",
+      "pastor": "Valdinei Costa",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "19:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 19:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/sao_roque_pico.jpg",
+      "region": "Região Madeira & Açores"
+    },
+    {
+      "id": "sernancelhe-igreja-adventista-do-setimo-dia-de-sernancelhe",
+      "name": "Igreja Adventista do Sétimo Dia de Sernancelhe",
+      "address": "Av. Tílias 34",
+      "city": "Sernancelhe",
+      "district": "Viseu",
+      "postalCode": "3640-211",
+      "lat": 40.89698157,
+      "lon": -7.49566078,
+      "phone": null,
+      "email": "luis.paulo@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/sernancelhe",
+      "pastor": "Luís Paulo Vasconcelos",
+      "members": null,
+      "services": {
+        "worship": "10:00"
+      },
+      "servicesRaw": "Sábado 10:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Sernancelhe.jpeg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "serpins-igreja-adventista-do-setimo-dia-de-serpins",
+      "name": "Igreja Adventista do Sétimo Dia de Serpins",
+      "address": "Cruzamento do Vale de Figueiras",
+      "city": "Serpins",
+      "district": "Coimbra",
+      "postalCode": "3200-354",
+      "lat": 40.1571144,
+      "lon": -8.2077741,
+      "phone": null,
+      "email": "ronaldo.nascimento@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/serpins",
+      "pastor": "Ronaldo Nascimento",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 09:45 | Quarta 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/serpins.jpg",
+      "region": "Região Centro"
+    },
+    {
+      "id": "serta-igreja-adventista-do-setimo-dia-da-serta",
+      "name": "Igreja Adventista do Sétimo Dia da Sertã",
+      "address": "Rua dos Defensores da Pátria 28",
+      "city": "Sertã",
+      "district": "Castelo Branco",
+      "postalCode": "6100-757",
+      "lat": 39.80907,
+      "lon": -8.09691,
+      "phone": null,
+      "email": "carlos.aires@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/serta",
+      "pastor": "Carlos Aires",
+      "members": null,
+      "services": {
+        "worship": "09:30",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "18:30"
+        }
+      },
+      "servicesRaw": "Sábado 09:30 | Quarta 18:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "region": "Região Centro",
+      "pictureUrl": "/uploads/1789135189853-fnamfn.webp"
+    },
+    {
+      "id": "setubal-igreja-adventista-do-setimo-dia",
+      "name": "Igreja Adventista do Sétimo Dia de Setúbal",
+      "address": "Rua Latino Coelho 8",
+      "city": "Setúbal",
+      "district": "Setúbal",
+      "postalCode": "2900-105 Setúbal",
+      "lat": 38.5265957,
+      "lon": -8.8879653,
+      "phone": null,
+      "email": "dario.santos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/setubal",
+      "pastor": "Dário Santos",
+      "members": null,
+      "services": {
+        "worship": "09:45",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 09:45 | Quarta 20:30",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/355299810"
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCftj0T1j_ODLyZkzIw3LfNQ",
+      "facebook": "https://www.facebook.com/adventistas.setubal",
+      "instagram": "https://www.instagram.com/iasd.setubal/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/set_bal.jpg",
+      "youtubeUrl": "https://www.youtube.com/@IASD.Setubal",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/wwzYwOlgArVv1gbtc3-bAWdu5-qYQKHJDDaFcmUHsaaHKu21dsOfgqk0b3D-6JsY0vnzEs41YDw=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "sines-igreja-adventista-do-setimo-dia-de-sines",
+      "name": "Igreja Adventista do Sétimo Dia de Sines",
+      "address": "Largo Júdice Fialho 1, Loja A e B",
+      "city": "Sines",
+      "district": "Setúbal",
+      "postalCode": "7520-269",
+      "lat": 37.9560552,
+      "lon": -8.8715538,
+      "phone": null,
+      "email": "dario.santos@adventistas.org.pt",
+      "website": "https://adventistas.org.pt/sines",
+      "pastor": "Dário Santos",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado: 10h00 | Quarta-feira 20h00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "sintra-igreja-adventista-do-setimo-dia-de-sintra",
+      "name": "Igreja Adventista do Sétimo Dia de Sintra",
+      "address": "Av. Gen. José Estevão de Morais Sarmento 10",
+      "city": "Sintra",
+      "district": "Lisboa",
+      "postalCode": "2710-583",
+      "lat": 38.8355446,
+      "lon": -9.3522371,
+      "phone": null,
+      "email": "ana.dossantos@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/sintra",
+      "pastor": "Ana dos Santos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Sintra_.png",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "tomar-igreja-adventista-do-setimo-dia-de-tomar",
+      "name": "Igreja Adventista do Sétimo Dia de Tomar",
+      "address": "Av. Dom Nuno Álvares Pereira",
+      "city": "Tomar",
+      "district": "Santarém",
+      "postalCode": "2300-532",
+      "lat": 39.5978759,
+      "lon": -8.4098267,
+      "phone": null,
+      "email": null,
+      "website": "https://www.adventistas.org.pt/tomar",
+      "pastor": "Carlos Batista",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00 | Domingo 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "facebook": "https://www.facebook.com/adventistastomar/",
+      "instagram": "https://www.instagram.com/adventistastomar/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/tomar.png",
+      "region": "Região Centro"
+    },
+    {
+      "id": "torres-vedras-igreja-adventista-do-setimo-dia-de-torres-vedras",
+      "name": "Igreja Adventista do Sétimo Dia de Torres Vedras",
+      "address": "R. Dias Neiva 12 Loja A",
+      "city": "Torres Vedras",
+      "district": "Lisboa",
+      "postalCode": "2560-319",
+      "lat": 39.0940746,
+      "lon": -9.2594035,
+      "phone": null,
+      "email": "isaac.almeida@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/torresvedras",
+      "pastor": "Isaac Almeida",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UC5HtC11aY_Hr8KXzx9rQr9A",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Torres-Vedras-scaled.jpg",
+      "youtubeUrl": "https://www.youtube.com/@IASDTorresVedras",
+      "region": "Região Lisboa & Vale do Tejo",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/EGprUoG4QATkwAUPUKcnPD4Xh5uuekwOk31RoTTDZPtj_i1eMdqGWAgkvatvF5vq35xxWjuyUw=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "vale-queimado-igreja-adventista-do-setimo-dia-de-vale-queimado",
+      "name": "Igreja Adventista do Sétimo Dia de Vale Queimado",
+      "address": "Rua Florbela Espanca 1 – Vale Queimado, Salvaterra de Magos",
+      "city": "Vale Queimado",
+      "district": "Santarém",
+      "postalCode": "2120-114",
+      "lat": 39.02354,
+      "lon": -8.74746,
+      "phone": null,
+      "email": "jorge.machado@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/valequeimado",
+      "pastor": "Jorge Machado",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "17:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 17:00 (inverno) 18:00 (verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vale_queimado.png",
+      "youtubeUrl": "https://www.youtube.com/@IASDValeQueimado",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "valenca-igreja-adventista-do-setimo-dia-de-valenca",
+      "name": "Igreja Adventista do Sétimo Dia de Valença",
+      "address": "Av. Sá Carneiro, Loja 19, Edifício Europa",
+      "city": "Valença",
+      "district": "Viana do Castelo",
+      "postalCode": "4930-587",
+      "lat": 42.0273051,
+      "lon": -8.6404204,
+      "phone": null,
+      "email": "luis.ferreira@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/valenca",
+      "pastor": "Luís Ferreira",
+      "members": null,
+      "services": null,
+      "servicesRaw": null,
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCvymIiFw90Q6g7XXDKXpr3g",
+      "youtubeUrl": "https://youtube.com/channel/UCvymIiFw90Q6g7XXDKXpr3g",
+      "region": "Região Norte",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lbuOTbHCmWp_hNRxE1x7Ofl4hDma6WDtXyW-n_tfVYLg=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "viana-do-castelo-igreja-adventista-do-setimo-dia-de-viana-do-castelo",
+      "name": "Igreja Adventista do Sétimo Dia de Viana do Castelo",
+      "address": "Largo Manuel Couto Viana 7",
+      "city": "Viana do Castelo",
+      "district": "Viana do Castelo",
+      "postalCode": "4900-299",
+      "lat": 41.7009871,
+      "lon": -8.8270786,
+      "phone": null,
+      "email": "luis.ferreira@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/vianadocastelo",
+      "pastor": "Luís Ferreira",
+      "members": null,
+      "services": null,
+      "servicesRaw": "Sábado 10:00 | Quarta 19:30 (Hora de Inverno) 20h00 (Hora de Verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "region": "Região Norte"
+    },
+    {
+      "id": "vila-do-conde-igreja-adventista-do-setimo-dia-de-vila-do-conde",
+      "name": "Igreja Adventista do Sétimo Dia de Vila do Conde",
+      "address": "Rua da Independência da Guiné 221",
+      "city": "Vila do Conde",
+      "district": "Porto",
+      "postalCode": "4480-755",
+      "lat": 41.353267,
+      "lon": -8.7510674,
+      "phone": null,
+      "email": "rute.silva@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/viladoconde",
+      "pastor": "Rute Mesquita",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:30 (inverno) 21:00 (verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_do_conde.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "vila-franca-de-xira-igreja-adventista-do-setimo-dia-de-vila-franca-de-xira",
+      "name": "Igreja Adventista do Sétimo Dia de Vila Franca de Xira",
+      "address": "Rua Noel Perdigão 23-A",
+      "city": "Vila Franca de Xira",
+      "district": "Lisboa",
+      "postalCode": "2600-218",
+      "lat": 38.9563938,
+      "lon": -8.9876141,
+      "phone": null,
+      "email": "paula.amorim@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/vilafrancadexira",
+      "pastor": "Irene Paula Amorim",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_franca_de_xira.jpg",
+      "region": "Região Lisboa & Vale do Tejo"
+    },
+    {
+      "id": "vila-nova-de-gaia-igreja-adventista-do-setimo-dia-de-vila-nova-de-gaia",
+      "name": "Igreja Adventista do Sétimo Dia de Vila Nova de Gaia",
+      "address": "Rua Soares dos Reis 287",
+      "city": "Vila Nova de Gaia",
+      "district": "Porto",
+      "postalCode": "4400-316",
+      "lat": 41.1131245,
+      "lon": -8.6050923,
+      "phone": "925005669",
+      "email": "enoque.nunes@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/vilanovadegaia",
+      "pastor": "Enoque Nunes",
+      "members": null,
+      "services": {
+        "worship": "09:45",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 09:45 | Quarta 20:00 (inverno) 20:30 (verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_nova_de_gaia.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "vila-nova-de-monsarros-igreja-adventista-do-setimo-dia-de-vila-nova-de-monsarros",
+      "name": "Igreja Adventista do Sétimo Dia de Vila Nova de Monsarros",
+      "address": "Rua Além Rio",
+      "city": "Vila Nova de Monsarros",
+      "district": "Aveiro",
+      "postalCode": "3780-566",
+      "lat": 40.4078225,
+      "lon": -8.3974904,
+      "phone": null,
+      "email": "luis.fonseca@adventistas.org.pt",
+      "website": "https://igrejaadventistavnm.net",
+      "pastor": "Luís Fonseca",
+      "members": null,
+      "services": {
+        "worship": "09:45",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:30"
+        }
+      },
+      "servicesRaw": "Sábado 09:45 | Terça 20:30",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCqxEpLw2QY8JSF9236mbpBQ",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_nova_de_monsarros.jpg",
+      "youtubeUrl": "https://www.youtube.com/user/IASDVNM",
+      "region": "Região Centro",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kZsCKuE421ivtWcJL9mk5tcOGyZq6FTNefJbmAIB9BAg=s120-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "id": "vila-real-igreja-adventista-do-setimo-dia-de-vila-real",
+      "name": "Igreja Adventista do Sétimo Dia de Vila Real",
+      "address": "R. do Boque, Timpeira (junto ao Intermarché)",
+      "city": "Vila Real",
+      "district": "Vila Real",
+      "postalCode": "5000-717",
+      "lat": 41.3100466,
+      "lon": -7.7308758,
+      "phone": null,
+      "email": "elias.godoy@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/vilareal",
+      "pastor": "Elias Godoy",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "19:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 19:00 (inverno) 20:30 (verão)",
+      "source": "osm",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": "way/807921048"
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_real_tm.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "vila-real-de-santo-antonio-igreja-adventista-do-setimo-dia-de-vila-real-de-santo-antonio",
+      "name": "Igreja Adventista do Sétimo Dia de Vila Real de Santo António",
+      "address": "Rua dos Combatentes da Grande Guerra, Bl. 14, Porta 2",
+      "city": "Vila Real de Santo António",
+      "district": "Faro",
+      "postalCode": "8900-285",
+      "lat": 37.1946052,
+      "lon": -7.4155628,
+      "phone": null,
+      "email": "samuel.cabrito@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/vilarealdesantoantonio",
+      "pastor": "Samuel Cabrito",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "tue",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Terça 20:00",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_real_de_santo_ant_nio.jpg",
+      "region": "Região Alentejo & Algarve"
+    },
+    {
+      "id": "vila-verde-igreja-adventista-do-setimo-dia-de-vila-verde",
+      "name": "Igreja Adventista do Sétimo Dia de Vila Verde",
+      "address": "Avenida Professor Machado Vilela 70",
+      "city": "Vila Verde",
+      "district": "Braga",
+      "postalCode": "4730-180",
+      "lat": 41.65046293,
+      "lon": -8.43700083,
+      "phone": null,
+      "email": "ruben.martins@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/vilaverde",
+      "pastor": "Rúben Martins",
+      "members": null,
+      "services": null,
+      "servicesRaw": null,
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-12-20",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IMG_9457-scaled.jpg",
+      "region": "Região Norte"
+    },
+    {
+      "id": "viseu-igreja-adventista-do-setimo-dia-de-viseu",
+      "name": "Igreja Adventista do Sétimo Dia de Viseu",
+      "address": "Rua Ponte de Pau 1",
+      "city": "Viseu",
+      "district": "Viseu",
+      "postalCode": "3510-100",
+      "lat": 40.6626758,
+      "lon": -7.9125014,
+      "phone": null,
+      "email": "luis.paulo@adventistas.org.pt",
+      "website": "https://www.adventistas.org.pt/viseu",
+      "pastor": "Luís Paulo Vasconcelos",
+      "members": null,
+      "services": {
+        "worship": "10:00",
+        "prayerMeeting": {
+          "day": "wed",
+          "time": "20:00"
+        }
+      },
+      "servicesRaw": "Sábado 10:00 | Quarta 20:00 (inverno) 20:30 (verão)",
+      "source": "manual",
+      "externalIds": {
+        "directory": null,
+        "celp": null,
+        "osm": null
+      },
+      "lastVerified": "2026-04-24",
+      "youtubeChannelId": "UCYEZSVdicLsOyX5eEr7tgkw",
+      "facebook": "https://www.facebook.com/adventistasviseu",
+      "instagram": "https://www.instagram.com/adventistasviseu/",
+      "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/viseu.jpg",
+      "youtubeUrl": "https://www.youtube.com/channel/UCYEZSVdicLsOyX5eEr7tgkw",
+      "region": "Região Centro",
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/xilY2ex-pQCBtcWBqYUc9w0M-kSminBg22On93owTHC-Dy5Ilm5Q0XrZGmXaH_bbEFoM5MgL_-Y=s120-c-k-c0x00ffffff-no-rj"
+    }
+  ]
+}

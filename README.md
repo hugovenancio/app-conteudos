@@ -1,7 +1,7 @@
 # Conteúdos da app Adventista
 
 Daqui a app vai buscar conteúdos novos (devocionais, planos, estudos,
-livros e histórias do Espaço Kids), sem
+livros, histórias do Espaço Kids e a lista de igrejas), sem
 precisar de uma versão nova nas lojas. Quem usa a app nunca vê este
 repositório: os conteúdos aparecem nas prateleiras como os outros.
 
@@ -112,6 +112,45 @@ versão da app:
 
 A app guarda a lista, por isso a mudança vale também sem internet. Versões
 da app anteriores a este campo ignoram-no e ficam fechadas.
+
+## Igrejas (Portugal)
+
+A lista de igrejas da app está em `igrejas/pt.json`. A app lê-a ao abrir
+(no máximo de 30 em 30 minutos), guarda-a para funcionar sem internet e
+nunca fica à espera dela: abre sempre com a lista que já tem e troca-a
+quando chega a nova. Vale a partir da versão 1.8.1; as versões anteriores
+usam a lista que trazem.
+
+Ao contrário dos conteúdos, este ficheiro **edita-se no sítio** (como o
+`manifest.json`).
+
+- **Adicionar uma igreja:** copiar uma entrada parecida, mudar o `id`
+  (único, só letras minúsculas, números e hífenes) e os dados. Os campos
+  que faltarem ficam vazios.
+- **Corrigir:** mudar o campo (morada, `pastor`, `servicesRaw`, `lat`/`lon`…).
+- **Esconder:** pôr `"hidden": true`. Sai da lista, do mapa e da pesquisa;
+  quem a tinha como «a minha igreja» continua a vê-la. Prefira esconder a
+  apagar.
+- **Horários:** `servicesRaw` é o texto mostrado; `services` é o que a app
+  usa para «próximo culto»:
+  `{"worship": "10:00", "sabbathSchool": "09:30", "prayerMeeting": {"day": "wed", "time": "20:00"}}`
+  (dias: `sun`, `mon`, `tue`, `wed`, `thu`, `fri`, `sat`).
+- **Distrito:** `district` é o filtro da lista (Lisboa, Porto, Madeira,
+  Açores…). Um distrito novo aparece sozinho nos filtros.
+- **Diretos:** `youtubeChannelId` (o `UC…` do canal) faz a igreja aparecer
+  em «Em direto» quando transmite.
+
+Proteções: uma entrada estragada (sem `id` ou `name`) é ignorada; um
+ficheiro com menos de 20 igrejas válidas é rejeitado inteiro e a app
+continua com a lista anterior.
+
+Para comparar com a lista oficial da UPASD (preenche só campos vazios e
+mostra as igrejas que faltam), no repositório da app:
+
+```sh
+node scripts/sync-upasd.mjs --target ../app-conteudos/igrejas/pt.json          # só mostra
+node scripts/sync-upasd.mjs --target ../app-conteudos/igrejas/pt.json --apply  # escreve
+```
 
 ## Publicar
 
