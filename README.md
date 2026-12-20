@@ -260,9 +260,46 @@ Os novos aparecem no fim e são gratuitos. Fotografia 1080×1350 (4:5);
 }]
 ```
 
-Um aviso de cada vez (o primeiro ativo); só aparece na língua em que tem
-título. O `id` não deve mudar: quem fecha um aviso não o volta a ver.
-(O cartão no Início está a ser desenhado; o formato fica este.)
+Aparece no Início, entre «A minha igreja» e «Hoje».
+
+- Um aviso de cada vez (o primeiro ativo); só aparece na língua em que tem
+  `titulo`.
+- `de` / `ate` (`AAAA-MM-DD`, ambos opcionais): dias em que aparece.
+- `data` (opcional): texto livre ao lado de «AVISO», p. ex. «5 a 7 de fevereiro».
+- Com `imagem` é um cartão grande com a fotografia; sem `imagem` é uma faixa
+  azul-petróleo com um ícone dourado.
+- O `id` não deve mudar: quem fecha um aviso (✕) não o volta a ver nesse
+  telemóvel. Para o mostrar outra vez, usa um `id` novo.
+- `botao` só aparece se houver `link`. O `link` pode ser:
+  - um endereço `https://…`;
+  - uma página da app: `app:biblia`, `app:licao`, `app:devocionais`,
+    `app:planos`, `app:emDireto`, `app:igrejas`, `app:oracao`, `app:porDoSol`,
+    `app:kids`, `app:adventistaPlus`;
+  - um estudo: `app:estudo/<id do estudo>`;
+  - uma igreja: `app:igreja/<id da igreja>`.
+
+#### Avisos só para algumas igrejas
+
+Sem `igrejas` nem `distritos`, o aviso aparece a toda a gente. Com eles, só
+aparece a quem escolheu uma dessas igrejas como «A minha igreja» (ou uma
+igreja desse distrito):
+
+```json
+"avisos": [{
+  "id": "gandara-almoco-2027-01",
+  "titulo": { "pt": "Almoço de confraternização" },
+  "data": { "pt": "Sábado, 16 de janeiro" },
+  "texto": { "pt": "Depois do culto, no salão. Traz um prato para partilhar." },
+  "igrejas": ["leiria-igreja-adventista-do-setimo-dia-da-gandara-dos-olivais"]
+}]
+```
+
+- `igrejas`: lista de `id` tal como estão em `igrejas/pt.json` (procura o
+  nome da igreja nesse ficheiro e copia o `id`).
+- `distritos`: lista de distritos tal como aparecem em `igrejas/pt.json`
+  (`"Leiria"`, `"Madeira"`, `"Açores"`…). Maiúsculas e acentos não contam.
+- Se usares os dois, basta cumprir um deles.
+- Quem não escolheu nenhuma igreja não vê avisos destes.
 
 ## Publicar
 
