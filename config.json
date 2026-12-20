@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "interruptores": {
+    "biblia": true,
+    "licao": true,
+    "devocionais": true,
+    "livros": true,
+    "estudos": true,
+    "planos": true,
+    "emDireto": true,
+    "igrejas": true,
+    "oracao": true,
+    "porDoSol": true,
+    "kids": true
+  },
+  "diretos": {
+    "pt": [
+      {
+        "channelId": "UC2u0YKqbOavRBczfmAo8GeQ",
+        "name": "Igreja Adventista de Paivas",
+        "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_mpvc7wVvyzyV2pHKMPqvkqE7AgHlr90s0cR_zWheGWhw=s120-c-k-c0x00ffffff-no-rj"
+      }
+    ],
+    "es": [],
+    "esconder": []
+  },
+  "imagens": {
+    "epocas": [],
+    "circulos": {}
+  },
+  "fundos": {
+    "novos": [],
+    "esconder": []
+  },
+  "versiculos": {
+    "datas": {},
+    "novos": []
+  },
+  "avisos": []
+}

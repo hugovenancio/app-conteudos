@@ -152,6 +152,118 @@ node scripts/sync-upasd.mjs --target ../app-conteudos/igrejas/pt.json          #
 node scripts/sync-upasd.mjs --target ../app-conteudos/igrejas/pt.json --apply  # escreve
 ```
 
+## Definições da app (`config.json`)
+
+O `config.json` muda coisas da app sem nova versão nas lojas (a partir da
+1.8.1). Edita-se no sítio, como o `manifest.json`. Tudo é opcional: um
+campo em falta deixa a app como vem; uma entrada mal escrita é ignorada.
+As imagens podem ser um caminho neste repositório (`imagens/natal.webp`)
+ou um endereço `https://`.
+
+### Interruptores — desligar uma secção
+
+```json
+"interruptores": { "kids": false }
+```
+
+`false` desliga; `true` (ou sem a linha) liga. Chaves: `biblia`, `licao`,
+`devocionais`, `livros`, `estudos`, `planos`, `emDireto`, `igrejas`,
+`oracao`, `porDoSol`, `kids`. Uma secção desligada sai do Menu e do Início;
+quem lá chegar por outro caminho vê «Esta secção está temporariamente
+indisponível». Serve para emergências (um problema até sair a correção).
+
+### Diretos — canais em «Em direto»
+
+```json
+"diretos": {
+  "pt": [{ "channelId": "UC…", "name": "Igreja Adventista de X", "avatar": "https://…" }],
+  "br": [ … ],
+  "es": [ … ],
+  "esconder": ["UC…"]
+}
+```
+
+- `pt` / `br`: substituem a lista de canais extra que vem com a app (por
+  isso a de Portugal já tem Paivas). As igrejas com `youtubeChannelId` em
+  `igrejas/pt.json` já aparecem sozinhas; aqui vão os outros canais.
+- `es`: canais para os países hispânicos (além do Nuevo Tiempo).
+- `esconder`: canais que não devem aparecer (de qualquer lista).
+- `channelId` é o `UC…` do canal (não o @nome).
+
+### Imagens — fotografia do Início e círculos
+
+```json
+"imagens": {
+  "semana": ["imagens/a.webp", { "foto": "https://…", "credito": "Nome" }],
+  "sabado": [ … ],
+  "epocas": [{ "de": "2026-12-20", "ate": "2026-12-26", "foto": "imagens/natal.webp" }],
+  "circulos": { "sunset": "…", "devotionals": "…", "prayer": "…", "church": "…", "kids": "…" }
+}
+```
+
+- `semana` / `sabado`: substituem as fotografias do Início (uma por dia,
+  em rotação). Paisagem, 1080 px de largura, sem texto em baixo.
+- `epocas`: entre as datas, esta fotografia fica no Início todos os dias
+  (Natal, Páscoa, Semana de Oração).
+- `circulos`: os círculos do Início. Quadradas, 360×360.
+
+### Fundos para partilhar versículos
+
+```json
+"fundos": {
+  "novos": [
+    { "id": "natal", "foto": "fundos/natal.webp", "cor": "#FFD9A0" },
+    { "id": "oliva", "cores": ["#7A9A6B", "#40613F", "#17301F"] }
+  ],
+  "esconder": ["sunset-golden"]
+}
+```
+
+Os novos aparecem no fim e são gratuitos. Fotografia 1080×1350 (4:5);
+`cor` é a cor das aspas e do traço; `cores` faz um degradê de 3 cores.
+`esconder` usa o `id` dos fundos da app (ver `src/data/shareBackgrounds.ts`).
+
+### Versículo do dia
+
+```json
+"versiculos": {
+  "datas": {
+    "12-25": {
+      "texto": { "pt": "Porque um menino nos nasceu…", "en": "For to us a child is born…", "es": "Porque un niño nos es nacido…" },
+      "referencia": { "pt": "Isaías 9:6", "en": "Isaiah 9:6", "es": "Isaías 9:6" },
+      "tema": "hope"
+    }
+  },
+  "novos": [ { "texto": { … }, "referencia": { … }, "tema": "faith" } ],
+  "substituir": false
+}
+```
+
+- `datas` («MM-DD»): o versículo desse dia, todos os anos.
+- `novos`: entram na rotação, junto com os da app.
+- `substituir: true`: só os `novos` (os da app saem da rotação).
+- Temas: `sabbath`, `peace`, `faith`, `hope`, `praise`, `love`, `strength`.
+- Em espanhol, sem texto `es`, mostra o inglês.
+
+### Avisos no Início
+
+```json
+"avisos": [{
+  "id": "congresso-jovens-2027",
+  "de": "2027-01-02", "ate": "2027-01-20",
+  "titulo": { "pt": "Congresso de Jovens 2027" },
+  "data": { "pt": "5 a 7 de fevereiro" },
+  "texto": { "pt": "Em Fátima. Inscrições abertas até 20 de janeiro." },
+  "imagem": "avisos/congresso.webp",
+  "botao": { "pt": "Inscrever" },
+  "link": "https://…"
+}]
+```
+
+Um aviso de cada vez (o primeiro ativo); só aparece na língua em que tem
+título. O `id` não deve mudar: quem fecha um aviso não o volta a ver.
+(O cartão no Início está a ser desenhado; o formato fica este.)
+
 ## Publicar
 
 Basta fazer commit na `main`. A app vê a mudança da próxima vez que abrir
