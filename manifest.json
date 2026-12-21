@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-19T09:08:16Z",
+  "updatedAt": "2026-12-21T00:30:29Z",
   "hideBundled": [],
   "adventistaPlus": "aberto",
   "items": [
@@ -2102,6 +2102,33 @@
         },
         "ageBand": "4-10 anos",
         "hero": "kids/nascimento-jesus-video/destaque.webp"
+      }
+    },
+    {
+      "id": "sansao-dalila-video",
+      "kind": "kids",
+      "tier": "free",
+      "version": 1,
+      "featured": true,
+      "order": 1,
+      "title": {
+        "pt": "Sansão e Dalila"
+      },
+      "subtitle": {
+        "pt": "O homem mais forte da Bíblia"
+      },
+      "description": {
+        "pt": "Deus deu a Sansão uma força enorme, mas Dalila queria descobrir o seu segredo. Uma história sobre confiar em Deus e guardar as Suas promessas."
+      },
+      "cover": "kids/sansao-dalila-video/capa.webp",
+      "newUntil": "2027-02-01T00:00:00Z",
+      "extra": {
+        "medium": "video",
+        "youtube": {
+          "pt": "https://youtu.be/NzYiqRWKFoQ"
+        },
+        "ageBand": "4-10 anos",
+        "hero": "kids/sansao-dalila-video/destaque.webp"
       }
     }
   ]
