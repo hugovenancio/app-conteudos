@@ -266,6 +266,9 @@ Aparece no Início, entre «A minha igreja» e «Hoje».
   `titulo`.
 - `de` / `ate` (`AAAA-MM-DD`, ambos opcionais): dias em que aparece.
 - `data` (opcional): texto livre ao lado de «AVISO», p. ex. «5 a 7 de fevereiro».
+- Imagem: horizontal, 1412×1000 px (WebP), na pasta `avisos/`. O texto fica
+  em baixo à esquerda e o ✕ em cima à direita; o que importa vai na faixa do
+  meio, porque o cartão corta um pouco em cima e em baixo.
 - Com `imagem` é um cartão grande com a fotografia; sem `imagem` é uma faixa
   azul-petróleo com um ícone dourado.
 - O `id` não deve mudar: quem fecha um aviso (✕) não o volta a ver nesse

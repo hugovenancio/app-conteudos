@@ -36,5 +36,21 @@
     "datas": {},
     "novos": []
   },
-  "avisos": []
+  "avisos": [
+    {
+      "id": "sermao-nacional-2027",
+      "de": "2026-12-26",
+      "ate": "2027-01-09",
+      "titulo": {
+        "pt": "Sermão Nacional"
+      },
+      "data": {
+        "pt": "9 de janeiro"
+      },
+      "texto": {
+        "pt": "«Eis-me aqui!», com o Pr. José Lagoa\nSábado, 11:15 · Açores 10:15"
+      },
+      "imagem": "avisos/sermao-nacional-2027.webp"
+    }
+  ]
 }
