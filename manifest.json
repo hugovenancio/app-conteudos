@@ -1,7 +1,9 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T00:30:29Z",
-  "hideBundled": [],
+  "updatedAt": "2026-12-26T23:57:43Z",
+  "hideBundled": [
+    "david-comic"
+  ],
   "adventistaPlus": "aberto",
   "items": [
     {
@@ -2129,6 +2131,40 @@
         },
         "ageBand": "4-10 anos",
         "hero": "kids/sansao-dalila-video/destaque.webp"
+      }
+    },
+    {
+      "id": "david-golias-bd",
+      "kind": "kids",
+      "tier": "plus",
+      "version": 1,
+      "files": {
+        "pt": "kids/david-golias-bd/pt-v1.json",
+        "en": "kids/david-golias-bd/pt-v1.json",
+        "es": "kids/david-golias-bd/pt-v1.json"
+      },
+      "title": {
+        "pt": "David e Golias",
+        "en": "David and Goliath",
+        "es": "David y Goliat"
+      },
+      "subtitle": {
+        "pt": "Banda Desenhada",
+        "en": "Comic",
+        "es": "Historieta"
+      },
+      "description": {
+        "pt": "Um gigante desafia Israel e ninguém tem coragem de o enfrentar. David, um jovem pastor, confia em Deus e avança com uma funda e cinco pedras lisas.",
+        "en": "A giant challenges Israel and no one dares to face him. David, a young shepherd, trusts God and steps forward with a sling and five smooth stones.",
+        "es": "Un gigante desafía a Israel y nadie se atreve a enfrentarlo. David, un joven pastor, confía en Dios y avanza con una honda y cinco piedras lisas."
+      },
+      "cover": "kids/david-golias-bd/capa.webp",
+      "newUntil": "2027-02-01T00:00:00Z",
+      "extra": {
+        "medium": "comic",
+        "category": "comics",
+        "ageBand": "4-10 anos",
+        "durationMinutes": 5
       }
     }
   ]
