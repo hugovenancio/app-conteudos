@@ -267,12 +267,14 @@ Aparece no Início, entre «A minha igreja» e «Hoje».
 - `de` / `ate` (`AAAA-MM-DD`, ambos opcionais): dias em que aparece.
 - `data` (opcional): texto livre ao lado de «AVISO», p. ex. «5 a 7 de fevereiro».
 - Imagem: horizontal, 1412×1000 px (WebP), na pasta `avisos/`. O texto fica
-  em baixo à esquerda e o ✕ em cima à direita; o que importa vai na faixa do
-  meio, porque o cartão corta um pouco em cima e em baixo.
+  em baixo à esquerda (e, na 1.8.1, o ✕ em cima à direita); o que importa vai
+  na faixa do meio, porque o cartão corta um pouco em cima e em baixo.
 - Com `imagem` é um cartão grande com a fotografia; sem `imagem` é uma faixa
   azul-petróleo com um ícone dourado.
-- O `id` não deve mudar: quem fecha um aviso (✕) não o volta a ver nesse
-  telemóvel. Para o mostrar outra vez, usa um `id` novo.
+- Os avisos não se fecham: saem sozinhos no fim do dia `ate`. Põe sempre essa
+  data, senão o aviso fica no Início até o tirares daqui.
+- A versão 1.8.1 da app ainda tem um ✕: aí, quem fechou um aviso só o volta a
+  ver se o `id` mudar.
 - `botao` só aparece se houver `link`. O `link` pode ser:
   - um endereço `https://…`;
   - uma página da app: `app:biblia`, `app:licao`, `app:devocionais`,
