@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-26T23:57:43Z",
+  "updatedAt": "2026-12-27T00:04:30Z",
   "hideBundled": [
     "david-comic"
   ],
@@ -2084,7 +2084,7 @@
       "kind": "kids",
       "tier": "free",
       "version": 1,
-      "featured": true,
+      "featured": false,
       "order": 0,
       "title": {
         "pt": "O Nascimento de Jesus"
@@ -2164,8 +2164,11 @@
         "medium": "comic",
         "category": "comics",
         "ageBand": "4-10 anos",
-        "durationMinutes": 5
-      }
+        "durationMinutes": 5,
+        "hero": "kids/david-golias-bd/hero.webp"
+      },
+      "featured": true,
+      "order": 0
     }
   ]
 }
