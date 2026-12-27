@@ -51,6 +51,25 @@
         "pt": "«Eis-me aqui!», com o Pr. José Lagoa\nSábado, 11:15 · Açores 10:15"
       },
       "imagem": "avisos/sermao-nacional-2027.webp"
+    },
+    {
+      "id": "bd-david-golias",
+      "de": "2026-12-27",
+      "ate": "2027-01-31",
+      "titulo": {
+        "pt": "David e Golias"
+      },
+      "data": {
+        "pt": "Kids"
+      },
+      "texto": {
+        "pt": "A nova BD já chegou!"
+      },
+      "imagem": "avisos/bd-david-golias.webp",
+      "botao": {
+        "pt": "Abrir o Kids"
+      },
+      "link": "app:kids"
     }
   ]
 }

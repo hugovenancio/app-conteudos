@@ -262,8 +262,9 @@ Os novos aparecem no fim e são gratuitos. Fotografia 1080×1350 (4:5);
 
 Aparece no Início, entre «A minha igreja» e «Hoje».
 
-- Um aviso de cada vez (o primeiro ativo); só aparece na língua em que tem
-  `titulo`.
+- Pode haver vários ativos ao mesmo tempo: aparecem em carrossel, pela ordem
+  desta lista. As versões da app sem carrossel mostram só o primeiro ativo.
+- Só aparecem na língua em que têm `titulo`.
 - `de` / `ate` (`AAAA-MM-DD`, ambos opcionais): dias em que aparece.
 - `data` (opcional): texto livre ao lado de «AVISO», p. ex. «5 a 7 de fevereiro».
 - Imagem: horizontal, 1412×1000 px (WebP), na pasta `avisos/`. O texto fica
