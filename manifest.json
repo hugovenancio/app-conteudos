@@ -1,10 +1,16 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T00:04:30Z",
+  "updatedAt": "2026-12-27T00:07:55Z",
   "hideBundled": [
     "david-comic"
   ],
   "adventistaPlus": "aberto",
+  "kidsDestaque": [
+    "david-golias-bd",
+    "sansao-dalila-video",
+    "daniel-comic",
+    "jonas-comic"
+  ],
   "items": [
     {
       "id": "rv1909",
