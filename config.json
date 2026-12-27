@@ -53,11 +53,11 @@
       "imagem": "avisos/sermao-nacional-2027.webp"
     },
     {
-      "id": "bd-david-golias",
+      "id": "bd-moises-mar-vermelho",
       "de": "2026-12-27",
       "ate": "2027-01-31",
       "titulo": {
-        "pt": "David e Golias"
+        "pt": "Moisés e o\nMar Vermelho"
       },
       "data": {
         "pt": "Kids"
@@ -65,7 +65,7 @@
       "texto": {
         "pt": "A nova BD já chegou!"
       },
-      "imagem": "avisos/bd-david-golias.webp",
+      "imagem": "avisos/bd-moises-mar-vermelho.webp",
       "botao": {
         "pt": "Abrir o Kids"
       },
