@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T00:13:59Z",
+  "updatedAt": "2026-12-27T18:11:00Z",
   "hideBundled": [
     "david-comic"
   ],
   "adventistaPlus": "aberto",
   "kidsDestaque": [
+    "moises-mar-vermelho-bd",
     "arca-noe-bd",
     "david-golias-bd",
     "sansao-dalila-video",
@@ -2138,6 +2139,35 @@
         },
         "ageBand": "4-10 anos",
         "hero": "kids/sansao-dalila-video/destaque.webp"
+      }
+    },
+    {
+      "id": "moises-mar-vermelho-bd",
+      "kind": "kids",
+      "tier": "free",
+      "version": 1,
+      "featured": true,
+      "order": 0,
+      "files": {
+        "pt": "kids/moises-mar-vermelho-bd/pt-v1.json"
+      },
+      "title": {
+        "pt": "Moisés e o Mar Vermelho"
+      },
+      "subtitle": {
+        "pt": "Banda Desenhada"
+      },
+      "description": {
+        "pt": "O povo de Israel fica entre o mar e o exército do Faraó. Moisés confia em Deus, estende o cajado e o Mar Vermelho abre-se para todos passarem."
+      },
+      "cover": "kids/moises-mar-vermelho-bd/capa.webp",
+      "newUntil": "2027-02-01T00:00:00Z",
+      "extra": {
+        "medium": "comic",
+        "category": "comics",
+        "ageBand": "4-10 anos",
+        "durationMinutes": 5,
+        "hero": "kids/moises-mar-vermelho-bd/hero.webp"
       }
     },
     {
