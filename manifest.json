@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T00:07:55Z",
+  "updatedAt": "2026-12-27T00:13:59Z",
   "hideBundled": [
     "david-comic"
   ],
   "adventistaPlus": "aberto",
   "kidsDestaque": [
+    "arca-noe-bd",
     "david-golias-bd",
     "sansao-dalila-video",
     "daniel-comic",
@@ -2137,6 +2138,35 @@
         },
         "ageBand": "4-10 anos",
         "hero": "kids/sansao-dalila-video/destaque.webp"
+      }
+    },
+    {
+      "id": "arca-noe-bd",
+      "kind": "kids",
+      "tier": "free",
+      "version": 1,
+      "featured": true,
+      "order": 0,
+      "files": {
+        "pt": "kids/arca-noe-bd/pt-v1.json"
+      },
+      "title": {
+        "pt": "A Arca de Noé"
+      },
+      "subtitle": {
+        "pt": "Banda Desenhada"
+      },
+      "description": {
+        "pt": "Deus pede a Noé que construa uma arca enorme. Com a família e os animais lá dentro, chega o dilúvio, e no fim há um arco-íris e uma promessa."
+      },
+      "cover": "kids/arca-noe-bd/capa.webp",
+      "newUntil": "2027-02-01T00:00:00Z",
+      "extra": {
+        "medium": "comic",
+        "category": "comics",
+        "ageBand": "4-10 anos",
+        "durationMinutes": 5,
+        "hero": "kids/arca-noe-bd/hero.webp"
       }
     },
     {
