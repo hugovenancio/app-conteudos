@@ -307,6 +307,22 @@ igreja desse distrito):
 - Se usares os dois, basta cumprir um deles.
 - Quem não escolheu nenhuma igreja não vê avisos destes.
 
+### Aviso de nova versão
+
+```json
+"atualizacao": { "ios": "1.9.2", "android": "1.9.2" }
+```
+
+- Abre uma folha sobre o Início a dizer que há uma nova versão, com um botão
+  para a loja. Cada pessoa vê-a uma vez por versão, e só se tiver uma mais
+  antiga.
+- Muda o número só **depois** de a versão estar disponível na loja. Cada loja
+  tem o seu: se a Apple aprovar primeiro, muda só o `ios`.
+- Na Google Play, com lançamento faseado, espera pelos 100%: antes disso, há
+  quem ainda não a consiga instalar.
+- Sem este campo, ou com o número vazio, não aparece nada.
+- Funciona a partir da 1.9.1; versões anteriores ignoram-no.
+
 ## Publicar
 
 Basta fazer commit na `main`. A app vê a mudança da próxima vez que abrir
