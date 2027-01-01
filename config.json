@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "atualizacao": { "android": "1.10.0" },
   "interruptores": {
     "biblia": true,
     "licao": true,
