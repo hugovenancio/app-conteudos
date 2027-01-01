@@ -214,6 +214,10 @@ indisponível». Serve para emergências (um problema até sair a correção).
 - `esconder`: canais que não devem aparecer (de qualquer lista).
 - `channelId` é o `UC…` do canal (não o @nome).
 
+`esconder` tira também os vídeos curtos dessa igreja da Comunidade (1.10.0).
+Lá só entram vídeos curtos (Shorts) dos canais em `igrejas/pt.json`, no máximo
+um por dia e por igreja; as transmissões dos cultos ficam em «Em direto».
+
 ### Imagens — fotografia do Início e círculos
 
 ```json
@@ -291,6 +295,9 @@ Aparece no Início, entre «A minha igreja» e «Hoje».
 - Só aparecem na língua em que têm `titulo`.
 - `de` / `ate` (`AAAA-MM-DD`, ambos opcionais): dias em que aparece.
 - `data` (opcional): texto livre ao lado de «AVISO», p. ex. «5 a 7 de fevereiro».
+- `evento` (opcional, `"2027-01-09T11:15"`): dia e hora. A partir da 1.10.0 os
+  avisos aparecem também na Comunidade («Para ti»), com o selo da app; com
+  `evento` mostram a folha do calendário, sem ele ficam como «Novidade».
 - Imagem: horizontal, 1412×1000 px (WebP), na pasta `avisos/`. O texto fica
   em baixo à esquerda (e, na 1.8.1, o ✕ em cima à direita); o que importa vai
   na faixa do meio, porque o cartão corta um pouco em cima e em baixo.
