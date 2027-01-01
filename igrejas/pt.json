@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-20T00:00:00Z",
+  "updatedAt": "2027-01-01T19:44:27Z",
   "churches": [
     {
       "id": "abrantes-igreja-adventista-de-abrantes",
@@ -67,7 +67,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/albufeira.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UC66dHBSAGXflk8Oy0_nUkGw",
       "region": "Região Alentejo & Algarve",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lJ7hCE7AGB1C4MLK3GjyshtTyNRd9pW8skpipPpWcFKPI=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lJ7hCE7AGB1C4MLK3GjyshtTyNRd9pW8skpipPpWcFKPI=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/albufeira-igreja-adventista-de-albufeira.webp",
+      "pictureCover": "igrejas/capas/albufeira-igreja-adventista-de-albufeira.webp"
     },
     {
       "id": "alcanena-igreja-adventista-do-setimo-dia-de-alcanena",
@@ -125,7 +127,9 @@
       "lastVerified": "2026-04-24",
       "facebook": "https://www.facebook.com/IasdAlmada",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/almada.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/almada-igreja-adventista-de-almada.webp",
+      "pictureCover": "igrejas/capas/almada-igreja-adventista-de-almada.webp"
     },
     {
       "id": "almeirim-igreja-adventista-de-almeirim",
@@ -153,7 +157,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Almeirim.jpeg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/almeirim-igreja-adventista-de-almeirim.webp",
+      "pictureCover": "igrejas/capas/almeirim-igreja-adventista-de-almeirim.webp"
     },
     {
       "id": "alpendurada-igreja-adventista-de-alpendurada",
@@ -220,7 +226,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/amadora.jpg",
       "youtubeUrl": "https://www.youtube.com/c/IASDAmadora",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/3-3yfN81e92UaJeBg-HZQFVKk6qukVhLMOVYMA50S8Pdvb2CEN7uNm_sAHpNkERJEdSg5COsOg=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/3-3yfN81e92UaJeBg-HZQFVKk6qukVhLMOVYMA50S8Pdvb2CEN7uNm_sAHpNkERJEdSg5COsOg=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/amadora-igreja-adventista-de-amadora.webp",
+      "pictureCover": "igrejas/capas/amadora-igreja-adventista-de-amadora.webp"
     },
     {
       "id": "angra-do-heroismo-igreja-adventista-de-agra-do-heroismo",
@@ -256,7 +264,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Angra-do-Heroismo.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UC22n-YqskBw5cg9Non-2v5Q",
       "region": "Região Madeira & Açores",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/2AUoSPyMLE-jw4o3l38xsFtDDDfMkv7IeV5aiqpxXPhhv3Wg-2287ObRXukKWB_MAyYr6PeIEQ=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/2AUoSPyMLE-jw4o3l38xsFtDDDfMkv7IeV5aiqpxXPhhv3Wg-2287ObRXukKWB_MAyYr6PeIEQ=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/angra-do-heroismo-igreja-adventista-de-agra-do-heroismo.webp",
+      "pictureCover": "igrejas/capas/angra-do-heroismo-igreja-adventista-de-agra-do-heroismo.webp"
     },
     {
       "id": "arcos-de-valdevez-igreja-adventista-do-setimo-dia-de-arcos-de-valdevez",
@@ -313,7 +323,9 @@
       },
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/arganil.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/arganil-igreja-adventista-do-setimo-dia-de-arganil.webp",
+      "pictureCover": "igrejas/capas/arganil-igreja-adventista-do-setimo-dia-de-arganil.webp"
     },
     {
       "id": "atalaia-do-campo-igreja-adventista-do-setimo-dia",
@@ -339,7 +351,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/atalaia_do_campo.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/atalaia-do-campo-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/atalaia-do-campo-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "esgueira-igreja-adventista-do-setimo-dia",
@@ -370,7 +384,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/aveiro.jpg",
       "youtubeUrl": "https://www.youtube.com/c/IASDAveiro",
       "region": "Região Centro",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lW218pXtKjvt4S6MRAwaqSmPpcYHWTrhD5nCG51Rnr3Is=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lW218pXtKjvt4S6MRAwaqSmPpcYHWTrhD5nCG51Rnr3Is=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/esgueira-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/esgueira-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "porto-igreja-adventista-de-avintes",
@@ -400,7 +416,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IMG_2767-2.jpg",
       "youtubeUrl": "https://www.youtube.com/user/vivavozvideos",
       "region": "Região Norte",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/W2tdnuqqa0K-z8MguMSLl3ZFU_9hyqsZbplxDhVz_hYB5thNZV3lhmxrtiyVaGPC_WjM3f9RGg=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/W2tdnuqqa0K-z8MguMSLl3ZFU_9hyqsZbplxDhVz_hYB5thNZV3lhmxrtiyVaGPC_WjM3f9RGg=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/porto-igreja-adventista-de-avintes.webp",
+      "pictureCover": "igrejas/capas/porto-igreja-adventista-de-avintes.webp"
     },
     {
       "id": "baixa-da-banheira-igreja-adventista-do-setimo-dia-de-baixa-da-banheira-vila-cha",
@@ -426,7 +444,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Baixa-da-Banheira.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/baixa-da-banheira-igreja-adventista-do-setimo-dia-de-baixa-da-banheira-vila-cha.webp",
+      "pictureCover": "igrejas/capas/baixa-da-banheira-igreja-adventista-do-setimo-dia-de-baixa-da-banheira-vila-cha.webp"
     },
     {
       "id": "lisboa-igreja-adventista-do-setimo-dia-do-barreiro",
@@ -455,7 +475,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/barreiro.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UCC-2fkmzdxtjqg6MYjhl1Kg",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/v26kWmnxie8OW-sz8bAJg6WE8J5jsWKDkb5cN_FIChaFwOnKEO7xne2-RP9Ta5Q428_TujZJMrc=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/v26kWmnxie8OW-sz8bAJg6WE8J5jsWKDkb5cN_FIChaFwOnKEO7xne2-RP9Ta5Q428_TujZJMrc=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/lisboa-igreja-adventista-do-setimo-dia-do-barreiro.webp",
+      "pictureCover": "igrejas/capas/lisboa-igreja-adventista-do-setimo-dia-do-barreiro.webp"
     },
     {
       "id": "beja-igreja-adventista-do-setimo-dia-de-beja",
@@ -484,7 +506,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/beja-scaled.jpg",
       "youtubeUrl": "https://www.youtube.com/@IASDBEJA",
       "region": "Região Alentejo & Algarve",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/mFiIYN91-TS2eOxpNS_FoFiShSodfaUqIskfxvy5eb1iBysdDztryqdh_XnTWNiqW1ekI6wliFk=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/mFiIYN91-TS2eOxpNS_FoFiShSodfaUqIskfxvy5eb1iBysdDztryqdh_XnTWNiqW1ekI6wliFk=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/beja-igreja-adventista-do-setimo-dia-de-beja.webp",
+      "pictureCover": "igrejas/capas/beja-igreja-adventista-do-setimo-dia-de-beja.webp"
     },
     {
       "id": "benavente-igreja-adventista-do-setimo-dia-de-benavente",
@@ -510,7 +534,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/benavente.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/benavente-igreja-adventista-do-setimo-dia-de-benavente.webp",
+      "pictureCover": "igrejas/capas/benavente-igreja-adventista-do-setimo-dia-de-benavente.webp"
     },
     {
       "id": "braga-igreja-adventista-do-setimo-dia",
@@ -536,7 +562,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/braga.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/braga-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/braga-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "braganca-igreja-adventista-do-setimo-dia-de-braganca",
@@ -562,7 +590,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/WhatsApp-Image-2023-04-16-at-17.37.46.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/braganca-igreja-adventista-do-setimo-dia-de-braganca.webp",
+      "pictureCover": "igrejas/capas/braganca-igreja-adventista-do-setimo-dia-de-braganca.webp"
     },
     {
       "id": "brandoa-igreja-adventista-do-setimo-dia-de-brandoa",
@@ -667,7 +697,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/caldas_rainha.jpeg",
       "youtubeUrl": "https://www.youtube.com/channel/UC5HZQ4w9KlLUGE0bKEv32Qw",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/MJrvzxI6h2kkvFdZvuGgcGQEsNBrhrRyAkY4yerqqZIY6pjpy6VUcmGzJcVt14LmuwDGyGT6ag=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/MJrvzxI6h2kkvFdZvuGgcGQEsNBrhrRyAkY4yerqqZIY6pjpy6VUcmGzJcVt14LmuwDGyGT6ag=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/caldas-da-rainha-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/caldas-da-rainha-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "camarate-igreja-adventista-do-setimo-dia-de-camarate",
@@ -723,7 +755,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/canelas.jpg",
       "youtubeUrl": "https://www.youtube.com/c/tviasdcanelas",
       "region": "Região Norte",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/lE-waWaAPsAWrYfFJu31tsrsQNa52DLK198MBV__sU4yOZOWP4OwL06VgOYoJtmMo2oP8AdsiUE=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/lE-waWaAPsAWrYfFJu31tsrsQNa52DLK198MBV__sU4yOZOWP4OwL06VgOYoJtmMo2oP8AdsiUE=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/canelas-igreja-adventista-do-setimo-dia-de-canelas.webp",
+      "pictureCover": "igrejas/capas/canelas-igreja-adventista-do-setimo-dia-de-canelas.webp"
     },
     {
       "id": "canico-igreja-adventista-do-setimo-dia-do-canico",
@@ -760,7 +794,9 @@
       "youtubeUrl": "https://www.youtube.com/channel/UCc4efDZKO7hL2fNxruofGmg",
       "facebook": "https://www.facebook.com/IASDCanico",
       "instagram": "https://www.instagram.com/iasdcanico",
-      "region": "Região Madeira & Açores"
+      "region": "Região Madeira & Açores",
+      "pictureThumb": "igrejas/fotos/canico-igreja-adventista-do-setimo-dia-do-canico.webp",
+      "pictureCover": "igrejas/capas/canico-igreja-adventista-do-setimo-dia-do-canico.webp"
     },
     {
       "id": "carregal-do-sal-igreja-adventista-do-setimo-dia-de-carregal-do-sal",
@@ -858,7 +894,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/cascais.png",
       "youtubeUrl": "https://www.youtube.com/channel/UC92-XHF7ZF6ltMRdajBQxXw",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_ns-qxcNSVXePq_ZMiLDzPLp9XfVaGnPBf3SF5_OIQsi6Y=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_ns-qxcNSVXePq_ZMiLDzPLp9XfVaGnPBf3SF5_OIQsi6Y=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/cascais-igreja-adventista-do-setimo-dia-de-cascais.webp",
+      "pictureCover": "igrejas/capas/cascais-igreja-adventista-do-setimo-dia-de-cascais.webp"
     },
     {
       "id": "castelo-branco-igreja-adventista-do-setimo-dia-de-castelo-branco",
@@ -890,7 +928,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/castelobranco.png",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/castelo-branco-igreja-adventista-do-setimo-dia-de-castelo-branco.webp",
+      "pictureCover": "igrejas/capas/castelo-branco-igreja-adventista-do-setimo-dia-de-castelo-branco.webp"
     },
     {
       "id": "chaves-igreja-adventista-do-setimo-dia-de-chaves",
@@ -945,7 +985,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/coimbra.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UCaOcAmRix1GSgc89qXa5oWg",
       "region": "Região Centro",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_loWn9hOExyNXj5P3lM4G4OxTujDPNvh31gl1oN1CVI3A=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_loWn9hOExyNXj5P3lM4G4OxTujDPNvh31gl1oN1CVI3A=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/coimbra-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/coimbra-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "coimbra-igreja-adventista-do-setimo-dia-de-touregas",
@@ -971,7 +1013,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Touregas-1.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/coimbra-igreja-adventista-do-setimo-dia-de-touregas.webp",
+      "pictureCover": "igrejas/capas/coimbra-igreja-adventista-do-setimo-dia-de-touregas.webp"
     },
     {
       "id": "comenda-igreja-adventista-do-setimo-dia-de-comenda",
@@ -1003,7 +1047,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/comenda.jpg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/comenda-igreja-adventista-do-setimo-dia-de-comenda.webp",
+      "pictureCover": "igrejas/capas/comenda-igreja-adventista-do-setimo-dia-de-comenda.webp"
     },
     {
       "id": "corroios-igreja-adventista-do-setimo-dia-de-corroios",
@@ -1038,7 +1084,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/98665C53-6375-4CB7-B7F8-E79B83850DE3-scaled.jpeg",
       "youtubeUrl": "https://www.youtube.com/@IASDCorroios",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/X_QSS-BKnQV5Mhvk0j7-p1zEQgdCi4b84eA7Eq5vV3qvuIpsm77FNF4JMN3R6mbuCPZnGxSmIg=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/X_QSS-BKnQV5Mhvk0j7-p1zEQgdCi4b84eA7Eq5vV3qvuIpsm77FNF4JMN3R6mbuCPZnGxSmIg=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/corroios-igreja-adventista-do-setimo-dia-de-corroios.webp",
+      "pictureCover": "igrejas/capas/corroios-igreja-adventista-do-setimo-dia-de-corroios.webp"
     },
     {
       "id": "elvas-igreja-adventista-do-setimo-dia-de-elvas",
@@ -1070,7 +1118,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/elvas-scaled.jpg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/elvas-igreja-adventista-do-setimo-dia-de-elvas.webp",
+      "pictureCover": "igrejas/capas/elvas-igreja-adventista-do-setimo-dia-de-elvas.webp"
     },
     {
       "id": "entroncamento-igreja-adventista-do-setimo-dia-de-entroncamento",
@@ -1127,7 +1177,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/ermesinde.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/ermesinde-igreja-adventista-do-setimo-dia-de-ermesinde.webp",
+      "pictureCover": "igrejas/capas/ermesinde-igreja-adventista-do-setimo-dia-de-ermesinde.webp"
     },
     {
       "id": "espinho-igreja-adventista-de-espinho",
@@ -1184,7 +1236,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Captura-de-ecrã-2022-12-04-às-19.20.34.png",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/evora-igreja-adventista-do-setimo-dia-de-evora.webp",
+      "pictureCover": "igrejas/capas/evora-igreja-adventista-do-setimo-dia-de-evora.webp"
     },
     {
       "id": "fafe-igreja-adventista-do-setimo-dia-de-fafe",
@@ -1210,7 +1264,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Fafe.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/fafe-igreja-adventista-do-setimo-dia-de-fafe.webp",
+      "pictureCover": "igrejas/capas/fafe-igreja-adventista-do-setimo-dia-de-fafe.webp"
     },
     {
       "id": "faro-igreja-adventista-do-setimo-dia-de-faro",
@@ -1236,7 +1292,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Faro.jpeg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/faro-igreja-adventista-do-setimo-dia-de-faro.webp",
+      "pictureCover": "igrejas/capas/faro-igreja-adventista-do-setimo-dia-de-faro.webp"
     },
     {
       "id": "figueira-da-foz-igreja-adventista-do-setimo-dia-da-figueira-da-foz",
@@ -1265,7 +1323,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/figueira_da_foz.jpg",
       "youtubeUrl": "https://youtube.com/channel/UCv4tsbzuHPnK490wOnJ0nIQ",
       "region": "Região Centro",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_m-VSn1CoCTESIDXQweCRiY-4_D9VQ0DDCHuut8iGvx3g=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_m-VSn1CoCTESIDXQweCRiY-4_D9VQ0DDCHuut8iGvx3g=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/figueira-da-foz-igreja-adventista-do-setimo-dia-da-figueira-da-foz.webp",
+      "pictureCover": "igrejas/capas/figueira-da-foz-igreja-adventista-do-setimo-dia-da-figueira-da-foz.webp"
     },
     {
       "id": "funchal-igreja-adventista-do-setimo-dia-de-funchal",
@@ -1301,7 +1361,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/funchal.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UC53fHuECM5YlEzTyFCNReFQ",
       "region": "Região Madeira & Açores",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/1d5cxM_oZdcm7Qx6UMG9r6T2HH7BWsOZScdOKB_H9zgknLXYsp9MjCKMqDBhicOWXqmg44XtuA=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/1d5cxM_oZdcm7Qx6UMG9r6T2HH7BWsOZScdOKB_H9zgknLXYsp9MjCKMqDBhicOWXqmg44XtuA=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/funchal-igreja-adventista-do-setimo-dia-de-funchal.webp",
+      "pictureCover": "igrejas/capas/funchal-igreja-adventista-do-setimo-dia-de-funchal.webp"
     },
     {
       "id": "fundao-igreja-adventista-do-setimo-dia-de-fundao",
@@ -1333,7 +1395,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/fund_o.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/fundao-igreja-adventista-do-setimo-dia-de-fundao.webp",
+      "pictureCover": "igrejas/capas/fundao-igreja-adventista-do-setimo-dia-de-fundao.webp"
     },
     {
       "id": "guarda-igreja-adventista-do-setimo-dia-de-guarda",
@@ -1361,7 +1425,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/guarda.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/guarda-igreja-adventista-do-setimo-dia-de-guarda.webp",
+      "pictureCover": "igrejas/capas/guarda-igreja-adventista-do-setimo-dia-de-guarda.webp"
     },
     {
       "id": "guimaraes-igreja-adventista-do-setimo-dia-de-guimaraes",
@@ -1398,7 +1464,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/guimar_es.jpg",
       "youtubeUrl": "https://youtube.com/channel/UCWffwqbct31iMPTLVsG8yPw",
       "region": "Região Norte",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/dbGNvvYWn1S602MdTTjzAL0kk19pcLaIh8bIFAHzm8mBwBBnqTwPwAGohFSjNaEfqzYhMham6w=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/dbGNvvYWn1S602MdTTjzAL0kk19pcLaIh8bIFAHzm8mBwBBnqTwPwAGohFSjNaEfqzYhMham6w=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/guimaraes-igreja-adventista-do-setimo-dia-de-guimaraes.webp",
+      "pictureCover": "igrejas/capas/guimaraes-igreja-adventista-do-setimo-dia-de-guimaraes.webp"
     },
     {
       "id": "horta-igreja-adventista-do-setimo-dia-de-horta",
@@ -1430,7 +1498,9 @@
       },
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Horta.png",
-      "region": "Região Madeira & Açores"
+      "region": "Região Madeira & Açores",
+      "pictureThumb": "igrejas/fotos/horta-igreja-adventista-do-setimo-dia-de-horta.webp",
+      "pictureCover": "igrejas/capas/horta-igreja-adventista-do-setimo-dia-de-horta.webp"
     },
     {
       "id": "lagoa-igreja-adventista-do-setimo-dia-de-lagoa",
@@ -1457,7 +1527,9 @@
       "lastVerified": "2026-04-24",
       "facebook": "https://www.facebook.com/iasdlagoa",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/photo_2025-02-25_11-35-12.jpg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/lagoa-igreja-adventista-do-setimo-dia-de-lagoa.webp",
+      "pictureCover": "igrejas/capas/lagoa-igreja-adventista-do-setimo-dia-de-lagoa.webp"
     },
     {
       "id": "lagos-igreja-adventista-do-setimo-dia-de-lagos",
@@ -1520,7 +1592,9 @@
       },
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/fetais.jpg",
-      "region": "Região Madeira & Açores"
+      "region": "Região Madeira & Açores",
+      "pictureThumb": "igrejas/fotos/lajes-do-pico-igreja-adventista-do-setimo-dia-de-fetais.webp",
+      "pictureCover": "igrejas/capas/lajes-do-pico-igreja-adventista-do-setimo-dia-de-fetais.webp"
     },
     {
       "id": "leiria-igreja-adventista-do-setimo-dia-da-gandara-dos-olivais",
@@ -1546,7 +1620,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/g_ndara_dos_olivais.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/leiria-igreja-adventista-do-setimo-dia-da-gandara-dos-olivais.webp",
+      "pictureCover": "igrejas/capas/leiria-igreja-adventista-do-setimo-dia-da-gandara-dos-olivais.webp"
     },
     {
       "id": "leiria-igreja-adventista-do-setimo-dia",
@@ -1582,7 +1658,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/leiria.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UCaBq4GbpPcrlfGbFsBtMD9A",
       "region": "Região Centro",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/1GwTwo6IdYyZ94SvGtMrwKe63cHSkqp3pnX8RzoYU690teEDEKmaeaHod5YcBKm2Sa1XYsqxwA=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/1GwTwo6IdYyZ94SvGtMrwKe63cHSkqp3pnX8RzoYU690teEDEKmaeaHod5YcBKm2Sa1XYsqxwA=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/leiria-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/leiria-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "lisboa-igreja-adventista-do-setimo-dia-de-alvalade",
@@ -1611,7 +1689,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/lisboa_alvalade-scaled.jpg",
       "youtubeUrl": "https://www.youtube.com/c/IASDAlvalade",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/DW-kjKAzaSwYHXnrf6b5npdqT6nhsNHZ7BgYGx3ZNRVyACHYHOdwlbi9wkES75hPcOlnautqFKE=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/DW-kjKAzaSwYHXnrf6b5npdqT6nhsNHZ7BgYGx3ZNRVyACHYHOdwlbi9wkES75hPcOlnautqFKE=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/lisboa-igreja-adventista-do-setimo-dia-de-alvalade.webp",
+      "pictureCover": "igrejas/capas/lisboa-igreja-adventista-do-setimo-dia-de-alvalade.webp"
     },
     {
       "id": "lisboa-igreja-adventista-do-setimo-dia-general-rocadas",
@@ -1641,7 +1721,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/20221029_174523-scaled.jpg",
       "youtubeUrl": "https://www.youtube.com/@iasdlisboarocadas",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/9uYpWSgG06P-9Iv7wdBVBPfg8ZkGlBbEpH32dhATlqzvPZ7718cJtgJXWryaYl4zvVGGnloi=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/9uYpWSgG06P-9Iv7wdBVBPfg8ZkGlBbEpH32dhATlqzvPZ7718cJtgJXWryaYl4zvVGGnloi=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/lisboa-igreja-adventista-do-setimo-dia-general-rocadas.webp",
+      "pictureCover": "igrejas/capas/lisboa-igreja-adventista-do-setimo-dia-general-rocadas.webp"
     },
     {
       "id": "lisboa-igreja-central-de-lisboa",
@@ -1678,7 +1760,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Lisboa_Central_2024.png",
       "youtubeUrl": "https://www.youtube.com/user/IASDLisboaCentral",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/9BZQzn2e2-OfTcPCFuEgNLwlvlnOUkr_INSGd7ynvDna1JQ7ggmmTT-fS2TVxTEJ3tZBOkUrDvU=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/9BZQzn2e2-OfTcPCFuEgNLwlvlnOUkr_INSGd7ynvDna1JQ7ggmmTT-fS2TVxTEJ3tZBOkUrDvU=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/lisboa-igreja-central-de-lisboa.webp",
+      "pictureCover": "igrejas/capas/lisboa-igreja-central-de-lisboa.webp"
     },
     {
       "id": "loule-igreja-adventista-do-setimo-dia-de-loule",
@@ -1710,7 +1794,9 @@
       },
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Loule.jpeg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/loule-igreja-adventista-do-setimo-dia-de-loule.webp",
+      "pictureCover": "igrejas/capas/loule-igreja-adventista-do-setimo-dia-de-loule.webp"
     },
     {
       "id": "marinha-grande-igreja-adventista-do-setimo-dia-de-marinha-grande",
@@ -1770,7 +1856,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/De-Grupo-a-IASD-Mirandela-13-scaled.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UCWjttp9VapBF_BQ9mS8V_Cg",
       "region": "Região Norte",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/rMZLNs7fE6mI8sGhqySx2pR_fDiHFdXbxE7uLt5LddOEOxSH18ruGny4CaVIxSXTizYXhplcGA=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/rMZLNs7fE6mI8sGhqySx2pR_fDiHFdXbxE7uLt5LddOEOxSH18ruGny4CaVIxSXTizYXhplcGA=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/porto-igreja-adventista-do-setimo-dia-de-matosinhos.webp",
+      "pictureCover": "igrejas/capas/porto-igreja-adventista-do-setimo-dia-de-matosinhos.webp"
     },
     {
       "id": "mirandela-igreja-adventista-do-setimo-dia-de-mirandela",
@@ -1802,7 +1890,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Mirandela-scaled.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/mirandela-igreja-adventista-do-setimo-dia-de-mirandela.webp",
+      "pictureCover": "igrejas/capas/mirandela-igreja-adventista-do-setimo-dia-de-mirandela.webp"
     },
     {
       "id": "moinho-do-torrao-igreja-adventista-do-setimo-dia-de-moinho-do-torrao",
@@ -1927,7 +2017,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Odivelas.jpg",
       "youtubeUrl": "https://www.youtube.com/@IASDOdivelas",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/XDa_XSd3EmsnjFY00v4ns_9kVbdkOBtuqQwTe_U_pl4kYRO3PAtoXWoNs9y4EUlbCS3OUEY2Pg=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/XDa_XSd3EmsnjFY00v4ns_9kVbdkOBtuqQwTe_U_pl4kYRO3PAtoXWoNs9y4EUlbCS3OUEY2Pg=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/odivelas-igreja-adventista-do-setimo-dia-em-odivelas.webp",
+      "pictureCover": "igrejas/capas/odivelas-igreja-adventista-do-setimo-dia-em-odivelas.webp"
     },
     {
       "id": "oliveira-de-azemeis-igreja-adventista-do-setimo-dia-de-oliveira-de-azemeis",
@@ -1993,7 +2085,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/oliveira_do_douro.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UC28hdbeuxg9I78AXf9lYXvQ",
       "region": "Região Norte",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kcUBFwrdGKFlC0um-pYLsBqqSnzHEzJv75JyiDWqFMRw=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kcUBFwrdGKFlC0um-pYLsBqqSnzHEzJv75JyiDWqFMRw=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/oliveira-do-douro-igreja-adventista-do-setimo-dia-de-oliveira-do-douro.webp",
+      "pictureCover": "igrejas/capas/oliveira-do-douro-igreja-adventista-do-setimo-dia-de-oliveira-do-douro.webp"
     },
     {
       "id": "oliveira-do-douro-igreja-adventista-do-setimo-dia-caod",
@@ -2025,7 +2119,9 @@
       },
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/caod.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/oliveira-do-douro-igreja-adventista-do-setimo-dia-caod.webp",
+      "pictureCover": "igrejas/capas/oliveira-do-douro-igreja-adventista-do-setimo-dia-caod.webp"
     },
     {
       "id": "oliveira-do-hospital-igreja-adventista-do-setimo-dia-de-oliveira-do-hospital",
@@ -2057,7 +2153,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/oliveira_do_hospital.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/oliveira-do-hospital-igreja-adventista-do-setimo-dia-de-oliveira-do-hospital.webp",
+      "pictureCover": "igrejas/capas/oliveira-do-hospital-igreja-adventista-do-setimo-dia-de-oliveira-do-hospital.webp"
     },
     {
       "id": "ourem-igreja-adventista-do-setimo-dia-de-ourem",
@@ -2117,7 +2215,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/paivas.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/paivas-igreja-adventista-do-setimo-dia-de-paivas.webp",
+      "pictureCover": "igrejas/capas/paivas-igreja-adventista-do-setimo-dia-de-paivas.webp"
     },
     {
       "id": "porto-igreja-adventista-de-pedroso",
@@ -2177,7 +2277,9 @@
       "lastVerified": "2026-04-24",
       "whatsAppPhone": "925005669",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Penafiel.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/penafiel-igreja-adventista-do-setimo-dia-de-penafiel.webp",
+      "pictureCover": "igrejas/capas/penafiel-igreja-adventista-do-setimo-dia-de-penafiel.webp"
     },
     {
       "id": "penela-igreja-adventista-do-setimo-dia-de-penela",
@@ -2233,7 +2335,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/F05753CD-D461-4F57-891B-A5BBE1148720-scaled.jpeg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/peniche-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/peniche-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "pinhal-novo-igreja-adventista-do-setimo-dia-de-pinhal-novo",
@@ -2265,7 +2369,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/pinhal_novo.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/pinhal-novo-igreja-adventista-do-setimo-dia-de-pinhal-novo.webp",
+      "pictureCover": "igrejas/capas/pinhal-novo-igreja-adventista-do-setimo-dia-de-pinhal-novo.webp"
     },
     {
       "id": "pombal-igreja-adventista-do-setimo-dia-de-pombal",
@@ -2323,7 +2429,9 @@
       "lastVerified": "2026-04-24",
       "whatsAppPhone": "928121691",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/DSC01162-scaled.jpg",
-      "region": "Região Madeira & Açores"
+      "region": "Região Madeira & Açores",
+      "pictureThumb": "igrejas/fotos/ponta-delgada-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/ponta-delgada-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "ponte-de-sor-igreja-adventista-do-setimo-dia-de-ponte-de-sor",
@@ -2355,7 +2463,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/ponte_de_sor.jpg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/ponte-de-sor-igreja-adventista-do-setimo-dia-de-ponte-de-sor.webp",
+      "pictureCover": "igrejas/capas/ponte-de-sor-igreja-adventista-do-setimo-dia-de-ponte-de-sor.webp"
     },
     {
       "id": "portalegre-igreja-adventista-do-setimo-dia-de-portalegre",
@@ -2387,7 +2497,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/portalegre.jpg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/portalegre-igreja-adventista-do-setimo-dia-de-portalegre.webp",
+      "pictureCover": "igrejas/capas/portalegre-igreja-adventista-do-setimo-dia-de-portalegre.webp"
     },
     {
       "id": "portimao-igreja-adventista-do-setimo-dia-de-portimao",
@@ -2419,7 +2531,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/portim_o.jpg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/portimao-igreja-adventista-do-setimo-dia-de-portimao.webp",
+      "pictureCover": "igrejas/capas/portimao-igreja-adventista-do-setimo-dia-de-portimao.webp"
     },
     {
       "id": "portimao-igreja-adventista-do-setimo-dia-de-portimao-leste",
@@ -2475,7 +2589,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/porto.jpg",
       "youtubeUrl": "https://www.youtube.com/@AdventistasPorto",
       "region": "Região Norte",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/H1yhh2AkNr2ddtiNwfDxdnXf_5ogXUhTDaFOQNTrH06k8b434yX-xbN1n-o1BThtPuQBckW2zQ=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/H1yhh2AkNr2ddtiNwfDxdnXf_5ogXUhTDaFOQNTrH06k8b434yX-xbN1n-o1BThtPuQBckW2zQ=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/porto-igreja-adventista-do-setimo-dia-do-porto.webp",
+      "pictureCover": "igrejas/capas/porto-igreja-adventista-do-setimo-dia-do-porto.webp"
     },
     {
       "id": "porto-santo-igreja-adventista-do-setimo-dia-de-porto-santo",
@@ -2533,7 +2649,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/p_voa_de_st___iria.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/povoa-de-santa-iria-igreja-adventista-do-setimo-dia-da-povoa-de-santa-iria.webp",
+      "pictureCover": "igrejas/capas/povoa-de-santa-iria-igreja-adventista-do-setimo-dia-da-povoa-de-santa-iria.webp"
     },
     {
       "id": "povoa-de-santo-adriao-igreja-adventista-do-setimo-dia-de-povoa-de-santo-adriao",
@@ -2600,7 +2718,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Quarteira.jpeg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/quarteira-igreja-adventista-do-setimo-dia-de-quarteira.webp",
+      "pictureCover": "igrejas/capas/quarteira-igreja-adventista-do-setimo-dia-de-quarteira.webp"
     },
     {
       "id": "queluz-igreja-adventista-do-setimo-dia-de-queluz",
@@ -2631,7 +2751,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Queluz.jpeg",
       "youtubeUrl": "https://youtube.com/channel/UCf9ajy0-cCcJvvj_hLwd_vQ",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/Sr4-m6V4c0vgcWx1FDZkerUBDaHOwVGtPjT9N6AUgaDzyTaePCTzCWqclXAQvs2hVMO-xyKFhg=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/Sr4-m6V4c0vgcWx1FDZkerUBDaHOwVGtPjT9N6AUgaDzyTaePCTzCWqclXAQvs2hVMO-xyKFhg=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/queluz-igreja-adventista-do-setimo-dia-de-queluz.webp",
+      "pictureCover": "igrejas/capas/queluz-igreja-adventista-do-setimo-dia-de-queluz.webp"
     },
     {
       "id": "reboleira-igreja-adventista-do-setimo-dia-de-reboleira",
@@ -2694,7 +2816,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/WhatsApp-Image-2023-02-04-at-08.23.28.jpeg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/ribeira-de-nisa-igreja-adventista-do-setimo-dia-de-ribeira-de-nisa.webp",
+      "pictureCover": "igrejas/capas/ribeira-de-nisa-igreja-adventista-do-setimo-dia-de-ribeira-de-nisa.webp"
     },
     {
       "id": "rio-maior-igreja-adventista-do-setimo-dia-de-rio-maior",
@@ -2720,7 +2844,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/rio-maior.jpeg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/rio-maior-igreja-adventista-do-setimo-dia-de-rio-maior.webp",
+      "pictureCover": "igrejas/capas/rio-maior-igreja-adventista-do-setimo-dia-de-rio-maior.webp"
     },
     {
       "id": "sacavem-igreja-adventista-do-setimo-dia-de-sacavem",
@@ -2755,7 +2881,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/sacav_m.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UCAqF059wJ_idhk7cqpuqW3Q",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/NN49_1rO61RvVWi0sMNKEqeSBjNDsmi7vnvhHj1eZ0tQOTgV6zhfxpxqbKerBRirOBmxFzcUww=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/NN49_1rO61RvVWi0sMNKEqeSBjNDsmi7vnvhHj1eZ0tQOTgV6zhfxpxqbKerBRirOBmxFzcUww=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/sacavem-igreja-adventista-do-setimo-dia-de-sacavem.webp",
+      "pictureCover": "igrejas/capas/sacavem-igreja-adventista-do-setimo-dia-de-sacavem.webp"
     },
     {
       "id": "salvaterra-de-magos-igreja-adventista-do-setimo-dia-de-salvaterra-de-magos",
@@ -2781,7 +2909,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/salvaterra_de_magos.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/salvaterra-de-magos-igreja-adventista-do-setimo-dia-de-salvaterra-de-magos.webp",
+      "pictureCover": "igrejas/capas/salvaterra-de-magos-igreja-adventista-do-setimo-dia-de-salvaterra-de-magos.webp"
     },
     {
       "id": "sangalhos-igreja-adventista-do-setimo-dia",
@@ -2815,7 +2945,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Sangalhos.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UCXEeCyKS7I69JMuPhLSQ15A",
       "region": "Região Centro",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/Go_g36FInAmIKS6qcIzs5XfFIl8QozOCt4kmrycaOhZiqyVEzcDfitYFVPK6KtZVSI7FzDDYB2I=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/Go_g36FInAmIKS6qcIzs5XfFIl8QozOCt4kmrycaOhZiqyVEzcDfitYFVPK6KtZVSI7FzDDYB2I=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/sangalhos-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/sangalhos-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "santa-maria-da-feira-igreja-adventista-do-setimo-dia",
@@ -2841,7 +2973,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/santa_maria_da_feira.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/santa-maria-da-feira-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/santa-maria-da-feira-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "santana-igreja-adventista-do-setimo-dia-de-santana",
@@ -2867,7 +3001,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/santana.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/santana-igreja-adventista-do-setimo-dia-de-santana.webp",
+      "pictureCover": "igrejas/capas/santana-igreja-adventista-do-setimo-dia-de-santana.webp"
     },
     {
       "id": "santarem-igreja-adventista-do-setimo-dia-de-santarem",
@@ -2894,7 +3030,9 @@
       "lastVerified": "2026-04-24",
       "instagram": "https://www.instagram.com/iasd.santarem/",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Santarem.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/santarem-igreja-adventista-do-setimo-dia-de-santarem.webp",
+      "pictureCover": "igrejas/capas/santarem-igreja-adventista-do-setimo-dia-de-santarem.webp"
     },
     {
       "id": "santo-andre-igreja-adventista-do-setimo-dia-de-santo-andre",
@@ -2947,7 +3085,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/são-joão-da-ribeira.jpeg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/sao-joao-da-ribeira-igreja-adventista-do-setimo-dia-de-sao-joao-da-ribeira.webp",
+      "pictureCover": "igrejas/capas/sao-joao-da-ribeira-igreja-adventista-do-setimo-dia-de-sao-joao-da-ribeira.webp"
     },
     {
       "id": "leiria-igreja-adventista-do-7-dia-de-sao-jorge",
@@ -2973,7 +3113,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/s_o_jorge.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/leiria-igreja-adventista-do-7-dia-de-sao-jorge.webp",
+      "pictureCover": "igrejas/capas/leiria-igreja-adventista-do-7-dia-de-sao-jorge.webp"
     },
     {
       "id": "sao-mateus-igreja-adventista-do-setimo-dia-de-sao-mateus",
@@ -3005,7 +3147,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/s_o_mateus.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/sao-mateus-igreja-adventista-do-setimo-dia-de-sao-mateus.webp",
+      "pictureCover": "igrejas/capas/sao-mateus-igreja-adventista-do-setimo-dia-de-sao-mateus.webp"
     },
     {
       "id": "sao-roque-do-pico-igreja-adventista-do-setimo-dia-de-sao-roque-do-pico",
@@ -3037,7 +3181,9 @@
       },
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/sao_roque_pico.jpg",
-      "region": "Região Madeira & Açores"
+      "region": "Região Madeira & Açores",
+      "pictureThumb": "igrejas/fotos/sao-roque-do-pico-igreja-adventista-do-setimo-dia-de-sao-roque-do-pico.webp",
+      "pictureCover": "igrejas/capas/sao-roque-do-pico-igreja-adventista-do-setimo-dia-de-sao-roque-do-pico.webp"
     },
     {
       "id": "sernancelhe-igreja-adventista-do-setimo-dia-de-sernancelhe",
@@ -3065,7 +3211,9 @@
       },
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IASD-Sernancelhe.jpeg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/sernancelhe-igreja-adventista-do-setimo-dia-de-sernancelhe.webp",
+      "pictureCover": "igrejas/capas/sernancelhe-igreja-adventista-do-setimo-dia-de-sernancelhe.webp"
     },
     {
       "id": "serpins-igreja-adventista-do-setimo-dia-de-serpins",
@@ -3091,7 +3239,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/serpins.jpg",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/serpins-igreja-adventista-do-setimo-dia-de-serpins.webp",
+      "pictureCover": "igrejas/capas/serpins-igreja-adventista-do-setimo-dia-de-serpins.webp"
     },
     {
       "id": "serta-igreja-adventista-do-setimo-dia-da-serta",
@@ -3160,7 +3310,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/set_bal.jpg",
       "youtubeUrl": "https://www.youtube.com/@IASD.Setubal",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/wwzYwOlgArVv1gbtc3-bAWdu5-qYQKHJDDaFcmUHsaaHKu21dsOfgqk0b3D-6JsY0vnzEs41YDw=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/wwzYwOlgArVv1gbtc3-bAWdu5-qYQKHJDDaFcmUHsaaHKu21dsOfgqk0b3D-6JsY0vnzEs41YDw=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/setubal-igreja-adventista-do-setimo-dia.webp",
+      "pictureCover": "igrejas/capas/setubal-igreja-adventista-do-setimo-dia.webp"
     },
     {
       "id": "sines-igreja-adventista-do-setimo-dia-de-sines",
@@ -3217,7 +3369,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Sintra_.png",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/sintra-igreja-adventista-do-setimo-dia-de-sintra.webp",
+      "pictureCover": "igrejas/capas/sintra-igreja-adventista-do-setimo-dia-de-sintra.webp"
     },
     {
       "id": "tomar-igreja-adventista-do-setimo-dia-de-tomar",
@@ -3245,7 +3399,9 @@
       "facebook": "https://www.facebook.com/adventistastomar/",
       "instagram": "https://www.instagram.com/adventistastomar/",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/tomar.png",
-      "region": "Região Centro"
+      "region": "Região Centro",
+      "pictureThumb": "igrejas/fotos/tomar-igreja-adventista-do-setimo-dia-de-tomar.webp",
+      "pictureCover": "igrejas/capas/tomar-igreja-adventista-do-setimo-dia-de-tomar.webp"
     },
     {
       "id": "torres-vedras-igreja-adventista-do-setimo-dia-de-torres-vedras",
@@ -3274,7 +3430,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/Torres-Vedras-scaled.jpg",
       "youtubeUrl": "https://www.youtube.com/@IASDTorresVedras",
       "region": "Região Lisboa & Vale do Tejo",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/EGprUoG4QATkwAUPUKcnPD4Xh5uuekwOk31RoTTDZPtj_i1eMdqGWAgkvatvF5vq35xxWjuyUw=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/EGprUoG4QATkwAUPUKcnPD4Xh5uuekwOk31RoTTDZPtj_i1eMdqGWAgkvatvF5vq35xxWjuyUw=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/torres-vedras-igreja-adventista-do-setimo-dia-de-torres-vedras.webp",
+      "pictureCover": "igrejas/capas/torres-vedras-igreja-adventista-do-setimo-dia-de-torres-vedras.webp"
     },
     {
       "id": "vale-queimado-igreja-adventista-do-setimo-dia-de-vale-queimado",
@@ -3307,7 +3465,9 @@
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vale_queimado.png",
       "youtubeUrl": "https://www.youtube.com/@IASDValeQueimado",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/vale-queimado-igreja-adventista-do-setimo-dia-de-vale-queimado.webp",
+      "pictureCover": "igrejas/capas/vale-queimado-igreja-adventista-do-setimo-dia-de-vale-queimado.webp"
     },
     {
       "id": "valenca-igreja-adventista-do-setimo-dia-de-valenca",
@@ -3392,7 +3552,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_do_conde.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/vila-do-conde-igreja-adventista-do-setimo-dia-de-vila-do-conde.webp",
+      "pictureCover": "igrejas/capas/vila-do-conde-igreja-adventista-do-setimo-dia-de-vila-do-conde.webp"
     },
     {
       "id": "vila-franca-de-xira-igreja-adventista-do-setimo-dia-de-vila-franca-de-xira",
@@ -3424,7 +3586,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_franca_de_xira.jpg",
-      "region": "Região Lisboa & Vale do Tejo"
+      "region": "Região Lisboa & Vale do Tejo",
+      "pictureThumb": "igrejas/fotos/vila-franca-de-xira-igreja-adventista-do-setimo-dia-de-vila-franca-de-xira.webp",
+      "pictureCover": "igrejas/capas/vila-franca-de-xira-igreja-adventista-do-setimo-dia-de-vila-franca-de-xira.webp"
     },
     {
       "id": "vila-nova-de-gaia-igreja-adventista-do-setimo-dia-de-vila-nova-de-gaia",
@@ -3456,7 +3620,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_nova_de_gaia.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/vila-nova-de-gaia-igreja-adventista-do-setimo-dia-de-vila-nova-de-gaia.webp",
+      "pictureCover": "igrejas/capas/vila-nova-de-gaia-igreja-adventista-do-setimo-dia-de-vila-nova-de-gaia.webp"
     },
     {
       "id": "vila-nova-de-monsarros-igreja-adventista-do-setimo-dia-de-vila-nova-de-monsarros",
@@ -3491,7 +3657,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_nova_de_monsarros.jpg",
       "youtubeUrl": "https://www.youtube.com/user/IASDVNM",
       "region": "Região Centro",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kZsCKuE421ivtWcJL9mk5tcOGyZq6FTNefJbmAIB9BAg=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/ytc/AIdro_kZsCKuE421ivtWcJL9mk5tcOGyZq6FTNefJbmAIB9BAg=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/vila-nova-de-monsarros-igreja-adventista-do-setimo-dia-de-vila-nova-de-monsarros.webp",
+      "pictureCover": "igrejas/capas/vila-nova-de-monsarros-igreja-adventista-do-setimo-dia-de-vila-nova-de-monsarros.webp"
     },
     {
       "id": "vila-real-igreja-adventista-do-setimo-dia-de-vila-real",
@@ -3523,7 +3691,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_real_tm.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/vila-real-igreja-adventista-do-setimo-dia-de-vila-real.webp",
+      "pictureCover": "igrejas/capas/vila-real-igreja-adventista-do-setimo-dia-de-vila-real.webp"
     },
     {
       "id": "vila-real-de-santo-antonio-igreja-adventista-do-setimo-dia-de-vila-real-de-santo-antonio",
@@ -3555,7 +3725,9 @@
       },
       "lastVerified": "2026-04-24",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/vila_real_de_santo_ant_nio.jpg",
-      "region": "Região Alentejo & Algarve"
+      "region": "Região Alentejo & Algarve",
+      "pictureThumb": "igrejas/fotos/vila-real-de-santo-antonio-igreja-adventista-do-setimo-dia-de-vila-real-de-santo-antonio.webp",
+      "pictureCover": "igrejas/capas/vila-real-de-santo-antonio-igreja-adventista-do-setimo-dia-de-vila-real-de-santo-antonio.webp"
     },
     {
       "id": "vila-verde-igreja-adventista-do-setimo-dia-de-vila-verde",
@@ -3581,7 +3753,9 @@
       },
       "lastVerified": "2026-12-20",
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/IMG_9457-scaled.jpg",
-      "region": "Região Norte"
+      "region": "Região Norte",
+      "pictureThumb": "igrejas/fotos/vila-verde-igreja-adventista-do-setimo-dia-de-vila-verde.webp",
+      "pictureCover": "igrejas/capas/vila-verde-igreja-adventista-do-setimo-dia-de-vila-verde.webp"
     },
     {
       "id": "viseu-igreja-adventista-do-setimo-dia-de-viseu",
@@ -3618,7 +3792,9 @@
       "pictureUrl": "https://infoupasd.app.adventistas.org.pt/backoffice/wp-content/uploads/viseu.jpg",
       "youtubeUrl": "https://www.youtube.com/channel/UCYEZSVdicLsOyX5eEr7tgkw",
       "region": "Região Centro",
-      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/xilY2ex-pQCBtcWBqYUc9w0M-kSminBg22On93owTHC-Dy5Ilm5Q0XrZGmXaH_bbEFoM5MgL_-Y=s120-c-k-c0x00ffffff-no-rj"
+      "youtubeAvatarUrl": "https://yt3.googleusercontent.com/xilY2ex-pQCBtcWBqYUc9w0M-kSminBg22On93owTHC-Dy5Ilm5Q0XrZGmXaH_bbEFoM5MgL_-Y=s120-c-k-c0x00ffffff-no-rj",
+      "pictureThumb": "igrejas/fotos/viseu-igreja-adventista-do-setimo-dia-de-viseu.webp",
+      "pictureCover": "igrejas/capas/viseu-igreja-adventista-do-setimo-dia-de-viseu.webp"
     }
   ]
 }

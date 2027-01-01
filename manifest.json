@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T18:11:00Z",
+  "updatedAt": "2027-01-01T19:44:38Z",
   "hideBundled": [
     "david-comic"
   ],
@@ -2235,6 +2235,24 @@
       },
       "featured": true,
       "order": 0
+    },
+    {
+      "id": "grego",
+      "kind": "original",
+      "tier": "plus",
+      "version": 1,
+      "files": {
+        "pt": "originais/grego-pt/index-v1.json"
+      },
+      "title": {
+        "pt": "Ver em grego"
+      },
+      "description": {
+        "pt": "As palavras originais do Novo Testamento, com o significado em português."
+      },
+      "extra": {
+        "acesso": "aberto"
+      }
     }
   ]
 }

@@ -40,7 +40,7 @@ para ele e sobe-se `version`. Assim nenhum telemóvel fica com texto antigo.
 | Campo | Para que serve |
 |---|---|
 | `id` | Nome único, só minúsculas, números e hífenes. Nunca muda. |
-| `kind` | `devotional`, `premium-devotional`, `plan`, `study`, `book`, `bible` (tradução da Bíblia) ou `kids` (Espaço Kids). |
+| `kind` | `devotional`, `premium-devotional`, `plan`, `study`, `book`, `bible` (tradução da Bíblia), `kids` (Espaço Kids) ou `original` («Ver em grego»). |
 | `tier` | `free` ou `plus` (só para assinantes do Adventista+). |
 | `files` | Ficheiro por língua (`pt`, `en`, `es`). Só aparece nas línguas que tiver. |
 | `title`, `subtitle`, `description` | Textos da capa, por língua. |
@@ -137,6 +137,10 @@ Ao contrário dos conteúdos, este ficheiro **edita-se no sítio** (como o
   (dias: `sun`, `mon`, `tue`, `wed`, `thu`, `fri`, `sat`).
 - **Distrito:** `district` é o filtro da lista (Lisboa, Porto, Madeira,
   Açores…). Um distrito novo aparece sozinho nos filtros.
+- **Fotografia:** `pictureThumb` é a pequena da lista (`igrejas/fotos/`,
+  256 × 256) e `pictureCover` a capa do perfil (`igrejas/capas/`, até 1080 px
+  de lado), as duas em `webp`. Sem elas a app mostra um ícone. Para trocar uma
+  fotografia, usar um nome novo (ex.: `leiria-2.webp`). Vale a partir da 1.9.2.
 - **Diretos:** `youtubeChannelId` (o `UC…` do canal) faz a igreja aparecer
   em «Em direto» quando transmite.
 
@@ -151,6 +155,26 @@ mostra as igrejas que faltam), no repositório da app:
 node scripts/sync-upasd.mjs --target ../app-conteudos/igrejas/pt.json          # só mostra
 node scripts/sync-upasd.mjs --target ../app-conteudos/igrejas/pt.json --apply  # escreve
 ```
+
+## «Ver em grego» (Novo Testamento)
+
+A entrada `grego` da lista põe o botão «Ver em grego» na Bíblia, a partir da
+versão 1.9.2 (as anteriores ignoram-na). Os ficheiros estão em
+`originais/grego-pt/`: um por livro, mais o dicionário. Descarregam-se só
+quando alguém usa o botão e ficam guardados para ler sem internet.
+
+O interruptor é `extra.acesso`, à parte do resto do Adventista+:
+
+- `"aberto"`: todos veem tudo (está assim agora).
+- `"plus"`: o significado e «onde aparece» só para assinantes, mesmo com o
+  Adventista+ aberto a todos.
+- `"hidden": true` na entrada esconde o botão.
+
+Para corrigir um significado, pedir nova versão dos ficheiros: geram-se no
+repositório da app (`scripts/grego`).
+
+Textos originais: [STEPBible.org](https://www.STEPBible.org), CC BY 4.0
+(TAGNT). Foram resumidos, reorganizados e traduzidos para português.
 
 ## Definições da app (`config.json`)
 
