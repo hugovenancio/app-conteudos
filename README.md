@@ -140,7 +140,7 @@ Ao contrário dos conteúdos, este ficheiro **edita-se no sítio** (como o
 - **Fotografia:** `pictureThumb` é a pequena da lista (`igrejas/fotos/`,
   256 × 256) e `pictureCover` a capa do perfil (`igrejas/capas/`, até 1080 px
   de lado), as duas em `webp`. Sem elas a app mostra um ícone. Para trocar uma
-  fotografia, usar um nome novo (ex.: `leiria-2.webp`). Vale a partir da 1.9.2.
+  fotografia, usar um nome novo (ex.: `leiria-2.webp`). Vale a partir da 1.10.0.
 - **Diretos:** `youtubeChannelId` (o `UC…` do canal) faz a igreja aparecer
   em «Em direto» quando transmite.
 
@@ -159,7 +159,7 @@ node scripts/sync-upasd.mjs --target ../app-conteudos/igrejas/pt.json --apply  #
 ## «Ver em grego» (Novo Testamento)
 
 A entrada `grego` da lista põe o botão «Ver em grego» na Bíblia, a partir da
-versão 1.9.2 (as anteriores ignoram-na). Os ficheiros estão em
+versão 1.10.0 (as anteriores ignoram-na). Os ficheiros estão em
 `originais/grego-pt/`: um por livro, mais o dicionário. Descarregam-se só
 quando alguém usa o botão e ficam guardados para ler sem internet.
 
