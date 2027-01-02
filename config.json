@@ -60,9 +60,9 @@
       "ate": "2027-01-15",
       "titulo": { "pt": "Semana de Reavivamento" },
       "data": { "pt": "8 a 15 de janeiro" },
-      "evento": "2027-01-08T00:00",
-      "texto": { "pt": "Uma semana de oração em toda a Igreja em Portugal." },
-      "imagem": "avisos/2027/semana-reavivamento.webp",
+      "evento": "2027-01-08T20:30",
+      "texto": { "pt": "«Porque a vida é bela», Pr. Ruben de Abreu\nTodas as noites, de 8 a 15, às 20:30" },
+      "imagem": "avisos/2027/semana-reavivamento-oficial.webp",
       "paises": ["PT"],
       "distritos": ["Açores", "Aveiro", "Beja", "Braga", "Bragança", "Castelo Branco", "Coimbra", "Évora", "Faro", "Guarda", "Leiria", "Lisboa", "Madeira", "Portalegre", "Porto", "Santarém", "Setúbal", "Viana do Castelo", "Vila Real", "Viseu"]
     },
