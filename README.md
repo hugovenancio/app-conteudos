@@ -315,11 +315,16 @@ Aparece no Início, entre «A minha igreja» e «Hoje».
   - um estudo: `app:estudo/<id do estudo>`;
   - uma igreja: `app:igreja/<id da igreja>`.
 
-#### Avisos só para algumas igrejas
+#### Quem vê cada aviso
 
-Sem `igrejas` nem `distritos`, o aviso aparece a toda a gente. Com eles, só
-aparece a quem escolheu uma dessas igrejas como «A minha igreja» (ou uma
-igreja desse distrito):
+Sem nenhum destes campos, o aviso é **geral**: aparece a toda a gente que usa a
+app nessa língua.
+
+| Alcance | Campo | Quem vê |
+|---|---|---|
+| Nacional | `"paises": ["PT"]` | Quem tem um destes países em Definições › País |
+| Distrito | `"distritos": ["Leiria"]` | Quem tem «A minha igreja» num destes distritos |
+| Local | `"igrejas": ["<id>"]` | Quem tem uma destas igrejas como «A minha igreja», ou a segue |
 
 ```json
 "avisos": [{
@@ -331,12 +336,17 @@ igreja desse distrito):
 }]
 ```
 
-- `igrejas`: lista de `id` tal como estão em `igrejas/pt.json` (procura o
-  nome da igreja nesse ficheiro e copia o `id`).
-- `distritos`: lista de distritos tal como aparecem em `igrejas/pt.json`
-  (`"Leiria"`, `"Madeira"`, `"Açores"`…). Maiúsculas e acentos não contam.
-- Se usares os dois, basta cumprir um deles.
-- Quem não escolheu nenhuma igreja não vê avisos destes.
+- Com mais do que um campo, **basta cumprir um deles**.
+- `paises`: códigos de duas letras (`PT`, `BR`, `ES`, `MX`, `AR`…).
+- `igrejas`: o `id` tal como está em `igrejas/pt.json` (procura o nome da igreja
+  nesse ficheiro e copia o `id`).
+- `distritos`: tal como aparecem em `igrejas/pt.json` (`"Leiria"`, `"Madeira"`,
+  `"Açores"`…). Maiúsculas e acentos não contam.
+- **Versões da app:** `paises` e «ou a segue» só funcionam a partir da versão a
+  seguir à 1.10.0. As anteriores não conhecem `paises` e mostrariam o aviso a
+  toda a gente. Por isso, nos avisos nacionais de Portugal junta também
+  `distritos` com os 20 distritos, como nos avisos de 2027: nessas versões
+  aparecem só a quem escolheu uma igreja em Portugal.
 
 ### Aviso de nova versão
 
